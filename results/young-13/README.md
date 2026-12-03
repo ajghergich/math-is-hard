@@ -26,7 +26,7 @@ python3 -B fetch_certificates.py
 python3 -B verify.py --fetch-cache
 ```
 
-The first command downloads, checks and extracts the certificate archive of about 467 MB. If you already have the archive, run `python3 -B fetch_certificates.py /path/to/young-13-certificates.tar`. The raw proof streams total about 1.72 GB. The verifier checks each compressed part and each reassembled stream against its SHA-256 hash. It expands one stream at a time and needs about 410 MB of temporary space for the finite replay. [Certificate download](https://github.com/ajghergich/math-is-hard/releases/download/young-13-proof-v1/young-13-certificates.tar) · [Certificate manifest](manifest.json)
+The first command downloads, checks and extracts the certificate archive of about 467 MB. If you already have the archive, run `python3 -B fetch_certificates.py /path/to/young-13-certificates.tar`. The raw proof streams total about 1.72 GB. The verifier checks each compressed part and each reassembled stream against its SHA-256 hash. It expands one stream at a time and needs about 410 MB of temporary space for the finite replay. [Certificate download](https://github.com/ajghergich/math-is-hard/releases/download/young-13-proof-v2/young-13-certificates.tar) · [Certificate manifest](manifest.json)
 
 The second command builds the four readers, checks the bar and damaged examples, compiles the spanning and corner proofs in Lean 4.27.0, and reads every finite proof. Allow several minutes on one core. Lean uses the pinned project in [young-full-span](../young-full-span/). Once its dependencies are available, omit `--fetch-cache`. The result ends with this line followed by elapsed seconds.
 

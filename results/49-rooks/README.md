@@ -23,6 +23,18 @@ python3 -B check_rooks.py board.json --all-distances
 python3 -B check_rooks.py board-broken.json
 ```
 
+### Check the board in Lean
+
+Install Elan, the Lean toolchain manager, then run this command from this directory. The script uses Lean 4.27.0 and its standard library. [Elan installation](https://github.com/leanprover/elan)
+
+```sh
+sh lean/check.sh
+```
+
+The theorem `Rook49.rotatedBoard` gives the upper bound of 26. It checks that the board has one rook in each row and column, that it has 1,176 unordered pairs of rooks, and that those pairs give exactly the listed 26 distinct positive squared distances. The Lean list and `board.json` have the same 49 entries in the same order. Lean treats each list index as a column. The JSON checker treats it as a row. Swapping the row and column of each rook preserves every distance. [Statement](lean/Rook49Statement.lean) · [Proof](lean/Rook49Proof.lean)
+
+Lean checks that a repeated row breaks the permutation and that the distance count cannot be 25 for this board. The script prints the axioms for the theorem and the controls. The theorem uses `propext`, `Classical.choice` and `Quot.sound`. [Controls](lean/Rook49Controls.lean)
+
 ## Why 25 distances are impossible
 
 Reflections and a half-turn reduce the search to 1,704 numbered cases, called ranks. The main program closed 1,680 cases. A separate program covered the 24 cases with rooks in opposite corners. It checked all 2,162 ways to place rooks in rows 1 and 47 once the corners were fixed.

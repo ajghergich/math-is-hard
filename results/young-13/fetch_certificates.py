@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 
 HERE = Path(__file__).resolve().parent
 NAME = "young-13-certificates.tar"
-URL = "https://github.com/ajghergich/math-is-hard/releases/download/young-13-proof-v1/" + NAME
+URL = "https://github.com/ajghergich/math-is-hard/releases/download/young-13-proof-v2/" + NAME
 
 
 def verify_archive(path):
