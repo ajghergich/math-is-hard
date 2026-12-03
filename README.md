@@ -16,4 +16,4 @@ Each result will have its own page with a link to the original question, a short
 
 **Prime-square tiling.** Only the straight 13-cell bar can tile a 13-by-13 square with thirteen matching pieces. Each piece can turn or flip, and the shape can have gaps. [Check the complete 13-by-13 proof.](results/young-13/) · [Read the proof for pieces that span an odd square.](results/young-full-span/)
 
-**Neighborly boxes.** When the boxes cover all but one binary point, how many boxes can there be? Our proof gives the exact answer in every dimension. [Read the proof and run the small examples.](results/neighborly-boxes-one-hole/)
+**Neighborly boxes.** The most boxes possible in eight dimensions is 27 under the rule for how each pair can touch. The checker also verifies the earlier bounds in dimensions six and seven. We also prove a formula for any dimension when exactly one binary point is uncovered. [Check the full eight-dimensional proof.](results/neighborly-boxes-8/) · [Read the one-point proof.](results/neighborly-boxes-one-hole/)

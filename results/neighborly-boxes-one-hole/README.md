@@ -6,6 +6,8 @@ A word of length `d` uses `0`, `1`, and `*`. It covers the binary points that ag
 
 Jarosław Grytczuk, Andrzej P. Kisielewicz, and Krzysztof Przesławski give this word rule in Section 1.2 of *Neighborly boxes and bipartite coverings; constructions and conjectures*. Their Conjecture 3 asks whether the maximum with unrestricted coverage equals their explicit lower bound `b(d)` in every `d ≥ 2`. The result here assumes coverage of exactly `2^d − 1` binary points. [Word rule](https://arxiv.org/html/2402.02199v1#S1.SS2) · [Conjecture 3 and Table 1](https://arxiv.org/html/2402.02199v1#S1.SS4)
 
+The eight-dimensional case with unrestricted coverage has its own proof. [Check the maximum of 27.](../neighborly-boxes-8/)
+
 ## Upper bound
 
 **Choose a fully fixed word.** Let `h` be the one uncovered point. Give each binary point sign `+1` if its number of ones is even, and sign `−1` if that number is odd. The whole cube has sign sum zero by pairing points that differ in one fixed coordinate. The points covered by a word with a star also have sign sum zero, by pairing them along a starred coordinate. Since the covered sets are disjoint, the signs of the fully fixed words sum to the negative of the sign of `h`. At least one such word `W` has sign opposite to `h`. In every coordinate where `W` is `1`, swap `0` and `1` in all words and points and leave stars alone. These swaps preserve conflicts and coverage. They make `W` all zero and leave `h` with an odd number of ones, since `W` and `h` had opposite signs.
