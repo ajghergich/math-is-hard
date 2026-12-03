@@ -1,0 +1,31 @@
+import Mathlib.Algebra.Group.Prod
+import Mathlib.Data.Finset.Prod
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Int.Basic
+
+namespace OMA.S_oeis_a363381
+
+@@CATALOG_DEFINITIONS@@
+
+
+/-- The map from a piece label and a prototype cell to a board cell. -/
+def placed {n : ℕ} (m : Fin n → Motion) (v : Fin n → Cell)
+    (j : Fin n) (c : Cell) : Cell := (m j).move c + v j
+
+def Joint (n : ℕ) (P : Finset Cell) : Prop :=
+  P.card = n ∧ P ⊆ board n ∧ ∃ (m : Fin n → Motion) (v : Fin n → Cell),
+    (∀ j : Fin n, ∀ c ∈ P, placed m v j c ∈ board n) ∧
+    (∀ j k : Fin n, ∀ c ∈ P, ∀ d ∈ P,
+      placed m v j c = placed m v k d → j = k ∧ c = d)
+
+def JointEquivalence : Prop :=
+  ∀ (n : ℕ) (P : Finset Cell), IsPattern n P ↔ Joint n P
+
+def horizontalBar (n : ℕ) : Finset Cell :=
+  (Finset.range n).image (fun i : ℕ => ((i : ℤ), (0 : ℤ)))
+
+def BarAllSizes : Prop :=
+  ∀ n : ℕ, IsPattern n (horizontalBar n)
+
+end OMA.S_oeis_a363381

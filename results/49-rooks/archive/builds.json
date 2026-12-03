@@ -1,0 +1,14 @@
+{
+  "board_side": 49,
+  "maximum_distances": 25,
+  "platform": "macOS arm64",
+  "compiler": "Apple Clang 21.0.0 (clang-2100.4.1.1)",
+  "checker": {
+    "source_sha256": "d9abeffad20f5a8fcbb88bdb58aa6faff84fcca4eac68642be4299cfb9e235ad",
+    "historical_binary_sha256": "bef5c8b32c63719e95dc306acf2b0f964c9a668ba51ff05ae0b5434764519fb1"
+  },
+  "corner_replay": {
+    "source_sha256": "84561468296ab8b004a2aa4eb57718d67f3918919f960e5d56c2eafb7af2b52d",
+    "historical_binary_sha256": "8169c943ffd7cd5ba8040524978970e004cbfef1bcc644175fadbfc20c6bf4f0"
+  }
+}

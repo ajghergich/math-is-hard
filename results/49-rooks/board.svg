@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 558 552" width="558" height="552" role="img" aria-labelledby="title desc">
+<title id="title">A 49-rook board with exactly 26 different distances</title>
+<desc id="desc">Each blue dot marks a rook. Rows run down and columns run right, numbered from 0 to 48. Each row and each column holds one rook.</desc>
+<rect width="558" height="552" rx="8" fill="#ffffff"/>
+<path d="M44 32v490 M44 32h490 M54 32v490 M44 42h490 M64 32v490 M44 52h490 M74 32v490 M44 62h490 M84 32v490 M44 72h490 M94 32v490 M44 82h490 M104 32v490 M44 92h490 M114 32v490 M44 102h490 M124 32v490 M44 112h490 M134 32v490 M44 122h490 M144 32v490 M44 132h490 M154 32v490 M44 142h490 M164 32v490 M44 152h490 M174 32v490 M44 162h490 M184 32v490 M44 172h490 M194 32v490 M44 182h490 M204 32v490 M44 192h490 M214 32v490 M44 202h490 M224 32v490 M44 212h490 M234 32v490 M44 222h490 M244 32v490 M44 232h490 M254 32v490 M44 242h490 M264 32v490 M44 252h490 M274 32v490 M44 262h490 M284 32v490 M44 272h490 M294 32v490 M44 282h490 M304 32v490 M44 292h490 M314 32v490 M44 302h490 M324 32v490 M44 312h490 M334 32v490 M44 322h490 M344 32v490 M44 332h490 M354 32v490 M44 342h490 M364 32v490 M44 352h490 M374 32v490 M44 362h490 M384 32v490 M44 372h490 M394 32v490 M44 382h490 M404 32v490 M44 392h490 M414 32v490 M44 402h490 M424 32v490 M44 412h490 M434 32v490 M44 422h490 M444 32v490 M44 432h490 M454 32v490 M44 442h490 M464 32v490 M44 452h490 M474 32v490 M44 462h490 M484 32v490 M44 472h490 M494 32v490 M44 482h490 M504 32v490 M44 492h490 M514 32v490 M44 502h490 M524 32v490 M44 512h490 M534 32v490 M44 522h490" stroke="#d9e1e8" stroke-width="0.7" fill="none"/>
+<path d="M44 32v490 M44 32h490 M114 32v490 M44 102h490 M184 32v490 M44 172h490 M254 32v490 M44 242h490 M324 32v490 M44 312h490 M394 32v490 M44 382h490 M464 32v490 M44 452h490 M534 32v490 M44 522h490" stroke="#8b9fb1" stroke-width="1.15" fill="none"/>
+<g font-family="system-ui, sans-serif" font-size="12" fill="#394b5c">
+<text x="49" y="21" text-anchor="middle">0</text>
+<text x="32" y="41" text-anchor="end">0</text>
+<text x="119" y="21" text-anchor="middle">7</text>
+<text x="32" y="111" text-anchor="end">7</text>
+<text x="189" y="21" text-anchor="middle">14</text>
+<text x="32" y="181" text-anchor="end">14</text>
+<text x="259" y="21" text-anchor="middle">21</text>
+<text x="32" y="251" text-anchor="end">21</text>
+<text x="329" y="21" text-anchor="middle">28</text>
+<text x="32" y="321" text-anchor="end">28</text>
+<text x="399" y="21" text-anchor="middle">35</text>
+<text x="32" y="391" text-anchor="end">35</text>
+<text x="469" y="21" text-anchor="middle">42</text>
+<text x="32" y="461" text-anchor="end">42</text>
+<text x="529" y="21" text-anchor="middle">48</text>
+<text x="32" y="521" text-anchor="end">48</text>
+</g>
+<g fill="#005e8f">
+<circle cx="109" cy="37" r="3.9"/>
+<circle cx="179" cy="47" r="3.9"/>
+<circle cx="249" cy="57" r="3.9"/>
+<circle cx="319" cy="67" r="3.9"/>
+<circle cx="389" cy="77" r="3.9"/>
+<circle cx="459" cy="87" r="3.9"/>
+<circle cx="529" cy="97" r="3.9"/>
+<circle cx="99" cy="107" r="3.9"/>
+<circle cx="169" cy="117" r="3.9"/>
+<circle cx="239" cy="127" r="3.9"/>
+<circle cx="309" cy="137" r="3.9"/>
+<circle cx="379" cy="147" r="3.9"/>
+<circle cx="449" cy="157" r="3.9"/>
+<circle cx="519" cy="167" r="3.9"/>
+<circle cx="89" cy="177" r="3.9"/>
+<circle cx="159" cy="187" r="3.9"/>
+<circle cx="229" cy="197" r="3.9"/>
+<circle cx="299" cy="207" r="3.9"/>
+<circle cx="369" cy="217" r="3.9"/>
+<circle cx="439" cy="227" r="3.9"/>
+<circle cx="509" cy="237" r="3.9"/>
+<circle cx="79" cy="247" r="3.9"/>
+<circle cx="149" cy="257" r="3.9"/>
+<circle cx="219" cy="267" r="3.9"/>
+<circle cx="289" cy="277" r="3.9"/>
+<circle cx="359" cy="287" r="3.9"/>
+<circle cx="429" cy="297" r="3.9"/>
+<circle cx="499" cy="307" r="3.9"/>
+<circle cx="69" cy="317" r="3.9"/>
+<circle cx="139" cy="327" r="3.9"/>
+<circle cx="209" cy="337" r="3.9"/>
+<circle cx="279" cy="347" r="3.9"/>
+<circle cx="349" cy="357" r="3.9"/>
+<circle cx="419" cy="367" r="3.9"/>
+<circle cx="489" cy="377" r="3.9"/>
+<circle cx="59" cy="387" r="3.9"/>
+<circle cx="129" cy="397" r="3.9"/>
+<circle cx="199" cy="407" r="3.9"/>
+<circle cx="269" cy="417" r="3.9"/>
+<circle cx="339" cy="427" r="3.9"/>
+<circle cx="409" cy="437" r="3.9"/>
+<circle cx="479" cy="447" r="3.9"/>
+<circle cx="49" cy="457" r="3.9"/>
+<circle cx="119" cy="467" r="3.9"/>
+<circle cx="189" cy="477" r="3.9"/>
+<circle cx="259" cy="487" r="3.9"/>
+<circle cx="329" cy="497" r="3.9"/>
+<circle cx="399" cy="507" r="3.9"/>
+<circle cx="469" cy="517" r="3.9"/>
+</g>
+</svg>
