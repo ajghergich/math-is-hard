@@ -1,0 +1,3225 @@
+{
+  "format": 1,
+  "side": 13,
+  "orientation_mask": 255,
+  "odd_color_rule": true,
+  "cases": [
+    {
+      "box": [
+        2,
+        7
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 95251,
+          "name": "2x7",
+          "bytes": 190502,
+          "sha256": "685e3892f406a34752b86e284b4cae4d8541da512098b5cbceb08e6893a22647",
+          "parts": [
+            {
+              "file": "certificates/joint/2x7.xz",
+              "bytes": 13088,
+              "sha256": "882ba0084d9cc01765db0776640ad786cb12aa7384ecb6fad9136f4b9523e3c0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        2,
+        8
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1073766,
+          "name": "2x8",
+          "bytes": 2147532,
+          "sha256": "13e1cd4ec08fa0eecfb5aaafa108e866fca118aa960be13fd1a5fb939f8d1094",
+          "parts": [
+            {
+              "file": "certificates/joint/2x8.xz",
+              "bytes": 99840,
+              "sha256": "8f2711df15017dbeb515a63104bace3cba93c3ff4dcb1472af05b3a875f5c22f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        2,
+        9
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1521946,
+          "name": "2x9",
+          "bytes": 3043892,
+          "sha256": "0786428a94f35e8de85e3d5d726ec50f4aad0130361cda3839b7f30151468e7d",
+          "parts": [
+            {
+              "file": "certificates/joint/2x9.xz",
+              "bytes": 180744,
+              "sha256": "4a143d87f5fbd967a6c0713feb74cad2a5c251320e2556ac3ae4682c614938e2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        2,
+        10
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 5013705,
+          "name": "2x10",
+          "bytes": 10027410,
+          "sha256": "4aed6fcd7ea81c15bb64fbff659df349cbe963d0b6c091726d84956e868a2df0",
+          "parts": [
+            {
+              "file": "certificates/joint/2x10.xz",
+              "bytes": 466220,
+              "sha256": "6fce633c0fc21e431ef963b645b99e1237b2887c28a9a06af42ed21a20e0b195"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        2,
+        11
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 6073385,
+          "name": "2x11",
+          "bytes": 12146770,
+          "sha256": "ea4b98f22c557f6f6bf211b4412c65396a582a25e4e2e7d8a3b8504a30602831",
+          "parts": [
+            {
+              "file": "certificates/joint/2x11.xz",
+              "bytes": 789348,
+              "sha256": "c55309696348fbbbe93dc7ea7b9aa1c3cde96d617b3dd609047ca3dd096c5e69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        2,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 2132899,
+          "name": "2x12",
+          "bytes": 4265798,
+          "sha256": "3fd3db4ccabc857976d5af78f09c4a7b3f36b7f350d10a76a46085d9db4c711c",
+          "parts": [
+            {
+              "file": "certificates/joint/2x12.xz",
+              "bytes": 182016,
+              "sha256": "c6358293bbaf53ce9b42caf2265c7e8e12b33ac039144e1f1586164f63835a08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        5
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 189869,
+          "name": "3x5",
+          "bytes": 379738,
+          "sha256": "342a2159fdbdef50621f7dcf8a1dc09b75c2c081c6697a5aa29db3145508dbe0",
+          "parts": [
+            {
+              "file": "certificates/joint/3x5.xz",
+              "bytes": 25148,
+              "sha256": "6a9f51ffee7a49765272165ef128080e7815588e2c19e9e2138498a989edeb47"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        6
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 5130325,
+          "name": "3x6",
+          "bytes": 10260650,
+          "sha256": "1b724c534dff753f7f09111d4a4382f7ffc912469ea391f3493ad292bdb7e033",
+          "parts": [
+            {
+              "file": "certificates/joint/3x6.xz",
+              "bytes": 645200,
+              "sha256": "e933c842b13036ebf2deffb66d9bfd3baf1f076c36b118e228af72d90ff34095"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        7
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 2803466,
+          "name": "3x7",
+          "bytes": 5606932,
+          "sha256": "3457cfc48466a97ea30dce67d7be2d692c0378e7bfda01c3855e1f42f6fa51a9",
+          "parts": [
+            {
+              "file": "certificates/joint/3x7.xz",
+              "bytes": 196472,
+              "sha256": "59e75d7c1a2d254fe2dfeb42eee4883bff22bf0b38425cb7ac80dc3784d8a1b0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        8
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 29363987,
+          "name": "3x8",
+          "bytes": 58727974,
+          "sha256": "1fa97e3f2e98c90d296f2a92f6744916925dbf9b6b7fda8c9cfabeb244a59554",
+          "parts": [
+            {
+              "file": "certificates/joint/3x8.xz",
+              "bytes": 2822912,
+              "sha256": "5f0f90088e6db1e85f03b535c29b8cea3ccd95fb739fff454f94fa9cb9894659"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        9
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 27287323,
+          "name": "3x9",
+          "bytes": 54574646,
+          "sha256": "d8211937df51d08577cc017dc734e89c44bb3277e269de2347724d3ae22efbda",
+          "parts": [
+            {
+              "file": "certificates/joint/3x9.part001.xz",
+              "bytes": 2548204,
+              "sha256": "fc8f8fa8ef0689d98f1061f7d1297b0f8855b696e2ca727c3dbc8e1ec1744809"
+            },
+            {
+              "file": "certificates/joint/3x9.part002.xz",
+              "bytes": 2845128,
+              "sha256": "a020e0e2e05c904f175e845f624913a47f2baef05fd1331e2d59b41bb6999c9f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        10
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 17599165,
+          "name": "3x10",
+          "bytes": 35198330,
+          "sha256": "731f1e480d46154c9a418acc7f81759cc958bd66884f5d2d8076288196980649",
+          "parts": [
+            {
+              "file": "certificates/joint/3x10.xz",
+              "bytes": 4121068,
+              "sha256": "cbdcb8b3c7fd1038cd6633e270eff0c5035cdb3d2caaf89a7f0d1587f8dfa0c8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        11
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 8219001,
+          "name": "3x11",
+          "bytes": 16438002,
+          "sha256": "6381209814048ba10d99a54d73dee26ab8fba9b25127702fd3e12ababc165da0",
+          "parts": [
+            {
+              "file": "certificates/joint/3x11.xz",
+              "bytes": 1196228,
+              "sha256": "addf91ae1519fef757f81197cf053da5e8abe4bc133149589a190f27c92a72c5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        3,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1985133,
+          "name": "3x12",
+          "bytes": 3970266,
+          "sha256": "2529dbb897edc84850e18a22e34ed54ab5d108a32baa3aa50a34126ca58c09f4",
+          "parts": [
+            {
+              "file": "certificates/joint/3x12.xz",
+              "bytes": 474908,
+              "sha256": "7e2b3addafda18ceb49d29f058e7b21f1b770b9fb329f2a7e3aba7d8b002ad25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        4
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 199101,
+          "name": "4x4",
+          "bytes": 398202,
+          "sha256": "78a5f586bb5ab6b3cf7b9b25152fc923b4a1cc0f6041f7dfa6e66090b3e1ddd3",
+          "parts": [
+            {
+              "file": "certificates/joint/4x4.xz",
+              "bytes": 22608,
+              "sha256": "f0fc0291ce68efae55e105cfb1854324d2fa3c4cda420782d50a12a3bb291674"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        5
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 12922721,
+          "name": "4x5",
+          "bytes": 25845442,
+          "sha256": "c793845e150ffeb3acd52441a53c8686cfa693fb47508d9e1fa437a6549c6610",
+          "parts": [
+            {
+              "file": "certificates/joint/4x5.xz",
+              "bytes": 1201668,
+              "sha256": "e825ea6bfa8c33e5ab40564388895b256096318864c149d6d400886d56649519"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        6
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 785198,
+          "roots": 755734,
+          "name": "4x6",
+          "bytes": 785198,
+          "sha256": "60fb3e01062753f38c7e76ed3b711ee859d6c44da9ae62200ea05074696cce68",
+          "parts": [
+            {
+              "file": "certificates/shape/4x6.xz",
+              "bytes": 101520,
+              "sha256": "15703706c5f6a3eb69284537879ca1b6676dfa6da1f4452b148a59969f265079"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        7
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 9241298,
+          "roots": 8707368,
+          "name": "4x7",
+          "bytes": 9241298,
+          "sha256": "f8d2027e33f84aa73e28356c640ae38f39f0c3c77fd44fbc2b992fdda4457faa",
+          "parts": [
+            {
+              "file": "certificates/shape/4x7.part001.xz",
+              "bytes": 1625320,
+              "sha256": "489eb46e3431fc958d94602126682a7d1f125de86ea0754c39230526bb0c71a2"
+            },
+            {
+              "file": "certificates/shape/4x7.part002.xz",
+              "bytes": 171608,
+              "sha256": "ac3f34c6e70a29d991321e246b1e5d066cb35a5807568ab4ebc21dd94e1f1666"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        8
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 70681029,
+          "roots": 64145776,
+          "name": "4x8",
+          "bytes": 70681029,
+          "sha256": "03415cc133e99f88c9ba487a51078b9edfa7808b5342b5267dd1d7fe86ba3239",
+          "parts": [
+            {
+              "file": "certificates/shape/4x8.part001.xz",
+              "bytes": 1961244,
+              "sha256": "cd4e24aea66b1fee09b9a41b494537ab9195d2a36a2ee06390179503de8c7a70"
+            },
+            {
+              "file": "certificates/shape/4x8.part002.xz",
+              "bytes": 1911164,
+              "sha256": "f37dddf59befd352366e66067d45f193ca7a28800acf8d1b4b70e423fc1d5989"
+            },
+            {
+              "file": "certificates/shape/4x8.part003.xz",
+              "bytes": 1984916,
+              "sha256": "5e927ad1198156c98e8f0498cb775200106e9bc037fa598e20252f92ff4be89f"
+            },
+            {
+              "file": "certificates/shape/4x8.part004.xz",
+              "bytes": 2092408,
+              "sha256": "e62627805ff4211138f8d52c56126d20b8809beb811e73cdf03eef9b59f4c2ce"
+            },
+            {
+              "file": "certificates/shape/4x8.part005.xz",
+              "bytes": 2355312,
+              "sha256": "c76e0ffd626b30883ba96fa036e0f0b29b6b8075372d11a4e26ce11233434f0d"
+            },
+            {
+              "file": "certificates/shape/4x8.part006.xz",
+              "bytes": 2362368,
+              "sha256": "b4b25ba5d7e23c1d0b8c5f4fd181c5c4fe17329440abd725c3e0f1952df06db6"
+            },
+            {
+              "file": "certificates/shape/4x8.part007.xz",
+              "bytes": 2236992,
+              "sha256": "d08da025bd8a828e94c1ced0e1f36161d0fca241302861b87d0afdd54764f2f0"
+            },
+            {
+              "file": "certificates/shape/4x8.part008.xz",
+              "bytes": 2340500,
+              "sha256": "23b2cb58c976e3ff983d709985b7a406b8f23be7dd47ff368bd843904c50ea2a"
+            },
+            {
+              "file": "certificates/shape/4x8.part009.xz",
+              "bytes": 1027800,
+              "sha256": "31397d90e3954244e598dc2c5316d850f5f21e1f85c4ad2d9845c060f10593f6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        9
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 404295962,
+          "roots": 347880260,
+          "name": "4x9",
+          "bytes": 404295962,
+          "sha256": "f430cd425accf254117b98859d79c83355232ab6ceba0badf3d61791416121db",
+          "parts": [
+            {
+              "file": "certificates/shape/4x9.part001.xz",
+              "bytes": 2317344,
+              "sha256": "fc102d8050990cc278344abf1de01fbd7954dd3b40fc479314fc89ce3f41d559"
+            },
+            {
+              "file": "certificates/shape/4x9.part002.xz",
+              "bytes": 2140348,
+              "sha256": "cc1540f4a70475e0d961055b3bebff5bc0c1aaab72068211da4f79e6108b303f"
+            },
+            {
+              "file": "certificates/shape/4x9.part003.xz",
+              "bytes": 2294972,
+              "sha256": "2b807bc8a35d1cba137b5b924ef68147643975416814a216cbd7c5f43a622532"
+            },
+            {
+              "file": "certificates/shape/4x9.part004.xz",
+              "bytes": 2154748,
+              "sha256": "d34f42e9d1d0a9718cf8811e521689a7ddb04f9fba244a4a89bf44366470b4f3"
+            },
+            {
+              "file": "certificates/shape/4x9.part005.xz",
+              "bytes": 2522980,
+              "sha256": "22e40c05f424ea46ba51c4f286867971aff6dcb124c031d1f6fbf99f06eda18a"
+            },
+            {
+              "file": "certificates/shape/4x9.part006.xz",
+              "bytes": 2385872,
+              "sha256": "97d6a2bbc19f47a7c4d52f149168f97d13625a7d447094ed177d69b752ea6edb"
+            },
+            {
+              "file": "certificates/shape/4x9.part007.xz",
+              "bytes": 2376072,
+              "sha256": "d81ecd6516891e56cde435ff4f252c30140b6786d3f326a9b61e9d7437f08878"
+            },
+            {
+              "file": "certificates/shape/4x9.part008.xz",
+              "bytes": 2516132,
+              "sha256": "6e1ede7aba3b42b92eba1c97b934f56127f603679ddc033c483f28eec8fe3b00"
+            },
+            {
+              "file": "certificates/shape/4x9.part009.xz",
+              "bytes": 2370924,
+              "sha256": "0efdef7cb7b4fb42f7acba03292e98a98c49f585ee0a9fb7d0e9c3171b934f04"
+            },
+            {
+              "file": "certificates/shape/4x9.part010.xz",
+              "bytes": 2229372,
+              "sha256": "330e7f1a543af4f515c3a78ea99072dfe9fcd5da473ecdf42c493f1ef6ec592f"
+            },
+            {
+              "file": "certificates/shape/4x9.part011.xz",
+              "bytes": 1988396,
+              "sha256": "e3482b04ae6fa1fafb7c9ed47332f4abede0c5054e343a1436bcf6ef8c111740"
+            },
+            {
+              "file": "certificates/shape/4x9.part012.xz",
+              "bytes": 2478316,
+              "sha256": "98cc3313786ba2f01df262c8acc2eece691c37614583488bac92c6301952c257"
+            },
+            {
+              "file": "certificates/shape/4x9.part013.xz",
+              "bytes": 2329804,
+              "sha256": "88e1b61636e92de23e383343f7155259961e1201b013c2a5e8a03b48187d1e03"
+            },
+            {
+              "file": "certificates/shape/4x9.part014.xz",
+              "bytes": 2176868,
+              "sha256": "0f8c8324685fb456edeb7d0946d940be8cbc95b3b33fb3cb24e57d1cff390ebe"
+            },
+            {
+              "file": "certificates/shape/4x9.part015.xz",
+              "bytes": 2627528,
+              "sha256": "0553d5ca9257f5a39b0dd099c38af6e722c3e2a3e6b712ec2deb5f0c3bfd6df2"
+            },
+            {
+              "file": "certificates/shape/4x9.part016.xz",
+              "bytes": 2400572,
+              "sha256": "fa0e5663ea8295b1f4d6826bebdfa0ffd29dfd89ddadfeff257f5a1777377bf2"
+            },
+            {
+              "file": "certificates/shape/4x9.part017.xz",
+              "bytes": 2443580,
+              "sha256": "3108e385d839886baf129712f61330abbebb94f6aee8f5120a2dd2a31af8354c"
+            },
+            {
+              "file": "certificates/shape/4x9.part018.xz",
+              "bytes": 2221984,
+              "sha256": "7c002cc3633b99e09d57345320f1b160190eefc4f2ece2058474dc3ffbcd91ce"
+            },
+            {
+              "file": "certificates/shape/4x9.part019.xz",
+              "bytes": 2679312,
+              "sha256": "15215feb6d21f7831b006ee755a7d4871632e17d3751a6ad47842b7019b10a1c"
+            },
+            {
+              "file": "certificates/shape/4x9.part020.xz",
+              "bytes": 2578564,
+              "sha256": "e3a6dd35f294352615746e5cc22f9e7be27e820ec112d445f67d7838addcff46"
+            },
+            {
+              "file": "certificates/shape/4x9.part021.xz",
+              "bytes": 2817004,
+              "sha256": "18f4e263d30741ece2de0c45a479a514b3936a2d2368b5f37c63dc76894bd9ef"
+            },
+            {
+              "file": "certificates/shape/4x9.part022.xz",
+              "bytes": 2721608,
+              "sha256": "93ba00b8f4d46ba91e29da4478bd0bd9ed2e91be5773faa9d481080ecc526cc5"
+            },
+            {
+              "file": "certificates/shape/4x9.part023.xz",
+              "bytes": 2663140,
+              "sha256": "1e164eac5f1dced83fe839d8b9670101710787d85e46f2b41e7a727741fe7c72"
+            },
+            {
+              "file": "certificates/shape/4x9.part024.xz",
+              "bytes": 2724196,
+              "sha256": "07b6b9254452a59a352e48daa8f71fc9d7f2b3ab817a38bb8e9df7402da3f173"
+            },
+            {
+              "file": "certificates/shape/4x9.part025.xz",
+              "bytes": 2656328,
+              "sha256": "5964d46a5b4fe6047b6a5af7f07e1d5fad02673c1c3987ae4bf115f8ab6dfd83"
+            },
+            {
+              "file": "certificates/shape/4x9.part026.xz",
+              "bytes": 2895568,
+              "sha256": "6cce0d967cca1c6813fe5bd58e77cbf74e60b58ed2d86c3583b5d9b7c0682687"
+            },
+            {
+              "file": "certificates/shape/4x9.part027.xz",
+              "bytes": 2756856,
+              "sha256": "1b7d7dc1e04534549feaa2f486511678744adc7abd4ce43916f530625520e6a9"
+            },
+            {
+              "file": "certificates/shape/4x9.part028.xz",
+              "bytes": 2797412,
+              "sha256": "f02bf47409db5c6887dac159573dddc7ea90be5ca369542cc6c8827072930e63"
+            },
+            {
+              "file": "certificates/shape/4x9.part029.xz",
+              "bytes": 2638748,
+              "sha256": "b81b370076b4050aae2679521b2251b89ae24c78e14e0f446ebbd4e4f1bf7f67"
+            },
+            {
+              "file": "certificates/shape/4x9.part030.xz",
+              "bytes": 2767508,
+              "sha256": "1b3dfcd85706012d2dccb7720c3e28bcbac657d236c9052ea0975ecd082378e1"
+            },
+            {
+              "file": "certificates/shape/4x9.part031.xz",
+              "bytes": 2564856,
+              "sha256": "f7f4eef1a0a079e3ecad76306057826b5a89bc98102ad77af1082742c38d99b7"
+            },
+            {
+              "file": "certificates/shape/4x9.part032.xz",
+              "bytes": 2895120,
+              "sha256": "6c17da3f84468b5e6d5d5f925dbecd91030151c2f3f8eeb196e4c718b41eb68e"
+            },
+            {
+              "file": "certificates/shape/4x9.part033.xz",
+              "bytes": 2620108,
+              "sha256": "e99f50df8e583c9e5c058d52efd567a0fde9e223498029c66c4dad3098a83cb2"
+            },
+            {
+              "file": "certificates/shape/4x9.part034.xz",
+              "bytes": 2950548,
+              "sha256": "fc0bc4e54f6d0cc2c1fbcb19d66fdb85c84f96acf9166d78b9360b3b23b8999a"
+            },
+            {
+              "file": "certificates/shape/4x9.part035.xz",
+              "bytes": 2686332,
+              "sha256": "881f0d4d2adc2ad1f3f80f2684db2d465f417949eb1881712fe98aa11db206cc"
+            },
+            {
+              "file": "certificates/shape/4x9.part036.xz",
+              "bytes": 2576352,
+              "sha256": "2cb3e0af864468d6d0b2d4b5eb49e2935a3932c576ddb287ab7c4b416323716f"
+            },
+            {
+              "file": "certificates/shape/4x9.part037.xz",
+              "bytes": 2493976,
+              "sha256": "fda49f90bafe2a556294202ed1c2c4fe7fc236165587d724e0a526cda7b8fe02"
+            },
+            {
+              "file": "certificates/shape/4x9.part038.xz",
+              "bytes": 2658280,
+              "sha256": "0697f77612e2175dc1e9da6ac7e14cf3b3214bf63025dcae1d0ef110a76b9c28"
+            },
+            {
+              "file": "certificates/shape/4x9.part039.xz",
+              "bytes": 2674200,
+              "sha256": "9932639c3429bf7c4dc1a6809bf74311379ab14fcb3eda408a76f2c667039764"
+            },
+            {
+              "file": "certificates/shape/4x9.part040.xz",
+              "bytes": 2777456,
+              "sha256": "97e2c86bbb14edaba306cb70d6b1e05723ca5dbbf4426e14b4c8d031908e7f5c"
+            },
+            {
+              "file": "certificates/shape/4x9.part041.xz",
+              "bytes": 2518212,
+              "sha256": "1ae3350d45aa5fdc91834e22fb11f6723c3b6d1111ac810d47d89719ed339462"
+            },
+            {
+              "file": "certificates/shape/4x9.part042.xz",
+              "bytes": 2799964,
+              "sha256": "c79c1d31f4a96f2080bcd234ba28a1ea772716c85f0768cdb622e1577c638eba"
+            },
+            {
+              "file": "certificates/shape/4x9.part043.xz",
+              "bytes": 2763748,
+              "sha256": "0be9cf0ad11b6df17a637448c6d94c5d1aa7f0cfe1856795d55b7088f4ad6a3c"
+            },
+            {
+              "file": "certificates/shape/4x9.part044.xz",
+              "bytes": 2880612,
+              "sha256": "bc6a5c27db49c87c8d5240572e7993706092ae656622c792b4f18aca168cc68c"
+            },
+            {
+              "file": "certificates/shape/4x9.part045.xz",
+              "bytes": 2873872,
+              "sha256": "919412cf4c4cd3d2aed4328588e7e878ba7fbedbcdf2bef3f908df088db25f6f"
+            },
+            {
+              "file": "certificates/shape/4x9.part046.xz",
+              "bytes": 2711748,
+              "sha256": "a120dfbb3e7c535a7008b15a8375ec1cd1c6e674e95142ec401e8b8a8b2e3e22"
+            },
+            {
+              "file": "certificates/shape/4x9.part047.xz",
+              "bytes": 2845092,
+              "sha256": "39d07975ba248960cb1e639c2c80d45e504d8ade077fc7ef6a79b4399c7413d4"
+            },
+            {
+              "file": "certificates/shape/4x9.part048.xz",
+              "bytes": 2879264,
+              "sha256": "5140ca883cd22501787fd58c4b48bda1189517a552cfa5a73658085d2d1546f8"
+            },
+            {
+              "file": "certificates/shape/4x9.part049.xz",
+              "bytes": 549544,
+              "sha256": "3f9320bf7f44b3dd413326c6b9f4f51e32bc5ddfce013070aa1894dd77c0f109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 11801,
+          "name": "4x10-000-040",
+          "bytes": 323988,
+          "sha256": "7630414b1c6b7c252c833bbeb389a77e0810f216228c9c46824330fc86cf5f8d",
+          "parts": [
+            {
+              "file": "certificates/corner/4x10-000-040.xz",
+              "bytes": 83376,
+              "sha256": "f24f0ae0d9dceb2caade34d6deb2f6fa6b560f4033a1f338f2e537a45157a6d3"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 20003,
+          "name": "4x10-040-080",
+          "bytes": 524644,
+          "sha256": "f0e025cb2a919689ee02380fee32e9cef487325da55c415b41749c19de7ab309",
+          "parts": [
+            {
+              "file": "certificates/corner/4x10-040-080.xz",
+              "bytes": 130920,
+              "sha256": "d30d219c3fa856a9006a56ab41850c362c467270f3b8d23f52926e4216cb2d58"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 11085,
+          "name": "4x10-080-120",
+          "bytes": 316648,
+          "sha256": "6180e34f25d3c011a26261d1dd03125d099cd1d4c08ed14cf70e13ae9180d77b",
+          "parts": [
+            {
+              "file": "certificates/corner/4x10-080-120.xz",
+              "bytes": 82268,
+              "sha256": "b6915f84a60100d0c69c0bd6eea4ae187d9ca4b051088fc96556d09f361b307c"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 67664,
+          "name": "4x10-120-154",
+          "bytes": 1401032,
+          "sha256": "2ff470baea06ed6722440b0ccab3a0ddf079b4d6db373a542128c78cb37a1cae",
+          "parts": [
+            {
+              "file": "certificates/corner/4x10-120-154.xz",
+              "bytes": 352412,
+              "sha256": "d8f555af4b54e224410180edd11b61e88b84189ea8499bce4b02bd4d9f19a659"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 67983,
+          "name": "4x11-000-040",
+          "bytes": 1271568,
+          "sha256": "cb58e6af637ba6d9867c899c1ddfa0a2871ce51f733224c566e2ab29ee811c6d",
+          "parts": [
+            {
+              "file": "certificates/corner/4x11-000-040.xz",
+              "bytes": 295000,
+              "sha256": "83e029b35522d8a564c935d7e083a8f845ab9fa1dbf00b2ee2fa4ca0e97a5014"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 51220,
+          "name": "4x11-040-080",
+          "bytes": 1252690,
+          "sha256": "60c41813f43148b22477ad3254f2ccd9f45abfafed8704e84fd2cda2984236b3",
+          "parts": [
+            {
+              "file": "certificates/corner/4x11-040-080.xz",
+              "bytes": 314720,
+              "sha256": "6aa9d1d1ee73df2486600054f135b8d668f50f586c036ad70f5d805f7fbfeca2"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 43086,
+          "name": "4x11-080-120",
+          "bytes": 883478,
+          "sha256": "2a38b2517336472f8cd6a8a5206ff0ac17b4b70ecc0d05907009c6527beac17f",
+          "parts": [
+            {
+              "file": "certificates/corner/4x11-080-120.xz",
+              "bytes": 246384,
+              "sha256": "e9c89b7e5c2455ce3d2c2aae9d67d4df6eb86219df2e121ec9304eda19858d1b"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 145677,
+          "name": "4x11-120-154",
+          "bytes": 2463236,
+          "sha256": "e3fa4db11e43fdabb13f893508a081e27e0cbf8dfe0470296c9127ff83ae0d22",
+          "parts": [
+            {
+              "file": "certificates/corner/4x11-120-154.xz",
+              "bytes": 630120,
+              "sha256": "581160975c7c6bee0019282481a6a9fc8dfc7174d795a5c7337e8a477b5f68ce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        4,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1694862,
+          "name": "4x12",
+          "bytes": 3389724,
+          "sha256": "00b4e11d994d53beaca59760b6bcf0160ea538d7454859b2a600ac66fe3e16a3",
+          "parts": [
+            {
+              "file": "certificates/joint/4x12.xz",
+              "bytes": 889804,
+              "sha256": "cecc58fd41cc0ac68782844fe7727741b9064192373932533cd8e7a88b6643b6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        5
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 1452226,
+          "roots": 1415884,
+          "name": "5x5",
+          "bytes": 1452226,
+          "sha256": "1c34743f8403a559581bd3e5cbfbf3bea44ac68896d303b9485c92a685c1952e",
+          "parts": [
+            {
+              "file": "certificates/shape/5x5.xz",
+              "bytes": 150900,
+              "sha256": "1555b7ebaad28fbb13083446e7c5797e1171f958398455fa9af39b1fdc0b909c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        6
+      ],
+      "reader": "shape",
+      "streams": [
+        {
+          "nodes": 26496374,
+          "roots": 25671813,
+          "name": "5x6",
+          "bytes": 26496374,
+          "sha256": "8516b21edfe9d4d2edead81e7e32eca6fd826b6afea97b1255892f53b74c798c",
+          "parts": [
+            {
+              "file": "certificates/shape/5x6.part001.xz",
+              "bytes": 947648,
+              "sha256": "ab4dc762394ad116332438367e2f78e78925b471b99c3590752024004134ece8"
+            },
+            {
+              "file": "certificates/shape/5x6.part002.xz",
+              "bytes": 1142572,
+              "sha256": "5e004c612a8cba081fb107fe0172b20ee6e99443cb1ff2d9b250e9702a4aceab"
+            },
+            {
+              "file": "certificates/shape/5x6.part003.xz",
+              "bytes": 1161308,
+              "sha256": "5c8f394d75af00ff5ee55dffb3e6d16a6964221306fa4c47b046f2daf57bc606"
+            },
+            {
+              "file": "certificates/shape/5x6.part004.xz",
+              "bytes": 144072,
+              "sha256": "c209eec1f5d9053f501b0a5830b24229a10d93bad019f696c49d050d3da8859f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        7
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 40,
+          "name": "5x7-000-040",
+          "bytes": 80,
+          "sha256": "8726e8b2f6a6b93b7117002ff0ae84f2e51929dae1be021e4c35add15d7534cf",
+          "parts": [
+            {
+              "file": "certificates/corner/5x7-000-040.xz",
+              "bytes": 72,
+              "sha256": "e8034052b73e70a104f152e309b2f3c44e480e0b49b8ddf66a13a32e760252a9"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 40,
+          "name": "5x7-040-080",
+          "bytes": 80,
+          "sha256": "fc7303b3eb643e80e728237b72fb38581235a198f7048c65ae8f9ebfb3261a0e",
+          "parts": [
+            {
+              "file": "certificates/corner/5x7-040-080.xz",
+              "bytes": 80,
+              "sha256": "ffd5c8a9fc42109fcf1e95b43a12d1855b39889f22161052bd4ee3f0c8699396"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 57903,
+          "name": "5x7-080-120",
+          "bytes": 1660514,
+          "sha256": "403b5f124998d228a67825105a8f1f7ea0b00f7f08697df0daf9d17fa316ff49",
+          "parts": [
+            {
+              "file": "certificates/corner/5x7-080-120.xz",
+              "bytes": 382076,
+              "sha256": "ff9e83cdc0125fb3283a57c159170b93f63e805cb8e68d44010e5be2305749ca"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 216655,
+          "name": "5x7-120-154",
+          "bytes": 5073306,
+          "sha256": "d59756575e20283ab010cb101dc7a4e290644cf4f33d8965f77e58c35d54c040",
+          "parts": [
+            {
+              "file": "certificates/corner/5x7-120-154.xz",
+              "bytes": 1161376,
+              "sha256": "e5112ba20786c1e30d2a9ad234457d373bd0a9bed7cb81b7bea3dd45e5089b0c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        8
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 64909,
+          "name": "5x8-000-040",
+          "bytes": 1694782,
+          "sha256": "ea2c4f2bb2058ca225354c5803eaf185f6df106ece329f66e9dea7ff1e6fb838",
+          "parts": [
+            {
+              "file": "certificates/corner/5x8-000-040.xz",
+              "bytes": 429156,
+              "sha256": "2f9ca9f9df7282a93e370c4189d8bc03cf7d6365065ea836699802c9e2c23d63"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 208600,
+          "name": "5x8-040-080",
+          "bytes": 5315624,
+          "sha256": "eec7db43c5386d31b4619a5406de091f309a419e39f6353d7a336a37890e3c3d",
+          "parts": [
+            {
+              "file": "certificates/corner/5x8-040-080.xz",
+              "bytes": 1347132,
+              "sha256": "761872d2760f30c2e773b52a33c37083d1f52b5e15ed2eb4243d5c83e01d1449"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 121689,
+          "name": "5x8-080-120",
+          "bytes": 3297244,
+          "sha256": "236a76fd9d98605b4c49f6beff4a3d733246c1d64d47d5dd6fcd09e36434667e",
+          "parts": [
+            {
+              "file": "certificates/corner/5x8-080-120.xz",
+              "bytes": 889828,
+              "sha256": "e07dfb5e808dffc159cfd23a01a5a61e87681f6436042e26f2bb5f5865a8b2c1"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 406723,
+          "name": "5x8-120-154",
+          "bytes": 10634514,
+          "sha256": "e7b9beb1ce5394dd345936bf95d060652de23d888836f0aa482eca406acdf37e",
+          "parts": [
+            {
+              "file": "certificates/corner/5x8-120-154.part001.xz",
+              "bytes": 2220244,
+              "sha256": "77c40f6510b9b543565856cbaa944866bc4c143ba40fc155a1fb24bb76b7fe5e"
+            },
+            {
+              "file": "certificates/corner/5x8-120-154.part002.xz",
+              "bytes": 612776,
+              "sha256": "ab813b4e45adce86c764792e50e9ecceda0788a82206aadfba9d04f2303691b6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        9
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 96654,
+          "name": "5x9-000-040",
+          "bytes": 2638412,
+          "sha256": "3dec9734aa0c9c2c62daf6ebf2c781bcc55ddcb9796a86fde483c7190cb14abd",
+          "parts": [
+            {
+              "file": "certificates/corner/5x9-000-040.xz",
+              "bytes": 686744,
+              "sha256": "d6b63a38e291e0977147e79f0b523d164718609c33f6c18e4dcc2ff8fa15f881"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 104138,
+          "name": "5x9-040-080",
+          "bytes": 2870886,
+          "sha256": "e00d9dc3eb5be759758038902bcb10727e863618dea8c23d40855357a62436da",
+          "parts": [
+            {
+              "file": "certificates/corner/5x9-040-080.xz",
+              "bytes": 724192,
+              "sha256": "082a0cbdb8b43d143eb89d7ea309278745bb33f8dd7f5e855951ab7a67d5f7d0"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 69945,
+          "name": "5x9-080-120",
+          "bytes": 1968824,
+          "sha256": "26a503cee4027fab4386bdce662ae5a80c6eb7a85e723960aab7f842bb730aa0",
+          "parts": [
+            {
+              "file": "certificates/corner/5x9-080-120.xz",
+              "bytes": 512724,
+              "sha256": "64b924dffd9da614570ac5a4928c81a376f06a6d800d47b9fe139c7403bd0f90"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 179480,
+          "name": "5x9-120-154",
+          "bytes": 5469022,
+          "sha256": "9d93c92638558cf41854b460841783f7d5017af6252bc92c2437c4f4f76fb1c5",
+          "parts": [
+            {
+              "file": "certificates/corner/5x9-120-154.xz",
+              "bytes": 1450880,
+              "sha256": "6056696a46f65bae7e7483ff9866ef721d70548d72dc15e023d2f0439eb1a1fc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 131492,
+          "name": "5x10-000-040",
+          "bytes": 4066030,
+          "sha256": "2d8e1d3525a3cef2235e9036a0393c2f77a15f833acbe0d92c7eb4c9d0ae1478",
+          "parts": [
+            {
+              "file": "certificates/corner/5x10-000-040.xz",
+              "bytes": 1166228,
+              "sha256": "89c6cfe86082bec988297ff7d6e4860b918056f6b4392982628c1dc1c7083c17"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 200316,
+          "name": "5x10-040-080",
+          "bytes": 6334222,
+          "sha256": "b37c9181f705e65f852b888c12531c14b0cd07b9e35484fb48d710330807f386",
+          "parts": [
+            {
+              "file": "certificates/corner/5x10-040-080.xz",
+              "bytes": 1720320,
+              "sha256": "777fe547a84caedc810cb1e1a9a87557da139b0b69b63adb368e58dd0509e9ad"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 164393,
+          "name": "5x10-080-120",
+          "bytes": 5403868,
+          "sha256": "9cc443f86c3766f5b29148fc1b5731d53119adcf8b8ab5174c6e78f5d4d2f4b2",
+          "parts": [
+            {
+              "file": "certificates/corner/5x10-080-120.xz",
+              "bytes": 1546532,
+              "sha256": "787ebfc6d14e357170458e04f6019a2a80c2019d3f10a57d8d8f9cf2c11034bb"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 387644,
+          "name": "5x10-120-154",
+          "bytes": 12425348,
+          "sha256": "0d84903b4a850e9571d00cc133c07be3c3748fb08b7efd4cdf74f764bbdb075e",
+          "parts": [
+            {
+              "file": "certificates/corner/5x10-120-154.part001.xz",
+              "bytes": 2410484,
+              "sha256": "bb6ba14ebe637fa0785b3fa0554e55a07f6cd296ad234697fbeff6b1ef44a341"
+            },
+            {
+              "file": "certificates/corner/5x10-120-154.part002.xz",
+              "bytes": 1168228,
+              "sha256": "4834e5a42392b88c3664f384858767dcfb14885831dcad312dd39b999cc9f426"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 175824,
+          "name": "5x11-000-040",
+          "bytes": 4845148,
+          "sha256": "f5ec5874f20f944509e71976b278c2d793aa6c42fc48ef175031d94780340ec7",
+          "parts": [
+            {
+              "file": "certificates/corner/5x11-000-040.xz",
+              "bytes": 1396460,
+              "sha256": "200480cfdf287c67ed4d7397a26d0011ef64e9450b5aeaa91c65e46dc4d58aee"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 226181,
+          "name": "5x11-040-080",
+          "bytes": 6287764,
+          "sha256": "ee26799fe94662bdf3a69b4350a675f34be2b97751243e57e4565e42f9b2d385",
+          "parts": [
+            {
+              "file": "certificates/corner/5x11-040-080.xz",
+              "bytes": 1749124,
+              "sha256": "4a4803ab9ca9391db4696470f3e7ddf3f9c2260e7845eb00de3505ea57bda119"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 175922,
+          "name": "5x11-080-120",
+          "bytes": 4209176,
+          "sha256": "9806bc9499caf199dc5fbefa1b991014ab98604ad34e14ff0ea6edbe6c6d44c0",
+          "parts": [
+            {
+              "file": "certificates/corner/5x11-080-120.xz",
+              "bytes": 1257524,
+              "sha256": "2a8ee3c4a7e1932735d430faa6cb2c2a87e1a06476bbb0078bbd72e76ee72786"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 331104,
+          "name": "5x11-120-154",
+          "bytes": 7584734,
+          "sha256": "dcbf52948d30fa9773d322db4338f57840cb6f2725c73a75c2c8f515aebf0608",
+          "parts": [
+            {
+              "file": "certificates/corner/5x11-120-154.xz",
+              "bytes": 2246404,
+              "sha256": "4a64ffd9bd987a7706a2a893590bcca7a2d96077a35b2f5d65bd952e02b154c8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        5,
+        12
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 52263,
+          "name": "5x12-000-040",
+          "bytes": 1042058,
+          "sha256": "92f603d5b7b5b6edf2db372f45281d1858de9c6c2545a4a5dadc81f933fb2bc8",
+          "parts": [
+            {
+              "file": "certificates/corner/5x12-000-040.xz",
+              "bytes": 311428,
+              "sha256": "82343464ee0f1f1ca763e2d80c09667b1393cf2eacaec6a6e4394528798e29a1"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 90480,
+          "name": "5x12-040-080",
+          "bytes": 2243964,
+          "sha256": "caab0b27b69f24cf8057f2addda68041ceaee8ed18be74c6bf36ece7e05f7836",
+          "parts": [
+            {
+              "file": "certificates/corner/5x12-040-080.xz",
+              "bytes": 623376,
+              "sha256": "ca28f877dc986884ff4749c651280480cd4efd98afa569a1e9f2fcaf9f10bbbe"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 69799,
+          "name": "5x12-080-120",
+          "bytes": 1987390,
+          "sha256": "bb5b0ecb6e51df1e54c7c11d0174cd409f5de113a8b1da175cb3082bfc46bf2f",
+          "parts": [
+            {
+              "file": "certificates/corner/5x12-080-120.xz",
+              "bytes": 580544,
+              "sha256": "186a0407fdf7d081156ad17bc71d36b6b63318d6e9630fd25f8d4199854829bd"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 196553,
+          "name": "5x12-120-154",
+          "bytes": 4083846,
+          "sha256": "0e122933107e7f0a9c1d55920eaf3b63d20ef8841f821e1471e249b1e08d7d4e",
+          "parts": [
+            {
+              "file": "certificates/corner/5x12-120-154.xz",
+              "bytes": 1208012,
+              "sha256": "a393cb811baad1fa4f08f9e2e0e713ecfd9ee0921465e79eccac716a9b007ebe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        6
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 26173,
+          "name": "6x6-000-040",
+          "bytes": 337334,
+          "sha256": "138908b68a5288a7e71524f2ba262c0fe48de1946300dcefa8354b05803e2d37",
+          "parts": [
+            {
+              "file": "certificates/corner/6x6-000-040.xz",
+              "bytes": 56276,
+              "sha256": "acd1985330b09a5d3458fac77af8a83747530d58550fd47f09752b8a33c47c96"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 112700,
+          "name": "6x6-040-080",
+          "bytes": 1752004,
+          "sha256": "e8a77c4dc120602948e01470ca04bc85b8ff010a893c63c99a82bfd751725b7a",
+          "parts": [
+            {
+              "file": "certificates/corner/6x6-040-080.xz",
+              "bytes": 278960,
+              "sha256": "fe30e86ec844e4cd95b313c69a6e898e98476e9fced76144ae580a4e154965c7"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            92
+          ],
+          "nodes": 65084,
+          "name": "6x6-080-092",
+          "bytes": 1040806,
+          "sha256": "365847e53d22a63aa6c8b8e7f25cbe3ad4e86ea882439c9dc7fbe808749ce1be",
+          "parts": [
+            {
+              "file": "certificates/corner/6x6-080-092.xz",
+              "bytes": 179072,
+              "sha256": "093214cdfadefc696db1d45611ff6ae1e82fae2a8316b87c573407ef4fcf53b9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        7
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 3313622,
+          "name": "6x7",
+          "bytes": 6627244,
+          "sha256": "0cfa91482050faf541dd5a7f5f4706276f13a7d03dbc5f95a592dbbc890479e5",
+          "parts": [
+            {
+              "file": "certificates/joint/6x7.xz",
+              "bytes": 1309248,
+              "sha256": "02edda634e33ee96a11645e21d9005a40a34dd7c6ddc239c80a4f9fdd7038387"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        8
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 33567,
+          "name": "6x8-000-040",
+          "bytes": 1277050,
+          "sha256": "df9d7dcf67490ff005963d42f38aa887658e042c3a3d8e37852b3bfc8b40199a",
+          "parts": [
+            {
+              "file": "certificates/corner/6x8-000-040.xz",
+              "bytes": 344936,
+              "sha256": "5b49a3d022c52a7eaa2f052d5ee73033dd6551fdc0575164eadf7ef5844aee0c"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 82440,
+          "name": "6x8-040-080",
+          "bytes": 2359492,
+          "sha256": "332c1923e0e8cef500a4bd227dbe99c170c8d04a8e0e96bf02a32674a71bb2c2",
+          "parts": [
+            {
+              "file": "certificates/corner/6x8-040-080.xz",
+              "bytes": 609524,
+              "sha256": "e95e64c3b7edd63ff8f4eb98b407f511c3b50a67e0ab2892c21ce32cd1e8fb66"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 38648,
+          "name": "6x8-080-120",
+          "bytes": 1341018,
+          "sha256": "9a93b2e516b2f78933517a8ec5f420e6fb27f4535fc266e38a1a6deb6fd0e71e",
+          "parts": [
+            {
+              "file": "certificates/corner/6x8-080-120.xz",
+              "bytes": 362568,
+              "sha256": "445e92d81be0970b960fc1619d08df298ebe0f4e239e1f0f09e86d18881480cd"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 130369,
+          "name": "6x8-120-154",
+          "bytes": 3667668,
+          "sha256": "d5fc8bbfb1fc8be7b4142394716823a8bd967d74cc770b76bb7c42b4a929a1eb",
+          "parts": [
+            {
+              "file": "certificates/corner/6x8-120-154.xz",
+              "bytes": 1009580,
+              "sha256": "3e1c52569539d8b2e51b70b74a23421fe594c083e588034ee0919446f3d2be42"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        9
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 233551,
+          "name": "6x9-000-040",
+          "bytes": 7992354,
+          "sha256": "652712adbaa2bc102e12c35be9eae1ca368533e3cfd15d462250d0bb8aeff6d2",
+          "parts": [
+            {
+              "file": "certificates/corner/6x9-000-040.xz",
+              "bytes": 2401700,
+              "sha256": "434b72d29815f00c52133d19c9df0fa0a8a16884ed02fbc4c2b97b8b97779e9f"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 270527,
+          "name": "6x9-040-080",
+          "bytes": 8660666,
+          "sha256": "cdc0108f3997c7e4d37b41d5a845c19cd91f7d80c09d7575fd41569d6c41485f",
+          "parts": [
+            {
+              "file": "certificates/corner/6x9-040-080.part001.xz",
+              "bytes": 2415752,
+              "sha256": "77fec37e390434670432a59f12b1fa05b0fa421dc4732c81b483f3b31a675289"
+            },
+            {
+              "file": "certificates/corner/6x9-040-080.part002.xz",
+              "bytes": 84688,
+              "sha256": "1f314f7a4cda37dd593c7cc9f1b78875944e38dbe551b848223bf83cdd867b89"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 197866,
+          "name": "6x9-080-120",
+          "bytes": 6567246,
+          "sha256": "b56cbd6b4d81a5e4111f33f190aa0c60e0bd7742084cab8f970a11aa03f3b35a",
+          "parts": [
+            {
+              "file": "certificates/corner/6x9-080-120.xz",
+              "bytes": 2001172,
+              "sha256": "c2d3e9b680db4236e97debee22807c7693753b022120e1b9cf24380a213d8496"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 428993,
+          "name": "6x9-120-154",
+          "bytes": 13624466,
+          "sha256": "f62643e90edab8aba4077fa2e6d1802fb2584b883c71dc0b7d7bffab4f501f2f",
+          "parts": [
+            {
+              "file": "certificates/corner/6x9-120-154.part001.xz",
+              "bytes": 2518980,
+              "sha256": "e0a60f4926155a420b33a7c4047786354c92cfcb022be06cf94dedd44134f9c3"
+            },
+            {
+              "file": "certificates/corner/6x9-120-154.part002.xz",
+              "bytes": 1551428,
+              "sha256": "ee290597a2d5071315b553f4743066c626e046bc35b2ad7bf6da74baeb596206"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 224003,
+          "name": "6x10-000-040",
+          "bytes": 7214056,
+          "sha256": "b2d756feff1e288a794abe5e4bbca25d50ea7739489c91b642550061dce61dbd",
+          "parts": [
+            {
+              "file": "certificates/corner/6x10-000-040.xz",
+              "bytes": 2272468,
+              "sha256": "d8562148fdd07d03c8ce9d8bbb80a38981a299cdb1e35deb593cfede845a139d"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 349181,
+          "name": "6x10-040-080",
+          "bytes": 11067990,
+          "sha256": "0e79714eff7b0b07665f02303093cbf74550ecc6b7f117597b78fa8541e54fe1",
+          "parts": [
+            {
+              "file": "certificates/corner/6x10-040-080.part001.xz",
+              "bytes": 2497884,
+              "sha256": "590e6b5ebcce27097605211e2edc1185078c10f4fc1dafeaffa9c25288acc34c"
+            },
+            {
+              "file": "certificates/corner/6x10-040-080.part002.xz",
+              "bytes": 825392,
+              "sha256": "ac86f0bfea3c790c50f3334ee30124bdee5abbaef6bf64a31024dd1dac60e06c"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 237061,
+          "name": "6x10-080-120",
+          "bytes": 6923164,
+          "sha256": "e34f417925c40de11c93d2450d936662f3382940b4041af6c5f5e1cdccdaf7bc",
+          "parts": [
+            {
+              "file": "certificates/corner/6x10-080-120.xz",
+              "bytes": 2209644,
+              "sha256": "f1485f489b66a820ce3e4df2ff54b5ea3f359dfe0b6ae97e6b94b04a2c980023"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 452122,
+          "name": "6x10-120-154",
+          "bytes": 12806382,
+          "sha256": "ba799194f08f8752b8809b81ac27633b3721bd87ed082572de5eb08cd25d8acd",
+          "parts": [
+            {
+              "file": "certificates/corner/6x10-120-154.part001.xz",
+              "bytes": 2644256,
+              "sha256": "8dc58b78dda97a4a3680fbd6d73cd976e03f7c13c6ec11c261747710ec0f9910"
+            },
+            {
+              "file": "certificates/corner/6x10-120-154.part002.xz",
+              "bytes": 1382776,
+              "sha256": "2f007375c7afabaee6f1b7ead59cbf0c91fbd23b9456169a99ce507791e6e7c1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 190924,
+          "name": "6x11-000-040",
+          "bytes": 5233664,
+          "sha256": "5167c7371e41f662901dd7fbe5171925fe955ade2794bdde451cc0a8d4eb828b",
+          "parts": [
+            {
+              "file": "certificates/corner/6x11-000-040.xz",
+              "bytes": 1653624,
+              "sha256": "1167b833f55be0922389743957488b069e476142d22481e383ae4749c245ba67"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 332016,
+          "name": "6x11-040-080",
+          "bytes": 10181704,
+          "sha256": "d8b36bcef09f230748c2631896958434eb517e54c5d6117562a7c4d203ed4b10",
+          "parts": [
+            {
+              "file": "certificates/corner/6x11-040-080.part001.xz",
+              "bytes": 2504876,
+              "sha256": "5d489c46567e2ca20bab15ec08d310d8cefa19ed823766608887003775d20d4a"
+            },
+            {
+              "file": "certificates/corner/6x11-040-080.part002.xz",
+              "bytes": 544040,
+              "sha256": "9e5486bd429425622289b5868caf6565ee5f8903a528332217a577a420397124"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 200222,
+          "name": "6x11-080-120",
+          "bytes": 5962910,
+          "sha256": "f4ab8efff5fcb583a0c0230e6ed4e77b4bdb802d3c881845083395fd06cdc427",
+          "parts": [
+            {
+              "file": "certificates/corner/6x11-080-120.xz",
+              "bytes": 1912384,
+              "sha256": "88d98e367706e1db01ccede1b92cbbbc874d431c8b1f3e3c94ff150eb11650d4"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 464129,
+          "name": "6x11-120-154",
+          "bytes": 12743510,
+          "sha256": "cb357ac598485295fab4b7a59ee6bbe861f49bbf2df52be2ec318f225dc3fffe",
+          "parts": [
+            {
+              "file": "certificates/corner/6x11-120-154.part001.xz",
+              "bytes": 2641148,
+              "sha256": "2a7a20b9d346ba92c1becb253fa95ed965578cc2fc76070a6315d088d0e5d9b0"
+            },
+            {
+              "file": "certificates/corner/6x11-120-154.part002.xz",
+              "bytes": 1356616,
+              "sha256": "815aa9f9085e648af630f6c06b69b2108c08677bc0a537a32b66fbb1a8472a2b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        6,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1275734,
+          "name": "6x12",
+          "bytes": 2551468,
+          "sha256": "5abcf7ff4036e55b82a49d2ebe210310fadb359bc6822817a02f016d13dadd44",
+          "parts": [
+            {
+              "file": "certificates/joint/6x12.xz",
+              "bytes": 855312,
+              "sha256": "88133a803f2dbcf2f3435eebadfc373e6b41a03a6c8e266338d4c57b719bcfad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        7
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1167884,
+          "name": "7x7",
+          "bytes": 2335768,
+          "sha256": "edf4f0ffe37d02cc6706a45a27b3917b085f4db5dcd14c73dd4a77bfa62f8789",
+          "parts": [
+            {
+              "file": "certificates/joint/7x7.xz",
+              "bytes": 200280,
+              "sha256": "9850b969148d4d2930e7a53b9356535e204d16faf016032e069b19e805a68421"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        8
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 12269,
+          "name": "7x8-000-040",
+          "bytes": 511612,
+          "sha256": "e35088dfb3f822f129875ed908752af1b158aa7b542dedc786dfdc7cfd5b7981",
+          "parts": [
+            {
+              "file": "certificates/corner/7x8-000-040.xz",
+              "bytes": 152208,
+              "sha256": "4c500aa4d585f64f43e388bf09cbb2e4762f457cd94d1936c14dfc128b49fd58"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 7345,
+          "name": "7x8-040-080",
+          "bytes": 297842,
+          "sha256": "6345ea41393f77cea1a1df43d3b49bdb8b7a1be3e073cafd87af73865a218309",
+          "parts": [
+            {
+              "file": "certificates/corner/7x8-040-080.xz",
+              "bytes": 87564,
+              "sha256": "8d93d2832bf7c114ec6a57ab3429d4b282e925b745fffb86bfe6112cb8527ee4"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 1474,
+          "name": "7x8-080-120",
+          "bytes": 58402,
+          "sha256": "f73fe34a7a425e2919556b7f6456f07f1008de2433968bf5d9cb254ce7988c28",
+          "parts": [
+            {
+              "file": "certificates/corner/7x8-080-120.xz",
+              "bytes": 18128,
+              "sha256": "0ff1fda31e2d3f78f7bb3f6de75e2408b79e9090caf0abb1e3f16c2451a9f02e"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 158639,
+          "name": "7x8-120-154",
+          "bytes": 4639864,
+          "sha256": "549b7be2529dd86152e8cc9b26f59cf0f46ab1861a8e4dcec3bc264fc5319982",
+          "parts": [
+            {
+              "file": "certificates/corner/7x8-120-154.xz",
+              "bytes": 1295444,
+              "sha256": "a6d1bbc5e54d0033bc24f55e73351179bd9a4ddee838f43c5183e6ea210f946c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        9
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 40557,
+          "name": "7x9-000-040",
+          "bytes": 1442986,
+          "sha256": "269b9439878b285ff58f93bccb41ef9abbcbacf821091780d4bf36ecfd9ed981",
+          "parts": [
+            {
+              "file": "certificates/corner/7x9-000-040.xz",
+              "bytes": 464140,
+              "sha256": "e5443256fac27bbe8a24c8816d2b43b69e0dc82fe1fd0d23d1cfde7a29d0cdc8"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 20125,
+          "name": "7x9-040-080",
+          "bytes": 707174,
+          "sha256": "540cf64fcb2f8d322c1340f85ddff2ac09127ae1f5d6e9277dd6188b5f116948",
+          "parts": [
+            {
+              "file": "certificates/corner/7x9-040-080.xz",
+              "bytes": 217428,
+              "sha256": "7d8ceb0f2bdaa22995ee7fca30909f611faa6838c8d7ed6ee3d754bc29370b82"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 6001,
+          "name": "7x9-080-120",
+          "bytes": 193524,
+          "sha256": "677f99966a4606032b2e6baff5eb9f32658d922d728216ff1de0c3e4f7d5cbc8",
+          "parts": [
+            {
+              "file": "certificates/corner/7x9-080-120.xz",
+              "bytes": 63520,
+              "sha256": "8dd9336c9b6cf9ae2be787ffa78354613e2c6dc316e7fefc516cf7b9af91195d"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 369396,
+          "name": "7x9-120-154",
+          "bytes": 10897604,
+          "sha256": "34aa5a042c69b7214a47823cdf095e1fbbd4ecc4620bf823919f6fcc050243fe",
+          "parts": [
+            {
+              "file": "certificates/corner/7x9-120-154.part001.xz",
+              "bytes": 2539872,
+              "sha256": "1d073d99cc0e1c48cb9392f1e6ea29b3265b297720d4def10b6fb54a77bd1ecd"
+            },
+            {
+              "file": "certificates/corner/7x9-120-154.part002.xz",
+              "bytes": 767712,
+              "sha256": "487c724fa21058c67292f6cd94019603f77f3999d797a4e054b3f3504f57c4a2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 70787,
+          "name": "7x10-000-040",
+          "bytes": 2374212,
+          "sha256": "7290d3c7c774d68c3ecd1c0b770a7fa866e4794784add623ac3a6ea111527519",
+          "parts": [
+            {
+              "file": "certificates/corner/7x10-000-040.xz",
+              "bytes": 784992,
+              "sha256": "cc3ab1b25e75e257ec93b3b57aac168df28b63c9c1f09b26a769720bdd227c2b"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 43367,
+          "name": "7x10-040-080",
+          "bytes": 1471916,
+          "sha256": "969e730e9a8d294a59bdab4bf3d910b7750e410b682eb942ed6b2bc797b69adb",
+          "parts": [
+            {
+              "file": "certificates/corner/7x10-040-080.xz",
+              "bytes": 466524,
+              "sha256": "0ca8ab9866b16d0a16afd8f411ae7988dd4076c974a67b632491f437581c0329"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 9185,
+          "name": "7x10-080-120",
+          "bytes": 246110,
+          "sha256": "730b11d962123283b8b8542aafe613e62f8d6e2e4afef30772733b3369a61c7f",
+          "parts": [
+            {
+              "file": "certificates/corner/7x10-080-120.xz",
+              "bytes": 85124,
+              "sha256": "f13409b8e43422ccc97987d824b96191c139fe9bd0715496a0563bbfc44803e4"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 702232,
+          "name": "7x10-120-154",
+          "bytes": 19817272,
+          "sha256": "157ad1e1691fe8aeca93e69c1219fd22c0ec5acbf8521aa807ae96c8c6965eff",
+          "parts": [
+            {
+              "file": "certificates/corner/7x10-120-154.part001.xz",
+              "bytes": 2642400,
+              "sha256": "f80b73a6239a2474f92bab976c2bc3017faf0ffe625fb6a9df0e2f1bd3c555bd"
+            },
+            {
+              "file": "certificates/corner/7x10-120-154.part002.xz",
+              "bytes": 2631436,
+              "sha256": "129af35f6e8df3ee69b6186512c901df9fb24db35e44421648146841e20f98e8"
+            },
+            {
+              "file": "certificates/corner/7x10-120-154.part003.xz",
+              "bytes": 965224,
+              "sha256": "c9937c52a465e0b4d06ae65c46b725c4bc29c125a319834fc93f99136813e665"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 39324,
+          "name": "7x11-000-040",
+          "bytes": 1241396,
+          "sha256": "aaab636fb2463da0d9c750cc2231b77cd349f2eed9469d7d14b5e9110087e2a0",
+          "parts": [
+            {
+              "file": "certificates/corner/7x11-000-040.xz",
+              "bytes": 398376,
+              "sha256": "8b90950db9bee4ab0149b0fab8f489d55b96b7df87dce8b59fe3df1d84bff573"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 23113,
+          "name": "7x11-040-080",
+          "bytes": 755434,
+          "sha256": "5d077bc1d5a222d89c7e6e9af90a15b4a3a87a0bd84af026d3355093f6a87ce1",
+          "parts": [
+            {
+              "file": "certificates/corner/7x11-040-080.xz",
+              "bytes": 232468,
+              "sha256": "5f740c93222b38ea3a8d51b3f671d524e50696aead2756c28308a9b072fdc65c"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 3129,
+          "name": "7x11-080-120",
+          "bytes": 71332,
+          "sha256": "ac2ba8594d9b7680121060755c299d38ed917eef262a090f9cd92f0e9fe874f4",
+          "parts": [
+            {
+              "file": "certificates/corner/7x11-080-120.xz",
+              "bytes": 25144,
+              "sha256": "be0a6a61814ffc1cafadc34728fe34d795c9a48232cd690256a19cf97a8e473f"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 616891,
+          "name": "7x11-120-154",
+          "bytes": 15056304,
+          "sha256": "6f060db76f130db8dc9b94c6e5cafae20970f36ca8b1eb4af6e435848b00fae9",
+          "parts": [
+            {
+              "file": "certificates/corner/7x11-120-154.part001.xz",
+              "bytes": 2572968,
+              "sha256": "38f7f6f9387896963925a74ddfacee72509c32197ad5d46cafa1b06aa87bd855"
+            },
+            {
+              "file": "certificates/corner/7x11-120-154.part002.xz",
+              "bytes": 2017668,
+              "sha256": "2ef0e2a9d33e189997e8145bf8d39f54acd18dd302c207b0995014e138696a8f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        7,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 1239454,
+          "name": "7x12",
+          "bytes": 2478908,
+          "sha256": "cb7fdd064a9495f2c4904512abc1c8d6d65d69daba328d96b001c7241ad08492",
+          "parts": [
+            {
+              "file": "certificates/joint/7x12.xz",
+              "bytes": 606756,
+              "sha256": "46e7dd391ae49edba24b7b0d65ee5b9eaaab0ae28fe0ba32eea2cb70d3539f62"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        8,
+        8
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 114686,
+          "name": "8x8-000-040",
+          "bytes": 3648928,
+          "sha256": "1de3b7e776d689abb6a9566c84a9b6df1fd6a0c19c912180460d84f8f2c7726b",
+          "parts": [
+            {
+              "file": "certificates/corner/8x8-000-040.xz",
+              "bytes": 1122724,
+              "sha256": "43100666f71712221bdcbeef74ba313d3da9e9ecb59d19466a7c3890186d14db"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 146313,
+          "name": "8x8-040-080",
+          "bytes": 4399894,
+          "sha256": "94b2966b05b3dc2c4e0c936df8dd56ae140f492b8079655c898ef9ffc7609dc9",
+          "parts": [
+            {
+              "file": "certificates/corner/8x8-040-080.xz",
+              "bytes": 1268096,
+              "sha256": "386d1aefd49bca9cdbe6641ca548fa8cb451f9c030520a38c58fd981b85e7a71"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            92
+          ],
+          "nodes": 285439,
+          "name": "8x8-080-092",
+          "bytes": 9057190,
+          "sha256": "873e2135570f016caddece5f4c6967e6bc1b681d4bf54fe810d9d4fa570bd45d",
+          "parts": [
+            {
+              "file": "certificates/corner/8x8-080-092.part001.xz",
+              "bytes": 2512088,
+              "sha256": "f704e9485977816cd2244dddd37779f26e9f6fcf9463a41909a1fbe7c431e7c5"
+            },
+            {
+              "file": "certificates/corner/8x8-080-092.part002.xz",
+              "bytes": 198128,
+              "sha256": "050d2b0053ac5254d821f939fdd2dbd178a1160db0b817563e76060078ad8bd3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        8,
+        9
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 371067,
+          "name": "8x9-000-040",
+          "bytes": 13110088,
+          "sha256": "557094aa43c4823b7f0242608d58abeb9f8260c2d1888a193241bce81a0e0a9d",
+          "parts": [
+            {
+              "file": "certificates/corner/8x9-000-040.part001.xz",
+              "bytes": 2640928,
+              "sha256": "93d33a1a19f6e81c691fb6d8962e2ee2c0a77ac73b20bb0a05f515cce72b1576"
+            },
+            {
+              "file": "certificates/corner/8x9-000-040.part002.xz",
+              "bytes": 1523760,
+              "sha256": "6c94cb1f2eee8114a4c6bf15cbf644119fd2a3abcf532424f60837857bbf0d2b"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 266394,
+          "name": "8x9-040-080",
+          "bytes": 9183904,
+          "sha256": "022f7586fa1d7dad3a6ea3432353a7863f2616553d373ea6303aaf806e7ee059",
+          "parts": [
+            {
+              "file": "certificates/corner/8x9-040-080.part001.xz",
+              "bytes": 2515372,
+              "sha256": "3633326f6bd192e7888d6572b3083a256889d19a9f1e135025bac4593a1ef17f"
+            },
+            {
+              "file": "certificates/corner/8x9-040-080.part002.xz",
+              "bytes": 257628,
+              "sha256": "51434867e5e41ea6822cae9c4f166ae74cb63ceca2deb9be5c68a9dba01bc7f4"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 185655,
+          "name": "8x9-080-120",
+          "bytes": 6957420,
+          "sha256": "d45fb194b8139a45e7514e2fc270b5f966460281587066d1601da2183f9c991d",
+          "parts": [
+            {
+              "file": "certificates/corner/8x9-080-120.xz",
+              "bytes": 2256960,
+              "sha256": "f7e97193adf0d365022aa38978665265f2eabe0fdf10a3dd3f1755b9ff95006a"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 1188996,
+          "name": "8x9-120-154",
+          "bytes": 39721622,
+          "sha256": "b0c525a229d0b643bda70795938e548fb192371cf1cbe2525dbdfc9e16a3b683",
+          "parts": [
+            {
+              "file": "certificates/corner/8x9-120-154.part001.xz",
+              "bytes": 2745856,
+              "sha256": "84173143f4d9fc67dfde38ba81259efdb998f92274b432960f458a6841f0d86f"
+            },
+            {
+              "file": "certificates/corner/8x9-120-154.part002.xz",
+              "bytes": 2716104,
+              "sha256": "068cd0d69876cf0819fd5c63258b7ab4836af9cdd0c5f2603871d6afd6357d5f"
+            },
+            {
+              "file": "certificates/corner/8x9-120-154.part003.xz",
+              "bytes": 2676936,
+              "sha256": "bce15fb3ffcdb6fb4a46b5145848a0e83ded8d6ea77134c98808a00d11f0d31a"
+            },
+            {
+              "file": "certificates/corner/8x9-120-154.part004.xz",
+              "bytes": 2587700,
+              "sha256": "d624ee4df376704dadf08f3754c66b17a6dd8455c15aa9611949bba1d5779a4a"
+            },
+            {
+              "file": "certificates/corner/8x9-120-154.part005.xz",
+              "bytes": 1970320,
+              "sha256": "d63c8a43c5260eba0484df1776056bef37f9a6e9c96425ac92f8cf7aeeafe0e4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        8,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 253022,
+          "name": "8x10-000-040",
+          "bytes": 7961738,
+          "sha256": "a0089c325bca7923a7bb41f263f646cc9dd13d66f65463a9ae81cdb355cd6628",
+          "parts": [
+            {
+              "file": "certificates/corner/8x10-000-040.xz",
+              "bytes": 2669016,
+              "sha256": "9ad8c2b2639348626f18586b7f5b34edae2696f519d1072d4ac70462a30a5e3a"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 451894,
+          "name": "8x10-040-080",
+          "bytes": 15694852,
+          "sha256": "aa785af2e5f46a794e6107ecea741406943e35962656466ac5931dbc44216689",
+          "parts": [
+            {
+              "file": "certificates/corner/8x10-040-080.part001.xz",
+              "bytes": 2627820,
+              "sha256": "cb649c32dcf73d8b2f66198239f329308085a37aeef0f946c1c6b9a60b1cbbc2"
+            },
+            {
+              "file": "certificates/corner/8x10-040-080.part002.xz",
+              "bytes": 2323916,
+              "sha256": "d4e3408cbdc03fb5f142bbe057445f6be790f7b204cbf1f7b680cf41809adf78"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 351485,
+          "name": "8x10-080-120",
+          "bytes": 12167920,
+          "sha256": "217d8ce630b70b5b43253b09ea4d773099008aab01d7e2950ff1ea88f32ac23e",
+          "parts": [
+            {
+              "file": "certificates/corner/8x10-080-120.part001.xz",
+              "bytes": 2816400,
+              "sha256": "0bf92e4ed9053b5f25121f4ae420ba54df48006d9f06a58d8eb8473a36c68535"
+            },
+            {
+              "file": "certificates/corner/8x10-080-120.part002.xz",
+              "bytes": 1258452,
+              "sha256": "3710a452c0e3c9253b7ee9e1d3ca70160a672bf170440a6c69eac311e285f072"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 1800158,
+          "name": "8x10-120-154",
+          "bytes": 57372768,
+          "sha256": "25f89ab9f570f03274ad20a71f577cacf7c0aba1dcb70e1e98336bab9839f798",
+          "parts": [
+            {
+              "file": "certificates/corner/8x10-120-154.part001.xz",
+              "bytes": 2859252,
+              "sha256": "1826f21caa9a685c67317c6ff90fadbe6b65a4678add47505595ce9530080f18"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part002.xz",
+              "bytes": 2864340,
+              "sha256": "7c4ed5ea753b3f1f7011c2cdedbfa44134cddc69c1c8c82166678ef7dd555196"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part003.xz",
+              "bytes": 2862108,
+              "sha256": "2e0f25da33a3a195ed936e8b60a382c46dfe9a40f7fd31299a99acdd7ed185fa"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part004.xz",
+              "bytes": 2799708,
+              "sha256": "03df8a6f121e763f674964fcdf2d33d86e913def317474e7940b328340091fc8"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part005.xz",
+              "bytes": 2789904,
+              "sha256": "996923ef96dfdb1295887cb6d2659f3cebe541679376fe5e6969ac18f7c00416"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part006.xz",
+              "bytes": 2788100,
+              "sha256": "65cd6331d29b56d14a22637d7b34da0a17002b25acf34f7650e81c4e242141f5"
+            },
+            {
+              "file": "certificates/corner/8x10-120-154.part007.xz",
+              "bytes": 2377752,
+              "sha256": "19689d277789842900f7431192bd9dc519fe2d6de97d600e4837ee9a03ebc610"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        8,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 257419,
+          "name": "8x11-000-040",
+          "bytes": 7150406,
+          "sha256": "86771159d92d9bd4b3a5094f691b9fe046c1c7aabe6110ab27a27513701d981d",
+          "parts": [
+            {
+              "file": "certificates/corner/8x11-000-040.xz",
+              "bytes": 2351088,
+              "sha256": "128d952f38f462e45b50cb08e5019a819dbd71494d4c0789925be504b55d52f7"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 560738,
+          "name": "8x11-040-080",
+          "bytes": 19326498,
+          "sha256": "24ed07690a65c08af2dde6276574d4ca71214cba26ace04eda281768e43988fa",
+          "parts": [
+            {
+              "file": "certificates/corner/8x11-040-080.part001.xz",
+              "bytes": 2648256,
+              "sha256": "196c46daa8e7a7322a610bc9a351e588604d0888a68dae8eafc0c0d234bc7e67"
+            },
+            {
+              "file": "certificates/corner/8x11-040-080.part002.xz",
+              "bytes": 2670268,
+              "sha256": "493565bfdf24d5b9ab1b7f480ba9c806b13482e96fe54b6dcae04709d18a1db5"
+            },
+            {
+              "file": "certificates/corner/8x11-040-080.part003.xz",
+              "bytes": 861488,
+              "sha256": "b49b19db7d7c9c82eeb9e74fd95fe744855fb3614f71caf9be2e6b2dca1cd5b3"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 417552,
+          "name": "8x11-080-120",
+          "bytes": 12948906,
+          "sha256": "c5f889ee7d52aec9c870579da27812a3eae70f03744a3f4cef5d034cadd2511b",
+          "parts": [
+            {
+              "file": "certificates/corner/8x11-080-120.part001.xz",
+              "bytes": 2847272,
+              "sha256": "538233ac72d87ef1c33f62e00d230eef6a47b33e494698760836845145c385d2"
+            },
+            {
+              "file": "certificates/corner/8x11-080-120.part002.xz",
+              "bytes": 1546160,
+              "sha256": "9dec97dc0fa7daaac8ba17d7976cea29736b92a223b938b8e786e54c1c21c55f"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 1443866,
+          "name": "8x11-120-154",
+          "bytes": 39302472,
+          "sha256": "fba2ab65108795c7814169e85251ed55cad97842fe522a57bc8c986bb84895b1",
+          "parts": [
+            {
+              "file": "certificates/corner/8x11-120-154.part001.xz",
+              "bytes": 2878256,
+              "sha256": "0dc922d86e51ee79e35073ce13ccb087feb4544b3ab171f36c2fc0c79cf4c638"
+            },
+            {
+              "file": "certificates/corner/8x11-120-154.part002.xz",
+              "bytes": 2876796,
+              "sha256": "269aa210d8ed9f257efc19ccacaf46dd899cb17fbcd6ebfc910a6a0e5abdcf30"
+            },
+            {
+              "file": "certificates/corner/8x11-120-154.part003.xz",
+              "bytes": 2743404,
+              "sha256": "0a75e2b2a450edae3a22ee64e2a60d7624cc75f1bf401abc583cf6195ee8d7b6"
+            },
+            {
+              "file": "certificates/corner/8x11-120-154.part004.xz",
+              "bytes": 2744660,
+              "sha256": "f6871fb36bced5a76236f522501793b5f6d541d34b9daac7c04235f302a046b5"
+            },
+            {
+              "file": "certificates/corner/8x11-120-154.part005.xz",
+              "bytes": 1912824,
+              "sha256": "d32c17253c77ae85b66e58ed4aa85643cfb51ea8cb7f1edbd676156e45a968d7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        8,
+        12
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 2161280,
+          "name": "8x12",
+          "bytes": 4322560,
+          "sha256": "dbac28dab6bb1f1bf70ef79a9a85b97c83f4d14e7acc2ec7eee1124911d21984",
+          "parts": [
+            {
+              "file": "certificates/joint/8x12.xz",
+              "bytes": 1528072,
+              "sha256": "59430cbc8fb46f66bed86ccf675b30b7be3e4ce961a6d8c14b7ed046767cdb36"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        9,
+        9
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 172417,
+          "name": "9x9-000-040",
+          "bytes": 4824078,
+          "sha256": "ae54057f0057db65dd407d48446201485f052aaeb672798ad4d2eb383c2963e5",
+          "parts": [
+            {
+              "file": "certificates/corner/9x9-000-040.xz",
+              "bytes": 1621876,
+              "sha256": "df92ad9e45978917533c96b9c47525edbc075a684a435a3fff2bd76393125c84"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 269554,
+          "name": "9x9-040-080",
+          "bytes": 8503172,
+          "sha256": "49315887d7e98e3f356f2a612b2797ec4f2aed5d79dbdc8965b29c6b417b8506",
+          "parts": [
+            {
+              "file": "certificates/corner/9x9-040-080.part001.xz",
+              "bytes": 2616728,
+              "sha256": "f493a75201bbd07d8bf6b0c4ee1b79efce1811b1ba2b0df62c532232769af86f"
+            },
+            {
+              "file": "certificates/corner/9x9-040-080.part002.xz",
+              "bytes": 40456,
+              "sha256": "3be8cee9b1c4cadbaa2e43a175e25423927f8d0eb5413bed85c21550a7e12e03"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            92
+          ],
+          "nodes": 733166,
+          "name": "9x9-080-092",
+          "bytes": 19581276,
+          "sha256": "8cf14e2b27a940880744300b98768d4874bc2afa715f61d2083f4d34d1ab18fd",
+          "parts": [
+            {
+              "file": "certificates/corner/9x9-080-092.part001.xz",
+              "bytes": 2762428,
+              "sha256": "0346338ada769b9d5d6a52bd920bd1902e8bb52fc0d16ff9bb7f7714857748e1"
+            },
+            {
+              "file": "certificates/corner/9x9-080-092.part002.xz",
+              "bytes": 2657876,
+              "sha256": "fcfd371726d0a6e1b9c688dd5479d90cf00314ef4df2f31ad1f905062ec9c4b2"
+            },
+            {
+              "file": "certificates/corner/9x9-080-092.part003.xz",
+              "bytes": 896200,
+              "sha256": "80bb7a277baa43c08ae67bf96bc1ea05a799f01eba064175b75c4c8f30f55cf6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        9,
+        10
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            40
+          ],
+          "nodes": 482242,
+          "name": "9x10-000-040",
+          "bytes": 8415322,
+          "sha256": "51473ff10171c16bbeb6ca885ad0ae09e705438ad276f2b87548554a6a7bfb11",
+          "parts": [
+            {
+              "file": "certificates/corner/9x10-000-040.part001.xz",
+              "bytes": 2812064,
+              "sha256": "416133ffde6d6e3fce71412e669354ca7f96b4c602e5703f00bd8c815af58a07"
+            },
+            {
+              "file": "certificates/corner/9x10-000-040.part002.xz",
+              "bytes": 10072,
+              "sha256": "11f50a18bc4b553eb057095cbb16633f4198ecd13561c623ae5075a5b2953a73"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            40,
+            80
+          ],
+          "nodes": 506604,
+          "name": "9x10-040-080",
+          "bytes": 14400620,
+          "sha256": "ad5491cea95c25b230eeb5ca9a4f1540ec46c2d66858779e9ae90796d17985ea",
+          "parts": [
+            {
+              "file": "certificates/corner/9x10-040-080.part001.xz",
+              "bytes": 2697268,
+              "sha256": "bdffb8f36358ab0b3b93de0879eae9583b5ec26c063c8e3598485c4d1c88f462"
+            },
+            {
+              "file": "certificates/corner/9x10-040-080.part002.xz",
+              "bytes": 1971100,
+              "sha256": "2d04aaaec961ac323f63af0e54a05c1632c158a1612f22fb95fa72dd406509e7"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            80,
+            120
+          ],
+          "nodes": 420477,
+          "name": "9x10-080-120",
+          "bytes": 12491056,
+          "sha256": "2519116a11d258aa3f7c91909ee8fc76b02693da8f0bb7a4690e0e6a24b82275",
+          "parts": [
+            {
+              "file": "certificates/corner/9x10-080-120.part001.xz",
+              "bytes": 2905544,
+              "sha256": "20b2ac425b81528206a5ec85fa93cae49a46da21023aadf18d0027eda3e01c8c"
+            },
+            {
+              "file": "certificates/corner/9x10-080-120.part002.xz",
+              "bytes": 1434424,
+              "sha256": "d9446ee7a73831e52013ec2e8bc0d50a8cb005bc7152f822cdc7d75d93611b04"
+            }
+          ]
+        },
+        {
+          "root_range": [
+            120,
+            154
+          ],
+          "nodes": 1993268,
+          "name": "9x10-120-154",
+          "bytes": 45622630,
+          "sha256": "b1bf8fbecac9e686fb6d09ab67cbe99c837d6ed0fb65d0401ea097981f376dec",
+          "parts": [
+            {
+              "file": "certificates/corner/9x10-120-154.part001.xz",
+              "bytes": 2965000,
+              "sha256": "99e48312057472a308a4b16b55d3b6c9e9143c259ff3c18a8e9bd6324e1496e3"
+            },
+            {
+              "file": "certificates/corner/9x10-120-154.part002.xz",
+              "bytes": 2942180,
+              "sha256": "b832c0b93ee9becd59cf67b523ff0c6c7243233d340140c51e204efa62235a84"
+            },
+            {
+              "file": "certificates/corner/9x10-120-154.part003.xz",
+              "bytes": 2890012,
+              "sha256": "5d2a525c1d011686f5a4f4e4a43e0e2ada9b0df42f28430e3ed642b66600bbe5"
+            },
+            {
+              "file": "certificates/corner/9x10-120-154.part004.xz",
+              "bytes": 2841392,
+              "sha256": "9ccd1530864577691dceffbf98cd4a719e660196394d46d3792f32b557eac613"
+            },
+            {
+              "file": "certificates/corner/9x10-120-154.part005.xz",
+              "bytes": 2816604,
+              "sha256": "ee73d14174ba3e822fe3aa5ac5685a7161a5c9f4debc7ec966427aa09330a924"
+            },
+            {
+              "file": "certificates/corner/9x10-120-154.part006.xz",
+              "bytes": 1266808,
+              "sha256": "91b5e9b344c1eb9a9177981706f4970e15421afb4a51989fadc5050f488d9710"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        9,
+        11
+      ],
+      "reader": "packing",
+      "streams": [
+        {
+          "nodes": 8870450,
+          "name": "9x11",
+          "bytes": 203999056,
+          "sha256": "77f7fd1703a87d283fc9e4ccc62fa49abc8c882129d6546e8fd9c33700035785",
+          "parts": [
+            {
+              "file": "certificates/packing/9x11.part001.xz",
+              "bytes": 2870808,
+              "sha256": "1e588b628f9843788cf616ba4415695020787d725d35b2da2ce721aad47852d0"
+            },
+            {
+              "file": "certificates/packing/9x11.part002.xz",
+              "bytes": 2765508,
+              "sha256": "e384f2f508037de51d1125fd9ecf3733096bfa2fc4b23a8b0ade998ff5c6f4b6"
+            },
+            {
+              "file": "certificates/packing/9x11.part003.xz",
+              "bytes": 2726884,
+              "sha256": "b3b4a5c394a9b67aa505875b593d5ac2ca9c2bfc3ea67e115d80c77b4f551eb8"
+            },
+            {
+              "file": "certificates/packing/9x11.part004.xz",
+              "bytes": 2795352,
+              "sha256": "171a8e54a761ecc642a79f9a63ffc32716ed9595b4b0eb99d839872133abf0e4"
+            },
+            {
+              "file": "certificates/packing/9x11.part005.xz",
+              "bytes": 2761768,
+              "sha256": "fbffacb299f70b78bd678a57d138c2f3e3b3840fd3a856263a2304825325e153"
+            },
+            {
+              "file": "certificates/packing/9x11.part006.xz",
+              "bytes": 2843656,
+              "sha256": "5806c2aad6a0fe26c3ee5c22957a4ad7c1086b649c4a9fce4892e4f1816692e2"
+            },
+            {
+              "file": "certificates/packing/9x11.part007.xz",
+              "bytes": 2851196,
+              "sha256": "7ffae8d4ad8c59e57cca7e1fbf5b9d8daee8b2d37f170b2e56e8e616fab89780"
+            },
+            {
+              "file": "certificates/packing/9x11.part008.xz",
+              "bytes": 2836716,
+              "sha256": "31df9752e0ac6cb15acf8ad67191ab05572163fb8694604baa3bc4efbd3fcc8a"
+            },
+            {
+              "file": "certificates/packing/9x11.part009.xz",
+              "bytes": 2860004,
+              "sha256": "21d9d738b0546d667275e37ec650bffa479db391cea4cf861b0276ac2c258807"
+            },
+            {
+              "file": "certificates/packing/9x11.part010.xz",
+              "bytes": 2878552,
+              "sha256": "bdd37a2157314e0c480b3344eaa3d767aa7dded229d0c232aab26f81ab1cadbb"
+            },
+            {
+              "file": "certificates/packing/9x11.part011.xz",
+              "bytes": 2864624,
+              "sha256": "12c68757e94b3b1d1e097849b6b46522fc2de890519d368af3fc162c3b6b389e"
+            },
+            {
+              "file": "certificates/packing/9x11.part012.xz",
+              "bytes": 2826856,
+              "sha256": "637058d977044a434512d8e285509a86011e0e1850d1daa04cf4a4ee57ba7e21"
+            },
+            {
+              "file": "certificates/packing/9x11.part013.xz",
+              "bytes": 2828424,
+              "sha256": "509aef07b0bb50e2fdb509c6d797a26e276a13f6b56e3b90c6f8f9bf1c0b4116"
+            },
+            {
+              "file": "certificates/packing/9x11.part014.xz",
+              "bytes": 2870924,
+              "sha256": "82977d160345ea3756f421169dff209f81d80f28b3ca9358f6fcb1e0cab38568"
+            },
+            {
+              "file": "certificates/packing/9x11.part015.xz",
+              "bytes": 2876692,
+              "sha256": "f9fa87cd6839529709facacec0597f6c9684f37c0a616e7c610b528bf4ecaa8f"
+            },
+            {
+              "file": "certificates/packing/9x11.part016.xz",
+              "bytes": 2931776,
+              "sha256": "035eac79a1ffe971e479c542b5d776b0f548356d73a477bf94df3869caa4f71c"
+            },
+            {
+              "file": "certificates/packing/9x11.part017.xz",
+              "bytes": 2869248,
+              "sha256": "51697f4ec278693bdc35c38e3cbdf323ba98515896919339663a28c679a05316"
+            },
+            {
+              "file": "certificates/packing/9x11.part018.xz",
+              "bytes": 2838980,
+              "sha256": "8a9820b9984f3922ee97777efb15047342b27882031826f0b71c375674927414"
+            },
+            {
+              "file": "certificates/packing/9x11.part019.xz",
+              "bytes": 2815024,
+              "sha256": "ce15084b67b180d1a4a3ad440e8e1f190d06e27fa62f716c89db495d153500d6"
+            },
+            {
+              "file": "certificates/packing/9x11.part020.xz",
+              "bytes": 2870740,
+              "sha256": "4358f4ebe3925e92ba91f80ac7c7ef5e6a2fb7dc80518833b3b72ac868d0cf10"
+            },
+            {
+              "file": "certificates/packing/9x11.part021.xz",
+              "bytes": 2843440,
+              "sha256": "b20035899835248a6c6e806c04bae9cd66a0341009d8b6ed00bc1d8494809017"
+            },
+            {
+              "file": "certificates/packing/9x11.part022.xz",
+              "bytes": 2865680,
+              "sha256": "dadbffabce4fdc8d8c75a3539fe26367dbf5dea8ee2dbf9164a82637e8c5c146"
+            },
+            {
+              "file": "certificates/packing/9x11.part023.xz",
+              "bytes": 2857520,
+              "sha256": "01a287e6622467b9dd0c9e8c14db6ce03e342c1826cc12c2fcbed829e575d67e"
+            },
+            {
+              "file": "certificates/packing/9x11.part024.xz",
+              "bytes": 2921784,
+              "sha256": "fb087caf04806bbc6eac04dcd848f2454151bb2c97bca542277416570735b3f9"
+            },
+            {
+              "file": "certificates/packing/9x11.part025.xz",
+              "bytes": 957508,
+              "sha256": "db435d658f73c3a0bf2169a1554f6f878a7a2c7e67c86132cc6272481d96e271"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        9,
+        12
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            154
+          ],
+          "nodes": 822340,
+          "name": "9x12-000-154",
+          "bytes": 10227760,
+          "sha256": "ef2f3ee20b19a5e592475cc3522c6f23f5e69a14554c949d9300019553f29022",
+          "parts": [
+            {
+              "file": "certificates/corner/9x12-000-154.part001.xz",
+              "bytes": 2887804,
+              "sha256": "41ccd361b69388e6a18ad91ed2b41085005b19223ae7f06880fbb9c5a9c49d5f"
+            },
+            {
+              "file": "certificates/corner/9x12-000-154.part002.xz",
+              "bytes": 613944,
+              "sha256": "f375e166e9b43978a7005b6374a1b4154c9ca2b3dda742fc2438a5f673d15dd8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        10,
+        10
+      ],
+      "reader": "joint",
+      "streams": [
+        {
+          "nodes": 16067630,
+          "name": "10x10",
+          "bytes": 32135260,
+          "sha256": "54175538c3bc5b291afc4548dcaf9e2cf2bddbf5a30e36e15e101ea0fbe49467",
+          "parts": [
+            {
+              "file": "certificates/joint/10x10.part001.xz",
+              "bytes": 2527304,
+              "sha256": "b3ade6124d873c144ab944068f65e799612f2ccf669aa5dddaaf2a43b08a1727"
+            },
+            {
+              "file": "certificates/joint/10x10.part002.xz",
+              "bytes": 2707316,
+              "sha256": "e3aeeb70fa9f420a830598dbad3e54d3cfa14fa2fdec309d02570cf8a1ae0722"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        10,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            154
+          ],
+          "nodes": 1891788,
+          "name": "10x11-000-154",
+          "bytes": 26328802,
+          "sha256": "4e51c0f8d2412d188fcd628b379339d61085ecbcf5bc763dcdee9339b9c186a5",
+          "parts": [
+            {
+              "file": "certificates/corner/10x11-000-154.part001.xz",
+              "bytes": 2793820,
+              "sha256": "3bb82e132b857f990e764e84ad4052c2f0a7e8e4750d756e0095ebef364b8fc7"
+            },
+            {
+              "file": "certificates/corner/10x11-000-154.part002.xz",
+              "bytes": 2949876,
+              "sha256": "0717b94d30862eade24274ef307c8adb4da99974c226c667c379be1c4f995ede"
+            },
+            {
+              "file": "certificates/corner/10x11-000-154.part003.xz",
+              "bytes": 2916676,
+              "sha256": "cd4351dba3c2caf984ecb00b21e6382fbf67f8f8a3d1d34980d183ddd75a792e"
+            },
+            {
+              "file": "certificates/corner/10x11-000-154.part004.xz",
+              "bytes": 413584,
+              "sha256": "070387811c3d24dda07c318c13d1701a495d2e18a09725fa0a2fa62a7ec73e11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        10,
+        12
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            154
+          ],
+          "nodes": 363142,
+          "name": "10x12-000-154",
+          "bytes": 2676558,
+          "sha256": "a9a5738c1f6e432ada46c5d8b8a9c8cb9131c66eff8153f40ca64b2871c6ae22",
+          "parts": [
+            {
+              "file": "certificates/corner/10x12-000-154.xz",
+              "bytes": 925544,
+              "sha256": "6e0861ba616337c40e2529b09824d3e0076b056991f612c2af4ea7f803c5e652"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        11,
+        11
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            92
+          ],
+          "nodes": 472987,
+          "name": "11x11-000-092",
+          "bytes": 2598316,
+          "sha256": "206eddd6e8efb0cedad985c9db9e9428847c11ed56bded889c99bfaa9be3a8ea",
+          "parts": [
+            {
+              "file": "certificates/corner/11x11-000-092.xz",
+              "bytes": 728924,
+              "sha256": "2aa581676d5f9702dfdc3ee21bf7f7b9db6a64d403e3d29f78184c7b4cc1a305"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        11,
+        12
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            154
+          ],
+          "nodes": 29352,
+          "name": "11x12-000-154",
+          "bytes": 184526,
+          "sha256": "ca9d8aae762f95b17e0f83c66d97840fb10df012bc4e90d8fa102d3714c4e21f",
+          "parts": [
+            {
+              "file": "certificates/corner/11x12-000-154.xz",
+              "bytes": 46612,
+              "sha256": "2c294b84322e0bd71123bcc6e9874be03e2587b5b593b555050f5bc7be24a733"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "box": [
+        12,
+        12
+      ],
+      "reader": "corner",
+      "streams": [
+        {
+          "root_range": [
+            0,
+            92
+          ],
+          "nodes": 1216,
+          "name": "12x12-000-092",
+          "bytes": 12128,
+          "sha256": "708785350c4d39d6d2035e88b36e273144bade947c8fd605b6f82d2f0ce7efcc",
+          "parts": [
+            {
+              "file": "certificates/corner/12x12-000-092.xz",
+              "bytes": 2664,
+              "sha256": "a2eba953886ed3319dbca8a139de95b1190ce91c36988028915644c0ca225ae4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

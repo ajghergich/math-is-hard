@@ -12,7 +12,7 @@ Compare two columns the same distance from the middle. Every tile presents those
 
 ## What this covers at side 13
 
-Draw the smallest rectangle around the 13 cells and write its shorter side first. Its sides satisfy `1 ≤ w ≤ h ≤ 13` and `wh ≥ 13`. There are 72 such pairs. Remove the `1 × 13` bar to leave 71 possible nonbar sizes. The theorem rules out the **12** sizes `2 × 13` through `13 × 13`. Separate local checks used finite proof trees for the remaining **59** sizes. Those trees are outside this packet.
+Draw the smallest rectangle around the 13 cells and write its shorter side first. Its sides satisfy `1 ≤ w ≤ h ≤ 13` and `wh ≥ 13`. There are 72 such pairs. Remove the `1 × 13` bar to leave 71 possible nonbar sizes. The theorem rules out the **12** sizes `2 × 13` through `13 × 13`. The complete 13-by-13 proof includes the data and programs that check the remaining **59** sizes. [Check the full proof.](../young-13/)
 
 ## Check the proof
 

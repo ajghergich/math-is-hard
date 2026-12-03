@@ -14,6 +14,6 @@ Each result will have its own page with a link to the original question, a short
 
 **49 rooks.** Put one rook in every row and column of a 49-by-49 board. The fewest different distances between pairs of rooks is 26. An example and an exhaustive computer search establish this case of Peter Kagey’s question. [See the board and check the result.](results/49-rooks/)
 
-**Prime-square tiling.** Suppose an odd square has $n$ cells per side and is tiled by $n$ copies of the same $n$-cell shape. If a tile reaches from one edge to the opposite edge, it must be a straight bar. This rule helped us check the 13-by-13 case. [Read the proof and check it with Lean.](results/young-full-span/)
+**Prime-square tiling.** Only the straight 13-cell bar can tile a 13-by-13 square with thirteen matching pieces. Each piece can turn or flip, and the shape can have gaps. [Check the complete 13-by-13 proof.](results/young-13/) · [Read the proof for pieces that span an odd square.](results/young-full-span/)
 
 **Neighborly boxes.** When the boxes cover all but one binary point, how many boxes can there be? Our proof gives the exact answer in every dimension. [Read the proof and run the small examples.](results/neighborly-boxes-one-hole/)
