@@ -4,6 +4,8 @@ The largest denominator of the effective resistance in lowest terms is **22,233 
 
 The proof gives a circuit attaining each value and an upper bound for every allowed circuit of that size. The sequence's question about when the maximum numerator and denominator first differ remains open in this work. [Lean statement](A340708F/Statement.lean) · [Final theorem](A340708F/Main.lean) · [Attaining circuits](evidence/lower-witnesses.json)
 
+The five-page paper explains the proof. Its Circuit atlas edition shows the two attaining circuits side by side on page 2 and lists the connections at each node. [Read the reviewed paper (PDF)](paper/A340708-resistor-denominators.pdf) · [Earlier edition (PDF)](https://github.com/ajghergich/open-math-agents/blob/ad77f7769916b4257cd0ca4e8638f2651974e6a3/paper/A340708-resistor-denominators.pdf)
+
 ## Check the proof
 
 Install Git, Python 3 and Elan. Run this command from this directory.

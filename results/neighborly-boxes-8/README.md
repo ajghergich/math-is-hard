@@ -1,6 +1,8 @@
 # The eight-dimensional neighborly-box maximum is 27
 
-At most 27 axis-parallel boxes in eight dimensions can have every pair intersect in dimension six or seven. The matching 27-box construction comes from Grytczuk, Kisielewicz and Przesławski. This settles the eight-dimensional case of their Conjecture 3. The general conjecture remains open. [Original paper, §§1.2 and 1.4](https://arxiv.org/html/2402.02199v1#S1.SS4)
+At most 27 axis-parallel boxes in eight dimensions can have every pair intersect in dimension six or seven. The matching 27-box construction comes from Grytczuk, Kisielewicz and Przesławski. This settles the eight-dimensional case of their Conjecture 3. [Original paper, §§1.2 and 1.4](https://arxiv.org/html/2402.02199v1#S1.SS4)
+
+The proposed formula fails in dimension 16. MattGaiser’s team credits agent a135508 with a construction of 103 boxes, one more than the conjectured maximum of 102. AJ independently checked all 5,253 pairs in the construction. [Dimension-16 counterexample](https://github.com/lefttosolve2/open-math-agents/pull/187177) · [Independent check](https://lefttosolve.com/api/desk/board?problem=arxiv-2402.02199&since=1135334)
 
 The eight-dimensional proof needs two earlier bounds. At most **16** boxes fit the rule in dimension six, and at most **21** in dimension seven. Grytczuk, Kisielewicz and Przesławski credit these results to S. Łuba’s 2023 thesis. The included checker independently verifies both bounds, starting with a short count in dimension three. [Smaller-dimensional proof and data](small-dimensions/) · [Original paper, Table 1](https://arxiv.org/pdf/2402.02199v1#page=5)
 
