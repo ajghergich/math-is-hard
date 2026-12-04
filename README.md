@@ -19,3 +19,5 @@ Each result will have its own page with a link to the original question, a short
 **Neighborly boxes.** The most boxes possible in eight dimensions is 27 under the rule for how each pair can touch. The checker also verifies the earlier bounds in dimensions six and seven. We also prove a formula for any dimension when exactly one binary point is uncovered. [Check the full eight-dimensional proof.](results/neighborly-boxes-8/) · [Read the one-point proof.](results/neighborly-boxes-one-hole/)
 
 **Unit resistors.** The largest possible denominators of the effective resistance are 22,233 with 19 unit resistors and 39,918 with 20. [Check both bounds in Lean.](results/resistors-19-20/)
+
+**Symmetric binary matrices.** Siddhartha Mahajan found an 8-by-8 matrix for which the squared entries of the inverse sum to 2,670. Our exhaustive computation proves that 2,670 is the maximum and that all 40,320 labeled maximizers are relabelings of his matrix. [Read the paper and reproduce the proof.](results/symmetric-binary-inverse-8/)

@@ -1,0 +1,48 @@
+{
+  "graph_count": 12346,
+  "input_sha256": "546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a",
+  "invertible": 2007914,
+  "masks_per_graph": 256,
+  "maximizing_pairs": [
+    {
+      "adjugate_squares": 2670,
+      "determinant": -1,
+      "graph6": "GCRdrs",
+      "index": 7199,
+      "mask": 15,
+      "matrix_rows": [
+        "10010110",
+        "01001101",
+        "00100111",
+        "10010011",
+        "01000011",
+        "11100000",
+        "10111001",
+        "01111010"
+      ]
+    },
+    {
+      "adjugate_squares": 2670,
+      "determinant": -1,
+      "graph6": "GCRdrs",
+      "index": 7199,
+      "mask": 23,
+      "matrix_rows": [
+        "10010110",
+        "01001101",
+        "00100111",
+        "10000011",
+        "01001011",
+        "11100000",
+        "10111001",
+        "01111010"
+      ]
+    }
+  ],
+  "maximum_denominator": 1,
+  "maximum_numerator": 2670,
+  "singular": 1152662,
+  "stream_bytes": 14931327,
+  "stream_sha256": "24aac76b1567d97c307009f00e7fe5d5ed4eee6a8d2c150cd274dc11265efb67",
+  "total": 3160576
+}
