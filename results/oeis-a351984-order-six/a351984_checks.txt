@@ -1,0 +1,251 @@
+#!/bin/sh
+# OEIS A351984(6) = 720. The maximum score at order six is 138 (A005312).
+#
+# Run: sh a351984_checks.txt
+# Use Python 3.9 or later and Clang or GCC as cc. The default run uses curl to
+# fetch two public input files from the revision below.
+#
+# Offline: sh a351984_checks.txt --offline EVIDENCE_DIR
+# EVIDENCE_DIR must contain data/graph8.g6 and reference/scores.txt.gz.
+# Both modes check SHA-256 hashes and remove their temporary files at exit.
+# A successful run ends with "PASS A351984(6) = 720".
+#
+# The score of an invertible real symmetric matrix A is the sum of the
+# squares of the entries of its inverse. This is also the sum of the inverse
+# squares of its singular values. All 21 entries on and above the diagonal
+# are independent bits. Different labeled matrices count separately.
+#
+# Claude Fable 5.2 wrote the direct C check. It tries all 2^21 = 2097152
+# matrices at order six. It skips singular matrices and compares exact
+# fractions formed using the determinant and the integer adjugate.
+# The opening comment in the reproduced C source records the formerly listed
+# count of 840. The computed count is 720.
+#
+# The Python check uses a separately computed score archive for order eight.
+# It represents each off-diagonal pattern as a simple graph. Adding two
+# isolated vertices whose diagonal bits are 1 adjoins a 2-by-2 identity
+# block. The score of each invertible matrix goes up by 2. Deleting any two
+# isolated vertices from the padded graph recovers the same six-vertex graph
+# type. The check covers 156 such types, tries all 64 remaining diagonals
+# for each, and weights the counts by the number of distinct graph labelings.
+#
+# Matrix score archive: AJ Ghergich, "The maximum inverse score of a
+# symmetric binary matrix of order eight", computational supplement.
+# https://github.com/ajghergich/math-is-hard/releases/tag/symmetric-binary-inverse-8-proof-v1
+# The revision in the fetch commands below fixes both input files.
+#
+# Graph data: Brendan D. McKay, all simple graphs on eight vertices.
+# The graph6 file is unmodified and licensed under CC BY 4.0.
+# https://users.cecs.anu.edu.au/~bdm/data/graphs.html
+# https://users.cecs.anu.edu.au/~bdm/data/
+# https://creativecommons.org/licenses/by/4.0/
+#
+# https://oeis.org/A351984
+# https://oeis.org/A005312
+
+set -eu
+umask 077
+
+case $# in
+    0) ;;
+    2)
+        if [ "$1" != --offline ]; then
+            printf '%s\n' 'Usage: sh a351984_checks.txt [--offline EVIDENCE_DIR]' >&2
+            exit 2
+        fi
+        ;;
+    *)
+        printf '%s\n' 'Usage: sh a351984_checks.txt [--offline EVIDENCE_DIR]' >&2
+        exit 2
+        ;;
+esac
+
+work=$(mktemp -d "${TMPDIR:-/tmp}/a351984.XXXXXXXX")
+trap 'rm -rf "$work"' 0
+trap 'exit 1' HUP INT TERM
+mkdir "$work/data" "$work/reference"
+
+if [ "$#" -eq 0 ]; then
+    repo=https://raw.githubusercontent.com/ajghergich/math-is-hard
+    revision=7e3cc30067bc027d23cdcedd438df3bf05526e8f
+    evidence=$repo/$revision/results/symmetric-binary-inverse-8/evidence
+    for input in data/graph8.g6 reference/scores.txt.gz; do
+        curl -q -fsSL --proto '=https' --proto-redir '=https' \
+            --retry 2 --connect-timeout 15 --max-time 60 \
+            -o "$work/$input" "$evidence/$input"
+    done
+else
+    case $2 in
+        /*) evidence=$2 ;;
+        *) evidence=./$2 ;;
+    esac
+    cp "$evidence/data/graph8.g6" "$work/data/graph8.g6"
+    cp "$evidence/reference/scores.txt.gz" "$work/reference/scores.txt.gz"
+fi
+
+cat > "$work/fable-count.c" <<'END_FABLE_COUNT'
+// Control for my own route at orders 1..7: (a) direct enumeration of every labeled symmetric
+// binary matrix (orders <= 6), (b) orbit enumeration with weights (orders <= 7).
+// Expected from OEIS A005312 / A351984: maxima 1,3,7,16,46,138,624; counts 1,2,6,24,120,840,5040.
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+static int N;
+static int pidx(int i,int j){ if(i>j){int t=i;i=j;j=t;} return j*(j-1)/2+i; }
+static int score(int A[8][8], long long *H){
+    long long M[8][8],T[8][8],c[9]; memset(M,0,sizeof M); c[N]=1;
+    for(int k=1;k<=N;k++){
+        for(int i=0;i<N;i++)for(int j=0;j<N;j++){ long long s=0; for(int l=0;l<N;l++) if(A[i][l]) s+=M[l][j]; T[i][j]=s+(i==j?c[N-k+1]:0);} 
+        memcpy(M,T,sizeof M); long long tr=0;
+        for(int i=0;i<N;i++)for(int l=0;l<N;l++) if(A[i][l]) tr+=M[l][i];
+        if(tr%k){fprintf(stderr,"inexact\n");exit(2);} c[N-k]=-tr/k; }
+    long long det=(N%2?-1:1)*c[0]; *H=0;
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++){ long long a=(N%2?1:-1)*M[i][j]; *H+=a*a;
+        long long s=0; for(int l=0;l<N;l++) if(A[i][l]) s+=(N%2?1:-1)*M[l][j]; if(s!=(i==j?det:0)){fprintf(stderr,"adj\n");exit(2);} }
+    return (int)det; }
+static void build(uint32_t code,int mask,int A[8][8]){ for(int j=0;j<N;j++)for(int i=0;i<j;i++)A[i][j]=A[j][i]=(code>>pidx(i,j))&1; for(int i=0;i<N;i++)A[i][i]=(mask>>i)&1; }
+static uint8_t perms[5040][8]; static int np;
+static void gen(uint8_t*a,int k){ if(k==N){memcpy(perms[np++],a,8);return;} for(int i=k;i<N;i++){uint8_t t=a[k];a[k]=a[i];a[i]=t;gen(a,k+1);t=a[k];a[k]=a[i];a[i]=t;} }
+int main(void){
+    for(N=1;N<=7;N++){
+        int E=N*(N-1)/2; uint32_t U=1u<<E; int A[8][8]; long long H;
+        long long dbn=0,dbd=1,dcount=0;
+        if(N<=6) for(uint32_t c=0;c<U;c++)for(int m=0;m<(1<<N);m++){ build(c,m,A); int d=score(A,&H); if(!d)continue; long long d2=(long long)d*d;
+            if(H*dbd>dbn*d2){dbn=H;dbd=d2;dcount=0;} if(H*dbd==dbn*d2)dcount++; }
+        np=0; uint8_t a[8]={0,1,2,3,4,5,6,7}; gen(a,0);
+        uint16_t *id=malloc((size_t)U*2); memset(id,0xFF,(size_t)U*2);
+        int nrep=0; long long obn=0,obd=1,ocount=0,cov=0;
+        for(uint32_t c=0;c<U;c++){ if(id[c]!=0xFFFF)continue; long long fresh=0;
+            for(int p=0;p<np;p++){ uint32_t img=0; for(int j=0;j<N;j++)for(int i=0;i<j;i++) if(c>>pidx(i,j)&1) img|=1u<<pidx(perms[p][i],perms[p][j]); if(id[img]==0xFFFF){id[img]=(uint16_t)nrep;fresh++;} }
+            cov+=fresh;
+            for(int m=0;m<(1<<N);m++){ build(c,m,A); int d=score(A,&H); if(!d)continue; long long d2=(long long)d*d;
+                if(H*obd>obn*d2){obn=H;obd=d2;ocount=0;} if(H*obd==obn*d2)ocount+=fresh; }
+            nrep++; }
+        printf("n=%d classes=%d covered=%lld/%u orbit route: max=%lld/%lld labeled maximizers=%lld",N,nrep,cov,U,obn,obd,ocount);
+        if(N<=6) printf(" | direct route: max=%lld/%lld labeled maximizers=%lld",dbn,dbd,dcount);
+        printf("\n"); free(id);
+    }
+    return 0; }
+END_FABLE_COUNT
+
+cat > "$work/order_six_control.py" <<'END_ORDER_SIX_CONTROL'
+"""Check the six-vertex control using the audited eight-vertex score stream."""
+from fractions import Fraction
+from itertools import permutations, product
+from pathlib import Path
+import gzip
+
+EVIDENCE = Path(__file__).resolve().parent
+EDGES8 = [(i, j) for j in range(8) for i in range(j)]
+EDGES6 = [(i, j) for j in range(6) for i in range(j)]
+
+
+def smaller_graph(record):
+    bits = ''.join(format(ord(ch) - 63, '06b') for ch in record[1:])
+    graph = {e for e, bit in zip(EDGES8, bits) if bit == '1'}
+    vertices = set(range(8))
+    incident = {v for e in graph for v in e}
+    isolated = sorted(vertices - incident)
+    if len(isolated) < 2:
+        return None
+    pad = set(isolated[:2])
+    keep = sorted(vertices - pad)
+    normalized = {(keep.index(i), keep.index(j)) for i, j in graph}
+    return keep, pad, normalized
+
+
+def canonical_orbit(graph):
+    copies = set()
+    for order in permutations(range(6)):
+        copy = {tuple(sorted((order[i], order[j]))) for i, j in graph}
+        copies.add(sum(1 << k for k, e in enumerate(EDGES6) if e in copy))
+    return min(copies), len(copies)
+
+
+def main():
+    classes = set()
+    max_score = Fraction(0)
+    winning_labels = nonsingular = singular = 0
+    with gzip.open(EVIDENCE / 'reference/scores.txt.gz', 'rb') as stream:
+        for row in (EVIDENCE / 'data/graph8.g6').read_text().splitlines():
+            table = [next(stream) for m in range(256)]
+            result = smaller_graph(row)
+            if result is None:
+                continue
+            keep, pad, graph = result
+            key, weight = canonical_orbit(graph)
+            assert key not in classes
+            classes.add(key)
+            for flags in product((0, 1), repeat=6):
+                mask = sum(1 << i for i in pad) + sum(b << i for b, i in zip(flags, keep))
+                score_record = table[mask]
+                if score_record == b'S\n':
+                    singular += weight
+                    continue
+                nonsingular += weight
+                d, h = map(int, score_record.split(b','))
+                # The two padded rows and columns form an identity direct summand.
+                score = Fraction(h, d*d) - 2
+                if score > max_score:
+                    max_score, winning_labels = score, 0
+                if score == max_score:
+                    winning_labels += weight
+        assert not stream.read()
+    assert len(classes) == 156 and nonsingular + singular == 2**21
+    print(len(classes), 'off-diagonal classes;', nonsingular + singular, 'labeled symmetric matrices')
+    print('six-by-six maximum:', max_score, 'labeled maximizing matrices:', winning_labels)
+
+
+if __name__ == '__main__':
+    main()
+END_ORDER_SIX_CONTROL
+
+python3 -I -B - "$work" <<'END_RUN_CHECKS'
+import hashlib
+from pathlib import Path
+import subprocess
+import sys
+
+work = Path(sys.argv[1])
+expected_hashes = {
+    "fable-count.c": "c6fc086d941956065b59708b4d2340afc5f585cae82fc4fbb6e73471a258b890",
+    "order_six_control.py": "ee9d44b077a93262e6f1df39c4b0ce764442aca25b2427012e58f3ddec8aa242",
+    "data/graph8.g6": "546a249902101c97d3aa590f93e53366854bd0a6f405aa59bdb32d25c57f845a",
+    "reference/scores.txt.gz": "162383bc87130a8a2e77c60a57bd3b713b9661dbb2b77e9a424ea4dc8f41c437",
+}
+
+for name, expected in expected_hashes.items():
+    actual = hashlib.sha256((work / name).read_bytes()).hexdigest()
+    if actual != expected:
+        sys.exit(f"SHA-256 mismatch for {name}. Got {actual}.")
+
+program = work / "fable-count"
+subprocess.run(
+    ["cc", "-std=c99", "-O2", "-fsanitize=signed-integer-overflow",
+     "-fno-sanitize-recover=signed-integer-overflow",
+     str(work / "fable-count.c"), "-o", str(program)],
+    check=True,
+)
+direct = subprocess.check_output([str(program)], text=True)
+expected_direct = (
+    "n=6 classes=156 covered=32768/32768 orbit route: max=138/1 labeled maximizers=720"
+    " | direct route: max=138/1 labeled maximizers=720"
+)
+if expected_direct not in direct.splitlines():
+    print(direct, end="")
+    sys.exit("Unexpected result from the direct C check.")
+print("Direct order-six enumeration: 2^21 = 2097152 labeled symmetric matrices")
+print(expected_direct)
+
+census = subprocess.check_output(
+    [sys.executable, "-I", "-B", str(work / "order_six_control.py")], text=True
+)
+print(census, end="")
+if census.splitlines() != [
+    "156 off-diagonal classes; 2097152 labeled symmetric matrices",
+    "six-by-six maximum: 138 labeled maximizing matrices: 720",
+]:
+    sys.exit("Unexpected result from the archived-score check.")
+print("PASS A351984(6) = 720")
+END_RUN_CHECKS

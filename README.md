@@ -20,4 +20,4 @@ Each result will have its own page with a link to the original question, a short
 
 **Unit resistors.** The largest possible denominators of the effective resistance are 22,233 with 19 unit resistors and 39,918 with 20. [Check both bounds in Lean.](results/resistors-19-20/)
 
-**Symmetric binary matrices.** Siddhartha Mahajan found an 8-by-8 matrix for which the squared entries of the inverse sum to 2,670. Our exhaustive computation proves that 2,670 is the maximum and that all 40,320 labeled maximizers are relabelings of his matrix. [Read the paper and reproduce the proof.](results/symmetric-binary-inverse-8/)
+**Symmetric binary matrices.** Siddhartha Mahajan found an 8-by-8 matrix for which the squared entries of the inverse sum to 2,670. Our exhaustive computation proves that 2,670 is the maximum and that all 40,320 labeled maximizers are relabelings of his matrix. [Read the paper and reproduce the proof.](results/symmetric-binary-inverse-8/) At order six, exactly 720 matrices attain the maximum of 138. [Read the proposed OEIS correction and run both checks.](results/oeis-a351984-order-six/)
