@@ -25,3 +25,5 @@ Each result will have its own page with a link to the original question, a short
 **Prime representations.** Almost every prime has many representations of the kind counted by Lei Zhou’s sequence A337121. We bound how many primes can have few representations. Whether every prime from 7 onward has one remains open. [Read the research note.](results/oeis-a337121-density/)
 
 **G7 tilings.** One repeating arrangement of a seven-square tile covers the plane three times. Another covers it five times. [See the two patterns and check the Lean proofs.](results/g7-tilings/)
+
+**Schütte’s tournament problem (Erdős #902).** In every 122-player tournament, five players between them beat every other player. This raises the five-player lower bound from 121 in Vittal Mukunda’s manuscript to 123. The exact minimum remains open. [Read the proof and replay the counts.](results/erdos-902-order-122/)
