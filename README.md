@@ -23,3 +23,5 @@ Each result will have its own page with a link to the original question, a short
 **Symmetric binary matrices.** Siddhartha Mahajan found an 8-by-8 matrix for which the squared entries of the inverse sum to 2,670. Our exhaustive computation proves that 2,670 is the maximum and that all 40,320 labeled maximizers are relabelings of his matrix. [Read the paper and reproduce the proof.](results/symmetric-binary-inverse-8/) At order six, exactly 720 matrices attain the maximum of 138. [Read the proposed OEIS correction and run both checks.](results/oeis-a351984-order-six/)
 
 **Prime representations.** Almost every prime has many representations of the kind counted by Lei Zhou’s sequence A337121. We bound how many primes can have few representations. Whether every prime from 7 onward has one remains open. [Read the research note.](results/oeis-a337121-density/)
+
+**G7 tilings.** One repeating arrangement of a seven-square tile covers the plane three times. Another covers it five times. [See the two patterns and check the Lean proofs.](results/g7-tilings/)
