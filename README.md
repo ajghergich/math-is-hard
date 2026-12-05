@@ -27,3 +27,5 @@ Each result will have its own page with a link to the original question, a short
 **G7 tilings.** One repeating arrangement of a seven-square tile covers the plane three times. Another covers it five times. [See the two patterns and check the Lean proofs.](results/g7-tilings/)
 
 **Schütte’s tournament problem (Erdős #902).** In every 122-player tournament, five players between them beat every other player. This raises the five-player lower bound from 121 in Vittal Mukunda’s manuscript to 123. The exact minimum remains open. [Read the proof and replay the counts.](results/erdos-902-order-122/)
+
+**Erdős 23.** A graph with 20 vertices and 47 edges refutes the proposed pentagon step. Erdős’s edge-deletion conjecture remains open. [Illustrated paper](results/erdos-23-pentagon-step/) · [LTS review pending](https://github.com/lefttosolve2/open-math-agents/issues/193645)
