@@ -12,6 +12,8 @@ Have a problem you’d like to work on together? I’d love to hear from you on 
 
 Each result will have its own page with a link to the original question, a short answer in plain English, and a proof or example you can check. If a result settles one case of a bigger problem, I’ll say which case it covers and what’s still open.
 
+**Cyclic cocycles.** How many entries of a cocycle table identify its class? In degree three on a cyclic group, the minimum grows logarithmically with the group order. It is exactly three at order five. The exact minimum remains open in general. [Read the proof and run the checkers.](results/cyclic-cocycle-bounds/)
+
 **49 rooks.** Put one rook in every row and column of a 49-by-49 board. The fewest different distances between pairs of rooks is 26. An example and an exhaustive computer search establish this case of Peter Kagey’s question. [See the board and check the result.](results/49-rooks/)
 
 **Prime-square tiling.** Only the straight 13-cell bar can tile a 13-by-13 square with thirteen matching pieces. Each piece can turn or flip, and the shape can have gaps. [Check the complete 13-by-13 proof.](results/young-13/) · [Read the proof for pieces that span an odd square.](results/young-full-span/)
