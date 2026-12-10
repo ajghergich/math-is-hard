@@ -1,0 +1,58 @@
+# Why 384 V-pentominoes do not fit at side 44
+
+No packing of 384 V-pentominoes fits on the 44 × 44 square. Taking any 384 tiles from a larger packing would still give a legal packing, so the upper bound is 383. This is a computer-assisted exclusion. The independently reviewed argument combines a physical case split, checked Boolean refutations and a conditional Lean theorem. The separate witness establishes the lower bound. [Result and witness](../README.md) · [Pinned catalogue statement](https://github.com/lefttosolve2/open-math-agents/blob/4fcdc2acb109f3d80520150555e26d901c0eaaa7/statements/oeis-a214294.lean)
+
+A tile is one outer row and one outer column of a 3 × 3 box wholly inside the board. The four orientations and 42² box origins give 7,056 distinct placements. There are 336 placements crossing the horizontal midline and 336 crossing the vertical midline. Sixteen cross both. A legal packing uses pairwise disjoint whole footprints, and 384 tiles leave 16 holes.
+
+## How a packing gives a Boolean assignment
+
+For every possible whole placement, set its Boolean variable to true exactly when the packing uses it. Set a cell’s hole variable to true exactly when the cell is empty. A regional formula keeps every selected tile that touches its region and keeps all five cells of each such tile. Coverage clauses apply to the region. Nonoverlap clauses include the cells outside it. For example, a tile overhanging a 9 × 9 corner can occupy cells in its 11 × 11 fringe.
+
+The actual hole counts supply values for the counter variables. A branch selector can use any of its true alternatives. If a formula removes certain forced tiles, their covered cells and overlap exclusions follow from the separate proofs that force those tiles. For a signed interface, both projected formulas use actual membership of the same whole placements. A placement’s numeric variable is specific to its encoding. These implications make an unsatisfiability certificate for the applicable formula sufficient to exclude the corresponding physical case.
+
+## The ten premises
+
+Read quadrant hole counts clockwise from northwest. Each quadrant is 22 × 22. Rotations and reflections move the whole board. The corner floor and 16-hole total leave a minimum quadrant count of two, three or four. Minimum three gives seven orbits, with respective orbit sizes 4, 8, 4, 4, 8, 4 and 2 in the order listed below. Minimum four gives only `4444`.
+
+| Premise | How the physical case is covered |
+|---|---|
+| Corner floor | Refute at most one hole in the outer 9 × 9 corner while retaining all 320 touching placements. Symmetry gives at least two holes in every quadrant. The original formula and refutation are included below. |
+| Two-hole quadrant | Move such a quadrant to northwest. The local 22 × 22 refutation leaves four hole pairs. Transpose reduces these to `A = {(0,0),(2,0)}` and `B = {(2,3),(3,0)}`. Refutations of an omitted listed tile force 30 placements for A and 72 for B. A separate half-board refutation gives at least six holes in every half. The top and left half counts `(x,y)` therefore lie in 6 through 10 with `x+y ≤ 16`. There are 15 ordered pairs for each of A and B, covered by 26 formulas. |
+| `3337` | Put the seven-hole quadrant in southwest. Refute the projection on NW, NE and SE with at most three holes in each. Keep the complete footprints of tiles entering SW. |
+| `3346` | Put the six-hole quadrant in southwest. Refute the whole-board formula with the four clockwise caps. The caps sum to 16, so each count must equal its cap. |
+| `3355` | Put the two three-hole quadrants on top. A top-half refutation forces at least one of 2,262 signed conjunctions on 336 crossing placements. Seven bottom-half refutations rule out all those conjunctions. The groups partition the list into sizes 566, 565, 565, 142, 142, 141 and 141. |
+| `3436` | Refute the whole board in this orientation using the corner floor, the 15 × 15 corner classification and parity of hole counts in the row and column residue classes modulo three. |
+| `3445` | Cover the northwest corner by its elbow tile, either tip tile or a hole. The hole case splits using the four flags below. The selected route uses 14 refutations, including five shared local proofs. |
+| `3454` | Refute the separate whole-board input with these clockwise counts. It uses the same corner classification and parity implications as `3436`. |
+| `3535` | Whole-board transpose exchanges the two tips and exchanges two of the hole branches. Signed interface proofs finish the hole branches. A half-turn then forces elbows at both ends of the diagonal. Separate refutations cover a singleton corner window at either end and multiple holes at both ends. The selected route uses 16 refutations, including the same five local proofs. |
+| Balanced `4444` | Each quadrant has four holes. Count the holes in its outer 16 × 16 window. The four window counts have 120 orbits. The corner floor excludes 99 with a count below two. Nineteen direct refutations and the `c3444` and `c4444` subdivisions below cover the other 21. |
+
+### Details that make the branches exhaustive
+
+- **Two-hole budgets.** The clockwise profile is `(2, x−2, 18−x−y, y−2)`. For A, a single union-of-halves bound covers `(6,6)`, a direct proof covers `(7,7)`, and 13 direct proofs cover the remainder. For B, the `x=6` bound covers five budgets, the union bound with `x≥7` covers `(7,6)`, and nine direct proofs cover the remainder.
+- **Corner classification and arithmetic.** When a 15 × 15 outer corner has only two holes, the 9 × 9 floor puts both in the smaller window. Branching on an uncovered cell over every whole placement through it leaves 46, 20, 12 and 4 possible pairs at sides 9, 11, 13 and 15. The resulting four pairs are A, B and their transposes. This census justifies the 15 × 15 constraint. In each coordinate modulo three a V covers 3, 1 and 1 cells in some order. The board classes have even sizes, so each hole count is even for 384 tiles. The strengthened `3445` and `3535` inputs also use the weighted sums with weight `2 × (other coordinate) + 1` modulo four. Each legal V contributes equal weighted sums modulo four to the three classes and each board sum vanishes modulo four. The hole sums therefore agree.
+- **Northwest hole flags.** In `3445` and `3535`, the bits at `(0,2),(2,0)` choose P01, P10 or P11 when at least one is set. If both are zero, the bits at `(0,1),(1,0)` choose N00, N01, N10 or N11. Local proofs cover P11, N01, N10 and N11. A fifth local proof rules out 192 candidate third-hole cells for P01. These five local implications apply in both profiles.
+- **`3445` remaining branches.** P10 uses a direct full-board refutation. P01 splits on whether one of 85 specified sites contains the third hole after the local pruning. N00 requires a tile at `(0,1)` while the origin is empty. Exactly tiles 4, 5 and 6 in this encoding can do so, and all three have separate refutations.
+- **`3535` remaining hole branches.** The P01 interface uses 5,522 signed conjunctions on 332 crossing placements. The southeast refutation of their disjunction justifies the corresponding negated conjunctions in the full-board input. Transpose covers P10. In N00 a local 12 × 12 refutation leaves 32 possible pairs of additional holes besides the origin. One whole-board transpose reduces them to 16 representatives. A southeast refutation on the same 332 interface placements forbids 3,955 signed conjunctions. The NW, NE and SW input uses the corresponding negations and the 16 pair selectors.
+- **`3535` opposite elbows.** A 5 × 5 window needs a hole, and a singleton must be at `(0,3)` or `(3,0)` in local corner coordinates. If either window has a singleton, move it to NW and put its hole at `(0,3)`. The NW local profile proof gives five possible triples of quadrant holes. The SE side keeps all 354 triples, comprising five singleton triples, their five transposes and the 344 many-hole triples. If both windows contain multiple holes, one global transpose chooses one of 172 NW representatives while SE keeps all 344 choices. The singleton branch depends on both local profile proofs.
+- **Balanced `c3444`.** Move the deficient 16 × 16 window to NW. Its quadrant’s fourth hole has 228 possible positions outside that window. Transpose gives 117 representatives. The interior covers 21, the middle strip 32, the midline strip 32 and four corner-row groups eight each. The two strips have separate refutations.
+- **Balanced `c4444`.** All holes are in the outer windows, so cell `(0,21)` must be covered. Exactly eight legal placements contain it. The eight children add a positive unit for one of tile variables 77, 78, 80, 81, 82, 85, 86 or 87 to the same parent.
+
+## What the evidence checks
+
+- **Physical coverage.** The full review reconstructed the geometry and the relevant input formulas, checked the corner census, and verified the branch implications, signs, selectors and exact cover of the case splits. Controls included a footprint crossing both midlines, two projected tiles whose overlap lies outside the owned region, a reversed crossing sign and omitted branches.
+- **Proof checks.** All 25 distinct selected `3445` and `3535` pairs were independently replayed. Their 14 and 16 dependencies share exactly five local pairs. The 19 historical balanced pairs each have an original successful checker run, an exact reconstructed formula and a full raw-proof readback against that run. Five also have separate earlier replays. The 15 additional balanced subcases have their own successful checks. No timeout counts as an exclusion.
+- **Lean.** Lean 4.33.1 checked `composition_from_physical_premises`, with `propext`, `Classical.choice` and `Quot.sound`. The theorem proves `PhysicalCasePremises → NoPacking384 ∧ UpperBound383`. It checks the case implication and legality under tile deletion. The physical implications and Boolean refutations supply the premises outside Lean. The upper-bound modules use the shared [tile definitions](../lean/VPentomino44.lean). [Ten exact premises](Exact384Statement.lean) · [Conditional theorem](Exact384Join.lean)
+
+The [historical 19-pair index](historical-balanced.json) and [selected 25-pair index](selected-3445-3535.json) give exact CNF and raw proof SHA-256 digests, sizes and successful verdict records. The [other proof commitments](other-pairs.json) give additional branch identities. The privately audited evidence package has SHA-256 `af8cb574e76f02eb84007c355283f630a736dced7cb97b833fd2d4ed771c8e71`. These hashes commit to the exact checked bytes. This release includes the complete small refutation below. The bulk traces and full replay inputs remain in the audited archive.
+
+## Replay the corner floor
+
+From this directory run the following commands. The replay needs Python 3, a C compiler and curl. It downloads the pinned DRAT-trim source, checks its hash, and builds in a temporary directory. You can pass a local copy of the same pinned source as the script’s only argument for an offline build. [DRAT-trim revision](https://github.com/marijnheule/drat-trim/commit/2e3b2dc0ecf938addbd779d42877b6ed69d9a985)
+
+```sh
+python3 check-commitments.py
+sh corner-floor/replay.sh
+```
+
+The first command checks the commitment data, the quadrant and balanced splits, and the listed dependencies. The second reconstructs the exact original 481-variable, 13,583-clause CNF independently from the physical tile definition and checks the original 18,892-byte DRAT proof. Expect `s VERIFIED` for that proof and `s NOT VERIFIED` for the damaged proof control. [Original CNF](corner-floor/cc-9-1.cnf) · [Original DRAT proof](corner-floor/cc-9-1.drat) · [Input reconstruction](corner-floor/check-input.py)
