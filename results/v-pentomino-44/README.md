@@ -12,7 +12,7 @@ Run the following command in this directory with Python 3. It reads the five cel
 python3 check_board.py
 ```
 
-The same coordinates have a formal proof in Lean 4.33.1. The first release also includes the upper-bound case summary, recorded certificate hashes and a complete small refutation with replay instructions. Checking every inference of the upper bound requires additional large proof files beyond this release. [Lean witness](lean/README.md) · [What the upper-bound checks cover](upper-bound/README.md)
+The same coordinates have a formal proof in Lean 4.33.1. The first release also includes the upper-bound case summary, recorded certificate hashes and a complete small refutation with replay instructions. The [certificate release](https://github.com/ajghergich/math-is-hard/releases/tag/v-pentomino-44-certificates-v1) supplies all 102 inputs and proof streams. [Check one case or replay them all.](CHECK-THE-RESULT.md) [Lean witness](lean/README.md) · [What the upper-bound checks cover](upper-bound/README.md)
 
 ## What happened at 44
 
