@@ -1,6 +1,6 @@
 # Exactly 383 V-pentominoes fit on a 44 × 44 square
 
-**The maximum is 383.** The board below packs 383 nonoverlapping V-shaped pieces into 1,915 of the 1,936 cells. Each piece has five cells. The 21 dark squares are empty. An independent computer-assisted proof excludes 384 pieces on the unrestricted board. Removing pieces from any larger packing would leave a packing of 384, so 383 is optimal. [Coordinates](board383.json) · [Upper-bound evidence](upper-bound/README.md)
+**The maximum is 383.** The board below packs 383 nonoverlapping V-shaped pieces into 1,915 of the 1,936 cells. Each piece has five cells. The 21 dark squares are empty. An independent computer-assisted proof excludes 384 pieces on the unrestricted board. Removing pieces from any larger packing would leave a packing of 384, so 383 is optimal. [Read the illustrated paper (PDF)](paper/v44-illustrated-paper.pdf) · [Coordinates](board383.json) · [Upper-bound evidence](upper-bound/README.md)
 
 ![A 44 by 44 square packed with 383 outlined V-shaped pentominoes. The 21 dark squares are empty.](board383.svg)
 
