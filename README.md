@@ -10,6 +10,8 @@ Have a problem you’d like to work on together? I’d love to hear from you on 
 
 ## Results
 
+**Tanglegrams with 19 leaves.** A matching can force 67 crossings. We show that every matching allows a drawing with at most 67, closing a gap of four crossings. [Read the proof and replay the calculation.](results/tanglegrams-19/)
+
 Each result will have its own page with a link to the original question, a short answer in plain English, and a proof or example you can check. If a result settles one case of a bigger problem, I’ll say which case it covers and what’s still open.
 
 **13-leaf tanglegrams.** Even after the best branch swaps, the hardest matchings force 27 crossings. Only 28 unordered pairs of tree shapes can do it, including five pairs of identical shapes. [Read the proof](results/tanglegrams-13/) · [See all 506 types, allowing the two trees to trade places](results/tanglegrams-13/census/)
