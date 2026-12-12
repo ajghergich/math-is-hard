@@ -12,6 +12,8 @@ Have a problem you’d like to work on together? I’d love to hear from you on 
 
 Each result will have its own page with a link to the original question, a short answer in plain English, and a proof or example you can check. If a result settles one case of a bigger problem, I’ll say which case it covers and what’s still open.
 
+**Tanglegrams with 18 leaves.** One matching of two trees forces 62 crossings even after the best branch swaps. We prove that no 18-leaf tanglegram can force more. [Count the crossings (PDF).](results/tanglegrams-18/tanglegrams-18.pdf) · [Read the proof and check the result.](results/tanglegrams-18/)
+
 **V-pentominoes on a 44 × 44 square.** Exactly 383 pieces fit and 21 cells stay empty. A computer-assisted proof rules out 384. This determines the side-44 term of OEIS A214294. [Read the illustrated paper (PDF).](results/v-pentomino-44/paper/v44-illustrated-paper.pdf) · [See the board and check the result.](results/v-pentomino-44/) · [Replay the 102 proofs.](results/v-pentomino-44/CHECK-THE-RESULT.md)
 
 **Cyclic cocycles.** How many entries of a cocycle table identify its class? In degree three on a cyclic group, the minimum grows logarithmically with the group order. It is exactly three at order five. The exact minimum remains open in general. [Read the proof and run the checkers.](results/cyclic-cocycle-bounds/)
