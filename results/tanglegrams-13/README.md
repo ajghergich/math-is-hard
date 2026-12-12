@@ -2,9 +2,11 @@
 
 **Exactly 27.** Draw two family trees with 13 tips each and two branches at every fork. Place the tips in facing columns. Match them one to one and draw a straight line for each match. Two lines cross when their tips appear in opposite orders. You may swap branches at any fork. How tangled can the drawing stay after you have made the best possible swaps?
 
-[An example from woud420](https://github.com/woud420/left-to-solve-biology/blob/7bf5310250d78e4de184f5590b1ccf9fdd0edcdc/evidence/tanglegram-maximum-crossing-number/woud420-3/README.md) forces 27 crossings. Our calculation checks all 483,636 pairs of tree shapes to show that 27 always suffice. This answers the [Left to Solve Biology question](https://lefttosolve.com/biology/p/tanglegram-maximum-crossing-number) for 13 leaves.
+[An example from woud420](https://github.com/woud420/left-to-solve-biology/blob/7bf5310250d78e4de184f5590b1ccf9fdd0edcdc/evidence/tanglegram-maximum-crossing-number/woud420-3/README.md) forces 27 crossings. Our calculation checks all 483,636 unordered pairs of tree shapes, including pairs of identical shapes, to show that 27 always suffice. This answers the [Left to Solve Biology question](https://lefttosolve.com/biology/p/tanglegram-maximum-crossing-number) for 13 leaves.
 
-The hard part is that a swap can help one group of lines and hurt another. We handled swaps of sibling leaves separately. Then we kept a table of how each group scored under every remaining choice of swaps on the left. When we combined two groups, we added their scores for the **same** choices. That let us check many matchings together.
+**Which trees can do it?** Only 28 of the 483,636 pairs of tree shapes can force 27 crossings. For those pairs the matching still matters. We found 506 different ways to force 27 after allowing the two trees to trade places and ignoring changes of leaf names that preserve the trees and their matches. [See the classification](census/) · [Look up the 28 pairs](census/pairs.tsv) · [Get all 506 examples](census/classes.tsv)
+
+A swap that helps some lines can hurt others. To keep track, we gave each pair of lines one point for staying in order and took away one for crossing. We handled swaps of sibling leaves separately. For each branch of the right tree we recorded a score for every remaining choice of swaps on the left. At a fork we added the two branch scores for the **same** choices on the left, then counted pairs with one line in each branch.
 
 [Read the proof and credits](proof/README.md) · [Download the checker](proof/run.py) · [See the exact interval](proof/claim.json)
 

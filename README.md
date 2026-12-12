@@ -12,7 +12,7 @@ Have a problem you’d like to work on together? I’d love to hear from you on 
 
 Each result will have its own page with a link to the original question, a short answer in plain English, and a proof or example you can check. If a result settles one case of a bigger problem, I’ll say which case it covers and what’s still open.
 
-**13-leaf tanglegrams.** Match the tips of two trees and swap branches to remove as many crossings as possible. The hardest example still needs 27. [Read the proof and run the checker.](results/tanglegrams-13/)
+**13-leaf tanglegrams.** Even after the best branch swaps, the hardest matchings force 27 crossings. Only 28 unordered pairs of tree shapes can do it, including five pairs of identical shapes. [Read the proof](results/tanglegrams-13/) · [See all 506 types, allowing the two trees to trade places](results/tanglegrams-13/census/)
 
 **Tanglegrams with 18 leaves.** One matching of two trees forces 62 crossings even after the best branch swaps. We prove that no 18-leaf tanglegram can force more. [Count the crossings (PDF).](results/tanglegrams-18/tanglegrams-18.pdf) · [Read the proof and check the result.](results/tanglegrams-18/)
 
