@@ -1,0 +1,3 @@
+PASS order 3: 64 matrices, maximum 7, 6 labeled winners, orbit sizes 3+3, G=T=2
+PASS identity control: G=6, T=4
+PASS altered inverse rejected, missing mask rejected, missing class rejected, altered mask rejected, altered score rejected

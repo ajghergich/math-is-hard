@@ -1,0 +1,5 @@
+Order 9 candidate score 16843
+Labeled count from graph weights: 362880
+Simultaneous class 1 rows 000001111/001010111/010101101/001111001/010110110/101101010/111010100/110011011/111100011 det -1 stabilizer 1 labeled matrices 362880
+Independent class based at 1 G 1 T 1 symmetric labeled matrices 362880
+PASS exact scores, inverse products, graph weights and both orbit counts

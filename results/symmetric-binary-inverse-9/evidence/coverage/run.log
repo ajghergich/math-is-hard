@@ -1,0 +1,25 @@
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+Python 3.9.6
+Darwin arm64
+PASS n=4 two differently labeled representative lists match all 64 independent labeled graphs and all 11 orbit/stabilizer sizes.
+PASS rejected isomorphic duplicate with different graph6: FAIL line 12: duplicate canonical key 1
+PASS rejected missing representative: FAIL labeled graph count 63, expected 64
+PASS rejected malformed character: FAIL line 11: invalid graph6 character
+PASS rejected nonzero padding: FAIL line 1: nonzero graph6 padding
+PASS n=8 matched 12,346 published input lines, automorphism counts and labeled orbit sizes.
+PASS n=8 distinct_graph_keys=12346 labeled_graphs=268435456 masks_per_graph=256 representative_mask_pairs=3160576 labeled_symmetric_matrices=68719476736
+PASS n=9 distinct_graph_keys=274668 labeled_graphs=68719476736 masks_per_graph=512 representative_mask_pairs=140630016 labeled_symmetric_matrices=35184372088832
+real 0.51
+user 0.41
+sys 0.02
+PASS saved table: 274668 distinct keys in input order, 68719476736 labeled graphs per diagonal
+PASS all 512 diagonal masks round-trip in distinct packed positions; 35184372088832 labeled matrices
+839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123  ../data/graph9.g6
+92bcb9bfbae35b4b01be7b8caa555756cda38e69a257f460bc75aed68132de01  check_orbits.cpp
+6cf765f2d0cfaaebe3695db51063a37d8566a198756dfdc9c7e387f83f3397de  controls.py
+6658596a398f4064934c5127fa1ddc7d19f9864be538b5eab200386d1e718159  readback.py
+71ed066c785cfe74be10cf897ac3839b6c5d334e505dc0b9999d051fb20c52b0  replay.sh
+d98d446978572a786a17a4dc481548cda481ff86d189d3a1c5d71bb9d21a7958  orbits.tsv

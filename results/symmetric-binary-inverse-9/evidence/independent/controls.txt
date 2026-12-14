@@ -1,0 +1,11 @@
+PASS identity d=1 H=9; singular d=0 H=0; padded order-eight winner d=-1 H=2671
+PASS direct elimination of 3072 masks and all nonsingular A adj(A) products
+integer-minor control: line 261031 mask 63 det -1 H 16843
+integer-minor control: line 261031 mask 207 det -1 H 16843
+integer-minor control: line 261031 mask 62 det 2 H 9540
+integer-minor control: line 261031 mask 206 det 5 H 9066
+PASS 13 order-nine records by expansion of integer minors
+PASS changed input: exit 1, FAIL input SHA-256 mismatch: e24c0ed3e61bea7be1d82705a08fdc524125e7c59a3b1a039433e75060e1d774
+PASS malformed graph: exit 1, FAIL expected H and six graph6 digits
+PASS 3160576 order-eight scores under identity padding (2007914 invertible)
+PASS 3160576 singular zero-row paddings

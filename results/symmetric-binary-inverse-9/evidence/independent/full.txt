@@ -1,0 +1,12 @@
+input_sha256 839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123
+graphs 274668
+records 140630016
+invertible 100872476
+singular 39757540
+stream_bytes 1125040128
+stream_sha256 8f867a4820183885d945b1787d17d19e3f87828d66094dce182c2dc58bd92366
+maximum 16843/1
+winning_records 2
+winner line 261031 mask 63 determinant -1 H 16843
+winner line 261031 mask 207 determinant -1 H 16843
+elapsed_seconds 5.88962

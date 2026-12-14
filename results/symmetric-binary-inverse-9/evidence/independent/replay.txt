@@ -1,0 +1,40 @@
+PASS identity d=1 H=9; singular d=0 H=0; padded order-eight winner d=-1 H=2671
+PASS direct elimination of 3072 masks and all nonsingular A adj(A) products
+integer-minor control: line 261031 mask 63 det -1 H 16843
+integer-minor control: line 261031 mask 207 det -1 H 16843
+integer-minor control: line 261031 mask 62 det 2 H 9540
+integer-minor control: line 261031 mask 206 det 5 H 9066
+PASS 13 order-nine records by expansion of integer minors
+PASS changed input: exit 1, FAIL input SHA-256 mismatch: e24c0ed3e61bea7be1d82705a08fdc524125e7c59a3b1a039433e75060e1d774
+PASS malformed graph: exit 1, FAIL expected H and six graph6 digits
+PASS 3160576 order-eight scores under identity padding (2007914 invertible)
+PASS 3160576 singular zero-row paddings
+input_sha256 839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123
+graphs 1024
+records 524288
+invertible 131363
+singular 392925
+stream_bytes 4194304
+stream_sha256 307ed91672d2a5b573edf06c3e44efe2d83b4968c08fc0f00452206988acf7c1
+maximum 1279/1
+winning_records 1
+winner line 749 mask 127 determinant 1 H 1279
+elapsed_seconds 0.010162
+processed 50000 graphs
+processed 100000 graphs
+processed 150000 graphs
+processed 200000 graphs
+processed 250000 graphs
+input_sha256 839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123
+graphs 274668
+records 140630016
+invertible 100872476
+singular 39757540
+stream_bytes 1125040128
+stream_sha256 8f867a4820183885d945b1787d17d19e3f87828d66094dce182c2dc58bd92366
+maximum 16843/1
+winning_records 2
+winner line 261031 mask 63 determinant -1 H 16843
+winner line 261031 mask 207 determinant -1 H 16843
+elapsed_seconds 6.06868
+PASS controls, pilot and full census

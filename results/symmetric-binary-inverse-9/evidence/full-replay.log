@@ -1,0 +1,58 @@
+labeled_total 35184372088832 labeled_invertible 27618771417328 labeled_singular 7565600671504
+PASS ninth term 362880 maximum 16843 simultaneous classes 1, independent classes 1
+PASS n=4 two differently labeled representative lists match all 64 independent labeled graphs and all 11 orbit/stabilizer sizes.
+PASS rejected isomorphic duplicate with different graph6: FAIL line 12: duplicate canonical key 1
+PASS rejected missing representative: FAIL labeled graph count 63, expected 64
+PASS rejected malformed character: FAIL line 11: invalid graph6 character
+PASS rejected nonzero padding: FAIL line 1: nonzero graph6 padding
+PASS n=8 matched 12,346 published input lines, automorphism counts and labeled orbit sizes.
+PASS n=8 distinct_graph_keys=12346 labeled_graphs=268435456 masks_per_graph=256 representative_mask_pairs=3160576 labeled_symmetric_matrices=68719476736
+PASS n=9 distinct_graph_keys=274668 labeled_graphs=68719476736 masks_per_graph=512 representative_mask_pairs=140630016 labeled_symmetric_matrices=35184372088832
+PASS saved table: 274668 distinct keys in input order, 68719476736 labeled graphs per diagonal
+PASS all 512 diagonal masks round-trip in distinct packed positions; 35184372088832 labeled matrices
+PASS identity, singular, edge, loop and padded order-eight controls
+graphs_completed 50000
+graphs_completed 100000
+graphs_completed 150000
+graphs_completed 200000
+graphs_completed 250000
+graphs 274668
+masks_per_graph 512
+total 140630016
+invertible 100872476
+singular 39757540
+maximum 16843/1
+winners 2
+winner 261031 63
+winner 261031 207
+stream_bytes 1125040128
+stream_sha256 8f867a4820183885d945b1787d17d19e3f87828d66094dce182c2dc58bd92366
+input_sha256 839f67ecc73b1f539128694badebe27adf4f0fb1ee6d0663b7ad9868100d5123
+elapsed_seconds 1.75
+PASS identity d=1 H=9; singular d=0 H=0; padded order-eight winner d=-1 H=2671
+PASS direct elimination of 3072 masks and all nonsingular A adj(A) products
+PASS identity d=1 H=9; singular d=0 H=0; padded order-eight winner d=-1 H=2671
+PASS direct elimination of 3072 masks and all nonsingular A adj(A) products
+integer-minor control: line 261031 mask 63 det -1 H 16843
+integer-minor control: line 261031 mask 207 det -1 H 16843
+integer-minor control: line 261031 mask 62 det 2 H 9540
+integer-minor control: line 261031 mask 206 det 5 H 9066
+PASS 13 order-nine records by expansion of integer minors
+PASS changed input: exit 1, FAIL input SHA-256 mismatch: e24c0ed3e61bea7be1d82705a08fdc524125e7c59a3b1a039433e75060e1d774
+PASS malformed graph: exit 1, FAIL expected H and six graph6 digits
+PASS 3160576 order-eight scores under identity padding (2007914 invertible)
+PASS 3160576 singular zero-row paddings
+processed 50000 graphs
+processed 100000 graphs
+processed 150000 graphs
+processed 200000 graphs
+processed 250000 graphs
+PASS order 3: 64 matrices, maximum 7, 6 labeled winners, orbit sizes 3+3, G=T=2
+PASS identity control: G=6, T=4
+PASS altered inverse rejected, missing mask rejected, missing class rejected, altered mask rejected, altered score rejected
+Order 9 candidate score 16843
+Labeled count from graph weights: 362880
+Simultaneous class 1 rows 000001111/001010111/010101101/001111001/010110110/101101010/111010100/110011011/111100011 det -1 stabilizer 1 labeled matrices 362880
+Independent class based at 1 G 1 T 1 symmetric labeled matrices 362880
+PASS exact scores, inverse products, graph weights and both orbit counts
+PASS complete score streams, graph coverage, labeled count and both winner classifications
