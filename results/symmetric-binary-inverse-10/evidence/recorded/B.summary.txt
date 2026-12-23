@@ -1,0 +1,13 @@
+order 10
+complete yes
+graphs 12005168
+records 12293292032
+invertible 9722908108
+singular 2570383924
+maximum 108041/1
+winning_records 1
+block_size 4096
+blocks 2931
+stream_bytes 98346336256
+block_digest_root b92e726cf86e4abca3f63f0fc32b166ded4d20f13edd664be6b5fb3d0bd7bebc
+winner line 11580244 mask 398 determinant 1 H 108041

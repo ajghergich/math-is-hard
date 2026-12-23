@@ -1,0 +1,39 @@
+start 2026-12-23T05:25:21Z
+PASS 18 evidence files match SHA256SUMS
+PASS order 1: maximum 1/1 labeled_winners 1 labeled_invertible 1 of 2
+PASS order 2: maximum 3/1 labeled_winners 2 labeled_invertible 4 of 8
+PASS order 3: maximum 7/1 labeled_winners 6 labeled_invertible 32 of 64
+PASS order 4: maximum 16/1 labeled_winners 24 labeled_invertible 528 of 1024
+PASS order 5: maximum 46/1 labeled_winners 120 labeled_invertible 18596 of 32768
+PASS order 6: maximum 138/1 labeled_winners 720 labeled_invertible 1280468 of 2097152
+PASS order 7: maximum 624/1 labeled_winners 5040 labeled_invertible 180452552 of 268435456
+PASS order 8: maximum 2670/1 labeled_winners 40320 labeled_invertible 49970930912 of 68719476736
+PASS order 9: maximum 16843/1 labeled_winners 362880 labeled_invertible 27618771417328 of 35184372088832
+PASS order 9 stream hash, per-graph counts and labeled invertible count equal the published record
+PASS direct enumeration of every labeled matrix at orders 1 to 5; methods A, B, C agree at orders 2 to 9
+PASS rejected repeated graph: FAIL duplicate canonical key
+PASS rejected missing graph: FAIL labeled graph count 2092112, expected 2097152
+PASS rejected nonzero padding: FAIL nonzero graph6 padding
+PASS rejected wrong header: FAIL wrong graph6 order
+PASS rejected missing final newline: FAIL input length is not a whole number of records
+PASS rejected orbit table with a missing row: FAIL orbit table arithmetic
+PASS one changed edge changes exactly one block digest
+controls.py sha256 d2ece5d09fd1961e53fa4e47d1a34198bfa2fd4195d8507ad69fd483ef51e5d7
+PASS n=10 distinct_graph_keys=12005168 labeled_graphs=35184372088832 masks_per_graph=1024 representative_mask_pairs=12293292032 labeled_symmetric_matrices=36028797018963968
+method A order 10 graphs 12005168 threads 6 census_seconds 68.5647
+method B order 10 graphs 12005168 threads 6 census_seconds 268.512
+method C order 10 base graphs 274668 threads 6 census_seconds 50.3602
+PASS 1 winning records verified by rational inversion, score 108041
+PASS labeled winners 3628800 from stabilizers = 3628800 from graph orbits; 10! = 3628800
+simultaneous classes [(11580244, 1, 3628800)]
+independent classes [([11580244], 1, 1, 3628800)]
+PASS coverage: 12005168 distinct orbits, 35184372088832 labeled graphs, 1024 diagonals, 36028797018963968 labeled matrices
+PASS orbit weights give the labeled invertible count and the labeled winner count
+PASS methods A and B: matching block digests for 12293292032 records in 2931 blocks, root b92e726cf86e4abca3f63f0fc32b166ded4d20f13edd664be6b5fb3d0bd7bebc
+PASS method C: 144005136384 bordered cases give the same labeled totals, maximum and winner count
+PASS external values: 15121129224011776 odd determinants, exact sums of det and det^2
+PASS 1 winning record(s) inverted exactly and counted again from their relabelings
+RESULT maximum score 108041, attained by 3628800 labeled matrices, which equals 10! = 3628800
+RESULT simultaneous classes 1, recorded independent classes 1
+PASS full replay matches every recorded output
+finish 2026-12-23T05:32:33Z exit 0

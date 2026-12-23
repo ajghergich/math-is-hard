@@ -1,0 +1,26 @@
+order 10
+complete yes
+base_graphs 274668
+cases 144005136384
+nonsingular_cases 113940054968
+labeled_total 36028797018963968
+labeled_invertible 30088644932329872
+labeled_singular 5940152086634096
+labeled_odd_determinant 15121129224011776
+labeled_determinant_sum -33249231623946240
+labeled_determinant_square_sum 5937338600734588928
+largest_absolute_determinant 320
+maximum 108041/1
+winning_cases 10
+labeled_winners 3628800
+listed_cases 10
+winner base_line 225719 mask 43 v 188 d 1 determinant 1 H 108041
+winner base_line 226865 mask 299 v 158 d 0 determinant 1 H 108041
+winner base_line 247559 mask 334 v 213 d 0 determinant 1 H 108041
+winner base_line 247958 mask 142 v 62 d 1 determinant 1 H 108041
+winner base_line 248039 mask 142 v 107 d 1 determinant 1 H 108041
+winner base_line 253742 mask 157 v 427 d 0 determinant 1 H 108041
+winner base_line 253778 mask 157 v 374 d 0 determinant 1 H 108041
+winner base_line 254330 mask 174 v 110 d 0 determinant 1 H 108041
+winner base_line 263420 mask 197 v 210 d 1 determinant 1 H 108041
+winner base_line 264131 mask 166 v 77 d 1 determinant 1 H 108041

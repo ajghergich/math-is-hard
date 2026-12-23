@@ -1,0 +1,3 @@
+order 10
+labeled_determinant_sum -33249231623946240
+labeled_determinant_square_sum 5937338600734588928
