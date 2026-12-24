@@ -1,5 +1,7 @@
 {
  "Equ7_size": 877,
+ "Equ7_size_is_877": true,
+ "equ7_lines": 16,
  "generator_block_counts": [
   3,
   4,
@@ -50,6 +52,7 @@
   false,
   false
  ],
+ "dropping_any_cycle_atom_breaks_generation": true,
  "six_remaining_atoms_closure_sizes": [
   64,
   64,
@@ -63,7 +66,9 @@
  "control_flipped_line_9_fails": true,
  "mu4_is_an_atom": true,
  "Quo4_size": 355,
+ "Quo4_size_is_355": true,
  "Equ4_size": 15,
+ "Equ4_size_is_15": true,
  "generators_are_quasiorders": true,
  "R1_not_symmetric": true,
  "four_generators_generate_Quo4": true,
@@ -75,5 +80,49 @@
  "quo4_all_lines_correct": true,
  "quo4_first_bad_line": null,
  "quo4_targets_reached": true,
- "quo4_targets_generate_Equ4": true
+ "quo4_targets_generate_Equ4": true,
+ "quo4_cycle": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "quo4_cycle_is_hamiltonian": true,
+ "quo4_cycle_edges_expected": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ]
+ ],
+ "quo4_target_edges": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ]
+ ],
+ "quo4_targets_are_exactly_cycle_edges": true
 }

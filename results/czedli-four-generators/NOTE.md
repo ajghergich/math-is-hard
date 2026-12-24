@@ -63,11 +63,13 @@ combining, collecting, and seeing whether everything turns up.
   here on. Only one of the four works at all, 3, 4, 5, 6. Counting two sets as
   the same when relabeling the objects turns one into the other, that window
   holds exactly fourteen witnesses, and ours is one of them (§2.6).
-- Two of the three failing windows, 1 to 4 and 4 to 7, need no search at all.
-  Each forces one of the four partitions to be an extreme — the single big pile,
-  or the seven separate objects — and once there are four or more objects an
-  extreme never helps. The third, 2 to 5, is the one the computer had to settle
-  (§2.5, §2.6).
+- Two of the three failing windows, 1 to 4 and 4 to 7, need no search over
+  candidates. Each forces one of the four partitions to be an extreme — the
+  single big pile, or the seven separate objects — and once there are four or
+  more objects an extreme never helps. That last step does rest on a known
+  theorem of Strietz's, which we did not read and instead rechecked by machine,
+  so the argument is short rather than search-free. The third window, 2 to 5, is
+  the one the computer had to settle outright (§2.5, §2.6).
 - Czédli's proof for odd sizes climbs two points at a time, starting from a
   nine-point case whose proof fills his paper's appendix. Could our seven-point
   answer serve as a lower first rung? No. The climb needs a starting set that
@@ -101,15 +103,24 @@ unchecked.*
 
 <!-- REVIEW STATUS: swap this one block when the review status changes. -->
 
-> **Review status, as of December 24, 2026, 11:40 AM Central.** An independent
-> AI review of revision `043456e` reconstructed both generating sets, checked
-> all 40 displayed steps and independently reproduced the finite counts. It
-> confirmed both main answers and identified corrections to the discussion of
-> the four-point antichain and the verification procedures. Those corrections
-> are applied in this version.
+> **Review status, as of December 24, 2026, 1:10 PM Central.** Two independent
+> AI reviews have now read this work, and both confirmed the mathematics.
 >
-> That review did not include human peer review or proof-assistant
-> verification. No mathematician has read this, and no journal has reviewed it.
+> The first, of revision `043456e`, reconstructed both generating sets, checked
+> all 40 displayed steps and independently reproduced the finite counts with
+> programs of its own. It confirmed both main answers and asked for corrections
+> to the discussion of the four-point antichain and to the verification
+> procedures.
+>
+> The second, of revision `c2dd9ec`, attacked the corrected text. It confirmed
+> both theorems, both corollaries and the four-point antichain claim again, and
+> found no mathematical error. But it found eleven faults in the surrounding
+> prose and scripts: missing credit to Czédli for a point of his own, checkers
+> that still accepted deliberately corrupted input, instructions that failed as
+> printed, and wrong citation titles. All of them are fixed in this version.
+>
+> Neither review included human peer review or proof-assistant verification. No
+> mathematician has read this, and no journal has reviewed it.
 
 <!-- END REVIEW STATUS -->
 
@@ -550,7 +561,11 @@ two pairs; the last remark of this section uses the third.
 Set `rank(μ) = |A| − blnum(μ)`. This counts the merges needed to build `μ`
 starting from single points: each merge drops the block count by one.
 
-**Observation.** `rank(μ ∨ ν) ≤ rank(μ) + rank(ν)`.
+**Observation** (Grätzer, *Finite Partition Lattices. II*, Lemma 2.2). For
+partitions `θ₁, …, θᵣ` of a set, `rank(θ₁ ∨ ⋯ ∨ θᵣ) ≤ rank(θ₁) + ⋯ + rank(θᵣ)`.
+We need only the case of two, `rank(μ ∨ ν) ≤ rank(μ) + rank(ν)`. He calls `rank`
+the *height*, and defines it the same way. The proof below is his argument — pick
+a spanning tree inside each block and count edges — written in terms of atoms.
 
 *Proof.* A partition with `b` blocks is the join of `|A| − b` atoms. To see
 this, link up the points inside each block in a chain: a block of `s` points
@@ -560,7 +575,11 @@ is an atom, and joining them rebuilds the partition. So `μ` is a join of
 `rank(μ) + rank(ν)` atoms. A join of `k` atoms has at least `|A| − k` blocks,
 because each atom lowers the block count by at most one. ∎
 
-We call the consequence drawn below the **rank bound**.
+We call the consequence drawn below the **rank bound**. Grätzer uses the same
+lemma the same way in Proposition 11.1 of that paper, to bound eligible
+quadruples whose four partitions share one block count. The question here is the
+other one — four *consecutive* block counts — so the result below is not his, but
+the method of getting it is.
 
 Now take `|A| = 7`. Then `1_A` has rank 6, and `at(u,v)` has rank 1.
 
@@ -856,8 +875,10 @@ of arrows.
 
 ### 3.4 What this changes in Czédli's survey paper
 
-This subsection is for readers of arXiv 2302.13911v4. We flag the first point,
-settle the second, and correct a definition in the third.
+This subsection is for readers of arXiv 2302.13911v4. The first point is one
+Czédli had already made himself, and Theorem B supplies the number he was
+missing. We settle the second. The third is a wording slip in that version,
+which his own later version has already dropped.
 
 Some terms first. Two elements of an ordered set are *comparable* when one is
 contained in the other. A *poset* is a set with an order on it, in which some
@@ -876,14 +897,29 @@ points and `csize(P)` is 1.
 Definition 2.2 of that paper (page 3) sets `f₄(4) := 5`. Here `f₄(k)` is the
 number of generators the paper assumes it needs for the quasiorder lattice on
 `k` points, and `:=` means the value is being defined rather than derived. The
-only reason for the value 5 is that the survey lemma gave no better. Theorem B
-gives 4.
+only reason for the value 5 is that the survey lemma gave no better.
+
+Czédli says himself that the definition can be loosened. His later version of
+this paper, *Generating some large filters of quasiorder lattices*, carries a
+footnote to that very definition (page 5, footnote 3):
+
+> The results of the paper would remain true if `f4(4)` was defined as the
+> minimal number of generators of `Quo(4)`. All we know at present is that this
+> minimal number is 4 or 5.
+
+So the substitution is his, not ours. He had already checked that his results
+survive it, and the one thing he was missing was the number. Theorem B supplies
+it: the minimum is 4, not 5. The paragraphs that follow only work out how much
+the bound improves once that number is in hand.
 
 Theorem 2.4 of that paper gives an upper bound on how many elements are needed
 to generate `Quoe(P)` — not every quasiorder on the points of `P`, but every
 quasiorder that *extends the order of* `P`. The theorem does not apply to all
-posets: it assumes the components of `P` are finite and that `|P|` is an
-accessible cardinal.
+posets. It assumes `P` is of *finite component size*: there must be one number
+`k` that bounds the size of every component at once, not merely each component
+being finite on its own. It also assumes `|P|` is an accessible cardinal. With
+four components both assumptions are automatic as long as the components are
+finite.
 
 The bound is built from the quantity `cp(P)` at (2.6) on page 5:
 
@@ -897,6 +933,10 @@ We need only two facts about the other quantities. The first is that
 second is that it equals 1 when `P` is an antichain, by (2.3). So replacing
 `f₄(4)` by a smaller value lowers every term in the minimum, each by at least its
 own thread number. That lowers the minimum itself.
+
+The bound itself is `cp(P) + ce(P)` at (2.7), where `ce(P)` is the largest
+number of covering edges in any one component. Only `cp(P)` involves `f₄`, so
+only that part moves.
 
 Inside the proof, `f₄` is used once, at (3.22) on page 11: "Lemma 1.1 and
 Definition 2.2 allow us to pick an `f4(cmp(P))`-element generating set `H^(0)_D`
@@ -933,16 +973,21 @@ and for every finite chain". Taken at face value that exception never bites: as
 noted above, an antichain has `csize(P) = 1` whatever its size, so `csize(P) ≠ 4`
 holds for every antichain there is. The number meant is almost certainly the
 number of points, which for an antichain is `cmp(P)`. We read this as a slip in
-the wording rather than a mathematical error; the author's later version of this
-text carries a different Remark 4.4, about accessibility.
+the wording rather than a mathematical error. His Definition 2.3 defines `csize`
+correctly; the slip is only in the remark that uses it. And the sentence is no
+longer his current text: the later version carries no sharpness claim at all,
+and its Remark 4.4 is about accessibility instead. So this point is about
+arXiv v4 alone.
 
-Read that way, the exception is there because the four-point case was open, and
-Corollary 2 closes it. Take `P` to be the four-point antichain. Its order is
-empty, so extending it is no restriction and `Quoe(P)` is exactly `Quo(4)`. The
-edge term and both `spp` terms vanish and the thread number is 1, so the bound
-comes to `f₄(4)`: 5 as the paper stands, and 4 once Theorem B is available. By
-Corollary 2 the true minimum is 4. So the revised bound is sharp in this case
-too, and the exception can be dropped.
+Read as intended, the exception at four was there because the four-point case
+was open, and Corollary 2 closes it. Take `P` to be the four-point antichain.
+Its order is just equality, so extending it is no restriction and `Quoe(P)` is
+exactly `Quo(4)`. There are no covering edges, so `ce(P) = 0`; both `spp` terms
+are 0 because every component is a single point; and the thread number is 1 by
+(2.3). The bound `cp(P) + ce(P)` therefore comes to `f₄(4)` exactly: 5 as v4
+stands, and 4 under Czédli's own footnote once Theorem B supplies the number. By
+Corollary 2 the true minimum really is 4, so at four points the bound is
+attained.
 
 
 ---
@@ -955,11 +1000,12 @@ tested each for generation. For `Quo(4)` it drew four-element subsets of the 355
 quasiorders. The programs that did this are listed in §6; they are not the same
 programs as the checkers.
 
-**Checked.** Five programs check this work, and they do different jobs. Only one
-of them closes the generators from scratch. The others replay its certificate,
-recount with precomputed tables, or check the two hand derivations. They are not
-independent of one another either, so here is exactly what each does and what it
-shares.
+**Checked.** Five programs check this work, and they do different jobs. Three of
+them close the four generators from scratch and count what they reach: checkers
+A and C, and the note checker. One, checker B, replays A's certificate instead
+of closing anything. The last one only recomputes the two hand derivations. They
+are not all independent of one another, so here is exactly what each does and
+what it shares.
 
 - *Checker A* stores a relation as a string of bits, one per ordered pair. It
   closes the four generators under binary meet and join, and writes out a
@@ -973,12 +1019,15 @@ shares.
   checks A's certificate rather than redoing A's closure, so it confirms that
   A's steps are right, not that A found all of them.
 - *Checker C* precomputes the full meet and join tables for the lattice and
-  closes over table positions. It is fast, and it is what reproduces Czédli's
-  counts below — but it imports Checker A and calls A's transitive-closure
-  routine, so it does **not** give an independent check of the join operation.
-- *The note checker* replays the two hand derivations of §2.3 and §3.3 from a
-  transcription of them. Its code is separate from all three above and from the
-  search programs.
+  closes over table positions. It closes both witnesses from scratch this way,
+  reaching 355 and 877, and it is what reproduces Czédli's counts below. But it
+  imports Checker A and calls A's transitive-closure routine, so it does **not**
+  give an independent check of the join operation.
+- *The note checker* does two things. It closes both witnesses from scratch in
+  a representation of its own, using nothing but the Python standard library,
+  and reaches 355 and 877 — this is the one full closure that borrows no code
+  from any of the three above. It then replays the two hand derivations of §2.3
+  and §3.3 from a transcription of them.
 - *The display checker* reads the derivation lines out of this note's own text
   rather than a transcription, resolves each `(n)` back to the line it names, and
   recomputes every meet and join. It takes each printed answer exactly as
@@ -1014,7 +1063,8 @@ Sloane's encyclopedia.
 - Random four-element subsets of `Equ(7)` generate about 1.6% of the time: 976
   of 60,000 samples, which is 1.627%. The same directory holds 18 runs of his own on the same
   quantity, between 100,000 and 1,000,000 samples each, and they range from
-  1.548% to 1.618%. All 18 files are in the evidence folder. With 60,000 samples
+  1.548% to 1.618%. Those 18 files are his and are not reproduced here; they are
+  in the `equgen` results directory on his website. With 60,000 samples
   a run of that size pins the rate down to about 0.1 percentage points either
   way, so our figure agrees with his. (In the usual statistical terms, one
   standard error is 0.05 points and the customary 95% margin is twice that.) Note that this is the rate for *unrestricted* four-element
@@ -1046,14 +1096,24 @@ sets of a quasiorder lattice. Searches of arXiv, his publication
 list (last updated December 12, 2026), GitHub and Zenodo found nothing later
 that answers either question.
 
-Czédli's problems are being worked on. A public GitHub collection of nine papers
-answering problems of his was read in full during the independent review of
-December 24, 2026, along with the website that hosts it. Two of those papers come
-close to Result A. They also study four generators, but they tie the block counts
-together in a different way: by common height rather than by being consecutive.
-The collection discusses generating sets of quasiorders as well. Neither question
-answered here is answered there. All of this is a search for a prior answer, not a
-claim of exhaustive coverage. Priority remains unverified.
+Czédli's problems are being worked on. George Grätzer has a public collection of
+nine papers answering problems of his, at
+`https://github.com/mertnem/Czedliproblems-`, with a copy on his site at
+`https://mertnem.github.io/`. During the independent review of December 24, 2026
+all nine were matched to their GitHub copies, their texts searched, and the
+sections on partitions read.
+
+Two of those papers come closest to Result A: *Four Horizontal Generators* in the
+collection, and *Finite Partition Lattices. II* on the site. Both study four
+generators, but they tie the block counts together in a different way — by common
+height rather than by being consecutive — so neither answers the question here. As
+§2.7 records, the second contains the rank inequality we use. On the quasiorder
+side the collection discusses compatible quasiorders and their density, which is
+a different topic from generating sets, and we found no answer to the `Quo(4)`
+question in it.
+
+All of this is a search for a prior answer, not a claim of exhaustive coverage of
+the literature. Priority remains unverified.
 
 ---
 
@@ -1063,11 +1123,13 @@ claim of exhaustive coverage. Priority remains unverified.
   other proof assistant. Both closures are small enough that Lean could check
   them by direct computation, and that is the obvious next step.
 
-- **No human expert review.** See the review-status box at the top. An
-  independent AI review has reconstructed both results from the published
-  sources and reproduced every count with programs of its own, and it confirmed
-  both. But no mathematician has read either result, and no journal has reviewed
-  them.
+- **No human expert review.** See the review-status box at the top. Two
+  independent AI reviews have now read this work — one reconstructing both
+  results from the published sources and reproducing every count with its own
+  programs, the other attacking the corrected text — and both confirmed the
+  mathematics. But no mathematician has read either result, and no journal has
+  reviewed them. The second review found eleven faults outside the mathematics,
+  which is the better guide to how much of this to trust on first reading.
 
 - **Lemma 1.3 and Kulin's Lemma are used, not proved.** Both hand derivations
   end by invoking one or both. We did check each lemma by computer at the size
@@ -1096,7 +1158,8 @@ claim of exhaustive coverage. Priority remains unverified.
   closes one case of one theorem and corrects a guess in a remark. Theorem B
   fills the last gap in a lemma, and Corollary 2 pins the minimum at four. The
   census of §3.2 settles one further case that Ahmed and Czédli list as unknown,
-  and §3.4 corrects a definition in a remark. The other findings of §2.4 to §2.7
+  and §3.4 notes a wording slip in one remark of arXiv v4. The other findings of
+  §2.4 to §2.7
   and §3.4 bear on questions his papers raise, though we are not claiming that
   every count we ran was itself a question asked in print. Nothing here opens
   new ground; it closes small holes in a line of research that is his.
@@ -1119,9 +1182,17 @@ map the names like this:
 
 `out/` holds selected outputs, not every output a program can produce: the three
 checkers, the two derivation checkers, the four window counts, the window
-controls, the `Quo(4)` four-subset count, the orbit count, and the seven-point
-line of step 5 of the README. The smaller sizes of that step, and the operation
-tables, are not stored; rerunning the step prints them in seconds.
+controls, the `Quo(4)` four-subset count, the `Quo(4)` three-subset count behind
+Corollary 2, the eligibility counts of §2.7, the orbit count, and the
+seven-point line of step 5 of the README.
+The smaller sizes of that step, and the operation tables, are not stored;
+rerunning the step prints them in seconds.
+
+One claim in this note has no stored output and no script here: the check in §5
+that adding any one of the 340 non-equivalences to `Equ(4)` gives all of
+`Quo(4)`. An independent reviewer recomputed 340 of 340 on December 24, 2026,
+but nothing in this release does. Czédli's own 18 sampling files are likewise
+his, not ours, and are on his website.
 
 Several entries in the table are not published, and each says so in its own row.
 The source PDFs are the authors' and are linked instead; the Sources list at the
@@ -1151,17 +1222,17 @@ five seconds.
 | `scratch/czedli-writeup/quo4_lines.json` | the 24 lines of §3.3, written out in full for that replay |
 | `scratch/czedli-writeup/verify_displayed.py` | the display checker: parses both derivations out of `NOTE.md` itself and recomputes every line |
 | `scratch/czedli-writeup/quo4_lower.py` | the exhaustive three-subset check behind Corollary 2 |
-| `scratch/czedli-writeup/eligible.py` | the eligible-system search of §2.7, with Czédli's six-point system as control |
+| `scratch/czedli-writeup/eligible.py` | the eligible-system search of §2.7, with Czédli's six-point system as control. Output in `out/eligible.out`. |
 | `scratch/czedli-writeup/rank_lemma.py` | numeric check of the rank observation in §2.7 |
 | `scratch/czedli-writeup/windows.c` | the window counts of §2.6, and `windows control` runs the controls below |
 | `scratch/czedli-writeup/make_tables.py` | writes the meet and join tables the C programs read, using `lat.py` |
 | `scratch/czedli-writeup/count4.c` | the count of generating four-subsets of `Quo(4)` |
 | `scratch/czedli-writeup/three_gen.c` | the exhaustive check that no three elements generate `Equ(n)`, `n = 4` to `7` |
 | `scratch/czedli-writeup/lemma_check.py` | direct check of the Extremes Lemma and of the two facts its proof uses |
-| `scratch/czedli-writeup/dump_gens.c`, `orbits.py` | dumps the generating sets and counts them up to relabeling. The dump itself is not published: build `dump_gens.c` and run it in the `search` folder to write `quo4_all.txt`, which `orbits.py` then reads. |
+| `scratch/czedli-writeup/dump_gens.c`, `orbits.py` | dumps the generating sets and counts them up to relabeling. `orbits.py` reads two dumps, neither of which is published, because together they run to about 1.2 MB of index quadruples. Build `dump_gens.c` in the `search` folder and write them there first: `./dump_gens equ7_tables.txt equ7_w3456.txt 3 4 5 6` for the 70,560 window sets, then `./dump_gens quo4_tables4.txt quo4_all.txt all` for the 1,372. Note the `4` in `quo4_tables4.txt`: this program needs the four-section table file, the one carrying block counts, not the three-section file `count4.c` reads. The first run takes a few minutes and the second a few more. `orbits.py` then prints the 14 and the 42. |
 | `scratch/czedli-writeup/equ7_tables.txt`, `quo4_tables.txt` | **Not published.** The meet and join tables the C programs read. They are generated, not source: run `make_tables.py` in the `search` folder to write them, as README step 3 does. |
 | `scratch/czedli-writeup/control_idx.txt` | the witness, as positions in those tables, for the controls |
-| `scratch/czedli-writeup/consistency.py` | cross-checks the numbers printed in this note against the output files in `out/`. One of its checks reads the generating-set dump, and is reported as skipped when the dump has not been rebuilt. |
+| `scratch/czedli-writeup/consistency.py` | cross-checks the numbers printed in this note against the output files in `out/`. Each check pulls a number out of a named sentence or table row and compares it with a computed value, so a figure altered in one place is caught even when the same digits appear elsewhere in the note. |
 
 **A caution about the C programs.** Each of them reads tables built by one
 chain of code — `make_tables.py` on top of `lat.py` — so the counting claims of
@@ -1174,15 +1245,24 @@ The certificates use the labels `0, …, 6` for `Equ(7)`; this note uses
 ### Sources
 
 - G. Czédli, *Large filters of quasiorder lattices can be generated by few
-  elements*, arXiv:2302.13911v4, February 23, 2024. Published in Acta Sci. Math.
-  (Szeged) 91 (2025).
+  elements*, arXiv:2302.13911v4, February 23, 2024. This is the version §3.4
+  addresses, and every page and item number in §3.4 refers to it.
   SHA-256 `685b6a74aa04a28d52771b48a976be5126ff078df5f387cd7a3dbd9236fd92e5`.
+- G. Czédli, *Generating some large filters of quasiorder lattices*, the same
+  work under its published title, Acta Sci. Math. (Szeged) 91 (2025),
+  doi:10.1007/s44146-024-00139-5. We read the author's own copy at
+  `https://www.math.u-szeged.hu/~czedli/m/publ.pdf/czg_genFiltersQuo.pdf`,
+  dated April 24, 2024. Page 5, footnote 3 is quoted in §3.4; page 2 still
+  states the `Quo(4)` question as open.
+  SHA-256 `c8052c47cca0771bf64a018e7d09eff3044ae9a22ac1735aef8f20b99ba3898c`.
 - G. Czédli, *Four generators of an equivalence lattice with consecutive block
   counts*, arXiv:2410.15328v1, October 20, 2024.
   SHA-256 `5bcbc34eb8374a0d2701cefda5ac83cf85fe8ad8716dfab4b41001d99d35d17b`.
-- G. Czédli, *Atoms in four-generated sublattices of equivalence lattices*,
-  arXiv:2410.19650. Pages 1 to 2 state Strietz's theorem with its correct range
-  and observe the obstruction at the bottom (§2.5).
+- G. Czédli, *Atoms in four-element generating sets of partition lattices*,
+  arXiv:2410.19650. Pages 1 to 2 state Strietz's theorem with its correct range,
+  and the paragraph before Theorem 2.1 observes the obstruction at the bottom
+  (§2.5). This paper writes `PLat(n)` where we write `Equ(A)`.
+  SHA-256 `f748be9a3d06f9de89898587e70f163ed563ce7d7040634d12f74c3b64ded72f`.
 - D. Ahmed and G. Czédli, *(1+1+2)-generated lattices of quasiorders*,
   arXiv:2104.14653v1, April 29, 2021. Page 3 states the `Quo(4)` question, and
   Remark 3.4 on page 13 lists the sizes left unknown (§3.2, §3.4).
@@ -1190,5 +1270,11 @@ The certificates use the labels `0, …, 6` for `Equ(7)`; this note uses
 - J. Kulin, *Counting and generating in some classes of lattices*, PhD thesis,
   University of Szeged, 2024. Theorem 3.4.9, printed page 53.
   SHA-256 `61719e19631213101c19414d5ebdc2da0ac619167226e537c95c8c57458153ea`.
+- G. Grätzer, *Finite Partition Lattices. II*, from
+  `https://mertnem.github.io/Papers/Partition_Lattices_II.pdf`. Lemma 2.2 is the
+  rank inequality of §2.7; Proposition 11.1 applies it to eligible quadruples of
+  one common height (§2.7, §4.1).
+  SHA-256 `ad9cc42c037abda5935878ea1d7d6e370bef2b3cf91c170e44c636252c77d78a`.
 - G. Czédli, program package `equgen` (2020) and `equ2024p`, from
-  `http://tinyurl.com/g-czedli/`. Output files cited in §4.
+  `http://tinyurl.com/g-czedli/`. Output files cited in §4. These are his and are
+  not reproduced here.

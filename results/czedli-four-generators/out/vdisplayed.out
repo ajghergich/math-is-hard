@@ -1,6 +1,20 @@
 {
+ "numbered_blocks_unclassified": 0,
+ "every_numbered_block_is_a_derivation_block": true,
+ "quo4_generator_errors": [],
+ "quo4_generators_wellformed": true,
+ "quo4_generators_are_quasiorders": [
+  true,
+  true,
+  true,
+  true
+ ],
  "quo4_lines_displayed": 24,
  "quo4_has_all_24_lines": true,
+ "quo4_malformed_lines": [],
+ "quo4_printed_lines_wellformed": true,
+ "quo4_malformed_answers": [],
+ "quo4_printed_answers_wellformed": true,
  "quo4_line_errors": [],
  "quo4_all_displayed_lines_correct": true,
  "quo4_line_numbering_1_to_24": true,
@@ -32,13 +46,6 @@
  ],
  "quo4_nontransitive_lines": [],
  "quo4_displayed_answers_transitive": true,
- "quo4_displayed_answers_reflexive": true,
- "quo4_generators_are_quasiorders": [
-  true,
-  true,
-  true,
-  true
- ],
  "quo4_starred_lines": [
   3,
   10,
@@ -110,10 +117,19 @@
   15,
   24
  ],
+ "quo4_labelled_lines_expected": [
+  3,
+  10,
+  15,
+  24
+ ],
+ "quo4_labelled_lines_are_the_expected_set": true,
  "quo4_margin_label_errors": [],
  "quo4_margin_labels_match_atoms": true,
  "quo4_starred_closure_size": 15,
  "quo4_starred_closure_is_Equ4": true,
+ "equ7_generator_errors": [],
+ "equ7_generators_are_partitions": true,
  "equ7_lines_displayed": 16,
  "equ7_line_numbers": [
   1,
@@ -135,16 +151,12 @@
  ],
  "equ7_has_all_16_lines": true,
  "equ7_line_numbering_1_to_16": true,
- "equ7_line_errors": [],
- "equ7_all_displayed_lines_correct": true,
+ "equ7_malformed_lines": [],
+ "equ7_printed_lines_wellformed": true,
  "equ7_nonpartition_lines": [],
  "equ7_displayed_answers_are_partitions": true,
- "equ7_generators_are_partitions": [
-  true,
-  true,
-  true,
-  true
- ],
+ "equ7_line_errors": [],
+ "equ7_all_displayed_lines_correct": true,
  "equ7_starred_lines": [
   2,
   3,
@@ -166,9 +178,22 @@
   14,
   16
  ],
+ "equ7_labelled_lines_expected": [
+  2,
+  3,
+  5,
+  7,
+  9,
+  12,
+  14,
+  16
+ ],
+ "equ7_labelled_lines_are_the_expected_set": true,
  "equ7_margin_label_errors": [],
  "equ7_margin_labels_match_atoms": true,
  "equ7_starred_closure_size": 877,
  "equ7_starred_closure_is_Equ7": true,
- "equ7_starred_match_named_cycle": true
+ "equ7_starred_match_named_cycle": true,
+ "parser_control_failures": [],
+ "parser_controls_pass": true
 }
