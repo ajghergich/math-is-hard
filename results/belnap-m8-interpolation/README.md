@@ -79,6 +79,15 @@ Modern Math.
 
 [SHA256SUMS](SHA256SUMS) lists a checksum for every other file here.
 
+## Published version
+
+Deposited at Hexagon on December 24, 2026 and published the same day as
+[hexagon:2612.07352](https://hexagonmath.org/2612.07352v1), under the HEX 1.0 licence.
+That is the citable record. Hexagon compiled its own PDF from the LaTeX source and got the
+same 15 pages, and its catalogue page carries the disclosure labels *primarily
+AI-generated text* and *human understanding: no parts*. The deposit has not been submitted
+to any journal, and publication at Hexagon is an archive deposit, not peer review.
+
 ## Who did this, and what that means
 
 AI agents found this example and proved both halves. **AJ Ghergich has not personally
@@ -92,5 +101,7 @@ minute and see for themselves. That is the point of publishing the code alongsid
 claim.
 
 We found no prior record of an answer to this question. That is not the same as
-establishing there is none: the citation search was incomplete, and the authors were not
-asked.
+establishing there is none: the citation search was incomplete. Wesley Fussner and Andrew
+Tedder were emailed on December 24, 2026 to ask whether the answer is already known and
+whether the matrix used is the one they meant. They had not replied when this version was
+published.
