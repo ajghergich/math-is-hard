@@ -34,7 +34,7 @@ Each result will have its own page with a link to the original question, a short
 
 **Prime representations.** Almost every prime has many representations of the kind counted by Lei Zhou’s sequence A337121. We bound how many primes can have few representations. Whether every prime from 7 onward has one remains open. [Read the research note.](results/oeis-a337121-density/)
 
-**Angell’s logic.** The logic AC does not let a conclusion bring up anything the premises did not mention. Its truth tables need exactly nine values. If every argument has just one premise, seven are enough and six are not. This answers a question of Richard Zach. [Read the paper and check the proofs.](results/angell-ac-minimal-matrix/)
+**Angell’s logic.** The logic AC does not let a conclusion bring up anything the premises did not mention. Its truth tables need exactly nine values. If every argument has just one premise, seven are enough and six are not. This answers a question of Richard Zach. Published at [Hexagon](https://hexagonmath.org/2612.07040v1). [Read the paper and check the proofs.](results/angell-ac-minimal-matrix/)
 
 **Splitting an argument in half.** Some arguments can be cut in two through the words both halves share, with a go-between statement written only in the shared vocabulary. Wesley Fussner and Andrew Tedder asked whether one eight-valued logic of Belnap's always allows that cut. It does not. One premise and one conclusion share a single variable, the conclusion follows, and none of the 64 things a formula in that variable can say will stand between them. [Read the note and rerun the checks.](results/belnap-m8-interpolation/)
 

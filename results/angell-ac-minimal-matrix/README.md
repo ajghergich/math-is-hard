@@ -58,6 +58,10 @@ To rebuild the PDF, run `typst compile paper.typ` in the `paper` folder with Typ
 
 All three steps were run on macOS. Other systems are untested. [SHA256SUMS](SHA256SUMS) lists a checksum for every other file here.
 
+## Published version
+
+This paper is published at Hexagon as [hexagon:2612.07040v1](https://hexagonmath.org/2612.07040v1), December 24, 2026. That is the citable record; this folder holds the same paper with the Lean files, the search code and the certificates.
+
 ## Credit
 
 Kit Fine (2016) wrote that seven values are enough, without saying exactly which tables. The recipe behind our seven-valued tables is adapted from Zach's paper. What is new is the proof that nine and seven are the exact minimum numbers. I found no earlier proof of either, and no earlier seven-valued tables written out with a proof that they work. A search cannot show that none exists.
