@@ -97,8 +97,9 @@ results are built on.
 
 *Status: both main results are checked by five programs written here. They do
 different jobs and are not independent of one another; §4 says what each one
-actually checks and which of them share code. Neither has been checked by a proof assistant, a
-program that verifies a proof step by step. §5 lists everything else that is
+actually checks and which of them share code. Both main results are also proved in Lean 4 and
+checked by its kernel, a program that verifies a proof step by step; the README section
+"Machine-checked in Lean" says what that covers. §5 lists everything that is
 unchecked.*
 
 <!-- REVIEW STATUS: swap this one block when the review status changes. -->
@@ -1119,9 +1120,15 @@ the literature. Priority remains unverified.
 
 ## 5. What has not been checked
 
-- **No proof-assistant check.** Neither result has been verified in Lean or any
-  other proof assistant. Both closures are small enough that Lean could check
-  them by direct computation, and that is the obvious next step.
+- **The proof-assistant check covers the two main results only.** Theorem A and
+  Theorem B are proved in Lean 4 and checked by its kernel, together with the
+  lattice sizes, the generators' own properties, the 3, 4, 5, 6 block counts and
+  the eight drop-one closure sizes. The files are in `lean/`. Nothing else in this
+  note is formalized: not Corollary 1, Corollary 2 in its general form, Corollary
+  3, the Extremes Lemma, the rank bound, the §2.6 Proposition on windows, the
+  census counts, the searches over three-element subsets, or the derivations
+  displayed in §2.3 and §3. The README's "Machine-checked in Lean" section lists
+  this in full.
 
 - **No human expert review.** See the review-status box at the top. Two
   independent AI reviews have now read this work — one reconstructing both

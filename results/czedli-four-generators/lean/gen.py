@@ -5,7 +5,10 @@ Everything this script writes is DATA plus `by decide +kernel` checks: the
 Lean kernel re-verifies every list and certificate, so a bug here can make a
 check fail but cannot make a false statement pass.
 
-Writes Czedli/{Quo4Data,Quo4,Equ7Data,Equ7Lat,Equ7Cert,Equ7Ctl,Equ7}.lean.
+Writes Czedli/{Quo4Data,Quo4Checks,Equ7Data,Equ7Checks1,Equ7Checks2,
+Equ7Checks3}.lean.  It does NOT write Core.lean, Quo4Defs.lean, Quo4.lean,
+Equ7Defs.lean, Equ7.lean or Controls.lean: those are written by hand and hold
+the definitions, the theorems and the controls.
 Standard library only.  Run: python3 -B gen.py
 """
 import os
