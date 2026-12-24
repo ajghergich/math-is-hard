@@ -1,0 +1,5 @@
+POSITIVE  the note's witness, block counts 3,4,5,6: gens4 = 1 (want 1)
+NEGATIVE  generator 4 repeated:  gens4 = 0 (want 0)
+NEGATIVE  generator 1 repeated:  gens4 = 0 (want 0)
+NEGATIVE  all four the same:     gens4 = 0 (want 0)
+SENSITIVITY  replacing generator 4 by each of the other 876 elements: 184 still generate

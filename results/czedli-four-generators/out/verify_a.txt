@@ -1,0 +1,88 @@
+{
+ "quo_sizes": {
+  "1": 1,
+  "2": 4,
+  "3": 29,
+  "4": 355
+ },
+ "equ_sizes": {
+  "1": 1,
+  "2": 2,
+  "3": 5,
+  "4": 15,
+  "5": 52,
+  "6": 203,
+  "7": 877
+ },
+ "quo4_gens_are_quasiorders": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "quo4_gens_distinct": true,
+ "quo4_closure_size": 355,
+ "quo4_closure_equals_Quo4": true,
+ "quo4_closure_contains_bottom_top": [
+  true,
+  true
+ ],
+ "quo4_witness_3subsets_closure_sizes": [
+  22,
+  13,
+  10,
+  17
+ ],
+ "quo3_num_generating_3subsets": 0,
+ "quo3_num_generating_4subsets": 30,
+ "equ7_blocks_partition": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "equ7_gens_in_Equ7": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "equ7_blnums": [
+  3,
+  4,
+  5,
+  6
+ ],
+ "equ7_closure_size": 877,
+ "equ7_closure_equals_Equ7": true,
+ "equ7_witness_3subsets_closure_sizes": [
+  25,
+  9,
+  10,
+  8
+ ],
+ "equ6_lemma25_blnums": [
+  4,
+  5,
+  3,
+  2
+ ],
+ "equ6_lemma25_closure": [
+  203,
+  203
+ ],
+ "remark22_small_exhaustive(generating,total)": {
+  "n=4,window=1..4": [
+   0,
+   42
+  ],
+  "n=5,window=1..4": [
+   0,
+   3750
+  ],
+  "n=5,window=2..5": [
+   0,
+   3750
+  ]
+ }
+}

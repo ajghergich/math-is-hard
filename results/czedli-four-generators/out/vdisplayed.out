@@ -1,0 +1,42 @@
+{
+ "quo4_lines_displayed": 24,
+ "quo4_line_errors": [],
+ "quo4_all_displayed_lines_correct": true,
+ "quo4_starred_lines": [
+  3,
+  10,
+  15,
+  24
+ ],
+ "quo4_starred_are_atoms": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "quo4_atom_test_rejects_one_way": true,
+ "quo4_starred_elements": [
+  "{14,41}",
+  "{34,43}",
+  "{12,21}",
+  "{23,32}"
+ ],
+ "quo4_starred_closure_size": 15,
+ "quo4_starred_closure_is_Equ4": true,
+ "equ7_lines_displayed": 16,
+ "equ7_line_errors": [],
+ "equ7_all_displayed_lines_correct": true,
+ "equ7_starred_lines": [
+  2,
+  3,
+  5,
+  7,
+  9,
+  12,
+  16
+ ],
+ "equ7_starred_count": 7,
+ "equ7_starred_all_atoms": true,
+ "equ7_starred_closure_size": 877,
+ "equ7_starred_match_named_cycle": true
+}

@@ -1,0 +1,23 @@
+{
+ "Quo4": {
+  "universe": 355,
+  "gens_in_universe": true,
+  "steps": 351,
+  "distinct": true,
+  "replay_equals_universe": true
+ },
+ "Equ7": {
+  "universe": 877,
+  "gens_in_universe": true,
+  "block_counts": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "steps": 873,
+  "distinct": true,
+  "replay_equals_universe": true,
+  "flipped_step_control_still_passes": false
+ }
+}

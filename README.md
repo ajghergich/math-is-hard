@@ -38,6 +38,8 @@ Each result will have its own page with a link to the original question, a short
 
 **Splitting an argument in half.** Some arguments can be cut in two through the words both halves share, with a go-between statement written only in the shared vocabulary. Wesley Fussner and Andrew Tedder asked whether one eight-valued logic of Belnap's always allows that cut. It does not. One premise and one conclusion share a single variable, the conclusion follows, and none of the 64 things a formula in that variable can say will stand between them. [Read the note and rerun the checks.](results/belnap-m8-interpolation/)
 
+**Four generators, twice over.** Split a set of points into groups, and ask how few such splittings you must start from to reach every one of them. Gábor Czédli left two cases of that question open. For seven points, four splittings with 3, 4, 5 and 6 groups reach all 877 — he had guessed none would. For quasiorders on four points, four reach all 355, and three never can, so four is exactly the minimum. [Read the note and rerun the checks.](results/czedli-four-generators/)
+
 **Two pentagons that tile only in layers.** One pentagon with whole-number corners covers the plane exactly four times. Another covers it exactly six times. Neither can tile it once. These answer two questions of Kota Chida, Hiro Ito and their coauthors. [See the tilings and check the Lean proofs.](results/multifold-tilings/) · [Permanent copy on Zenodo.](https://doi.org/10.5281/zenodo.25553853)
 
 **G7 tilings.** One repeating arrangement of a seven-square tile covers the plane three times. Another covers it five times. [See the two patterns and check the Lean proofs.](results/g7-tilings/) · [Permanent copy on Zenodo.](https://doi.org/10.5281/zenodo.25553853)
