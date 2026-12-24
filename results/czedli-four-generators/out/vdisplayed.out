@@ -1,13 +1,51 @@
 {
  "quo4_lines_displayed": 24,
+ "quo4_has_all_24_lines": true,
  "quo4_line_errors": [],
  "quo4_all_displayed_lines_correct": true,
+ "quo4_line_numbering_1_to_24": true,
+ "quo4_line_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "quo4_nontransitive_lines": [],
+ "quo4_displayed_answers_transitive": true,
+ "quo4_displayed_answers_reflexive": true,
+ "quo4_generators_are_quasiorders": [
+  true,
+  true,
+  true,
+  true
+ ],
  "quo4_starred_lines": [
   3,
   10,
   15,
   24
  ],
+ "quo4_four_starred_lines_resolved": true,
  "quo4_starred_are_atoms": [
   true,
   true,
@@ -21,11 +59,92 @@
   "{12,21}",
   "{23,32}"
  ],
+ "quo4_cycle_edges_expected": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   4
+  ]
+ ],
+ "quo4_starred_edges": [
+  [
+   [
+    1,
+    4
+   ]
+  ],
+  [
+   [
+    3,
+    4
+   ]
+  ],
+  [
+   [
+    1,
+    2
+   ]
+  ],
+  [
+   [
+    2,
+    3
+   ]
+  ]
+ ],
+ "quo4_starred_give_exactly_cycle_edges": true,
+ "quo4_labelled_lines": [
+  3,
+  10,
+  15,
+  24
+ ],
+ "quo4_margin_label_errors": [],
+ "quo4_margin_labels_match_atoms": true,
  "quo4_starred_closure_size": 15,
  "quo4_starred_closure_is_Equ4": true,
  "equ7_lines_displayed": 16,
+ "equ7_line_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "equ7_has_all_16_lines": true,
+ "equ7_line_numbering_1_to_16": true,
  "equ7_line_errors": [],
  "equ7_all_displayed_lines_correct": true,
+ "equ7_nonpartition_lines": [],
+ "equ7_displayed_answers_are_partitions": true,
+ "equ7_generators_are_partitions": [
+  true,
+  true,
+  true,
+  true
+ ],
  "equ7_starred_lines": [
   2,
   3,
@@ -37,6 +156,19 @@
  ],
  "equ7_starred_count": 7,
  "equ7_starred_all_atoms": true,
+ "equ7_labelled_lines": [
+  2,
+  3,
+  5,
+  7,
+  9,
+  12,
+  14,
+  16
+ ],
+ "equ7_margin_label_errors": [],
+ "equ7_margin_labels_match_atoms": true,
  "equ7_starred_closure_size": 877,
+ "equ7_starred_closure_is_Equ7": true,
  "equ7_starred_match_named_cycle": true
 }

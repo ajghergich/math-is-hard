@@ -5,8 +5,19 @@ frozensets of frozensets (meet = pairwise intersection, join = union-find).
 Quasiorders are frozensets of ordered pairs (meet = intersection, join =
 transitive closure of the union).  Every line is re-typed below in the SAME
 notation NOTE.md prints, so this checks the note's text.
+
+Inputs are resolved relative to THIS FILE, not the working directory, and a
+missing or wrong-sized input exits nonzero instead of skipping a branch.
 """
-import itertools, json
+import itertools, json, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def die(msg, code=2):
+    """Fail loudly: a missing or malformed input is never a silent skip."""
+    sys.stderr.write('verify_note.py: %s\n' % msg)
+    sys.exit(code)
 
 # =======================  Part 1: Equ(7), section 2.3  =======================
 N = 7
@@ -86,11 +97,11 @@ def run7(lines):
 out = {}
 out['Equ7_size'] = len(EQU7)
 out['generator_block_counts'] = sorted(len(m) for m in MU.values())
-bad, av = run7(LINES7)
+bad, av7 = run7(LINES7)   # av7: available partitions, or the failure reason
 out['all_16_lines_correct'] = bad is None
 out['first_bad_line'] = bad if bad else None
 out['cycle_is_hamiltonian'] = sorted(CYCLE) == list(range(1, N+1))
-out['all_7_cycle_atoms_derived'] = bad is None and all(pat(x, y) in av for x, y in CYC)
+out['all_7_cycle_atoms_derived'] = bad is None and all(pat(x, y) in av7 for x, y in CYC)
 out['cycle_atoms'] = [list(p) for p in CYC]
 out['seven_cycle_atoms_generate_Equ7'] = pclosure([pat(x, y) for x, y in CYC]) == EQU7
 # NOTE: this records, for each k, whether the SIX remaining atoms still generate.
@@ -150,19 +161,44 @@ def qclosure(gens):
 cl = qclosure(list(RG.values()))
 out['four_generators_generate_Quo4'] = cl == QUO4
 out['closure_contains_bottom_and_top'] = (frozenset(DIAG) in cl, frozenset(P) in cl)
-LINES4 = json.load(open('quo4_lines.json'))['lines'] if __import__('os').path.exists('quo4_lines.json') else None
-if LINES4:
-    av = set(RG.values()); badq = None
-    for k, (res, L, op, R) in enumerate(LINES4, 1):
-        a, b = qo(L), qo(R)
-        if a not in av or b not in av: badq = (k, 'input not available'); break
-        got = qmeet(a, b) if op == '^' else qjoin(a, b)
-        if got != qo(res): badq = (k, 'wrong result'); break
-        av.add(got)
-    out['quo4_lines'] = len(LINES4)
-    out['quo4_all_lines_correct'] = badq is None
-    out['quo4_first_bad_line'] = badq
-    TG = json.load(open('quo4_lines.json'))['targets']
-    out['quo4_targets_reached'] = badq is None and all(qo(t) in av for t in TG)
-    out['quo4_targets_generate_Equ4'] = qclosure([qo(t) for t in TG]) == EQU4
+# The 24-line Quo(4) derivation is a REQUIRED input, resolved relative to this
+# file so the working directory cannot make the branch disappear.  Earlier this
+# was opened by bare name from the cwd and skipped in silence when not found,
+# which dropped the whole branch from a run made at the release root.
+QUO4_PATH = os.path.join(HERE, 'quo4_lines.json')
+if not os.path.exists(QUO4_PATH):
+    die('required input not found: %s' % QUO4_PATH)
+try:
+    QUO4_DATA = json.load(open(QUO4_PATH))
+except ValueError as e:
+    die('%s is not valid JSON: %s' % (QUO4_PATH, e))
+for key in ('lines', 'targets'):
+    if key not in QUO4_DATA:
+        die('%s has no %r key' % (QUO4_PATH, key))
+LINES4 = QUO4_DATA['lines']
+QUO4_EXPECTED_LINES = 24
+if len(LINES4) != QUO4_EXPECTED_LINES:
+    die('%s has %d lines, expected exactly %d'
+        % (QUO4_PATH, len(LINES4), QUO4_EXPECTED_LINES))
+
+av = set(RG.values()); badq = None
+for k, (res, L, op, R) in enumerate(LINES4, 1):
+    a, b = qo(L), qo(R)
+    if a not in av or b not in av: badq = (k, 'input not available'); break
+    got = qmeet(a, b) if op == '^' else qjoin(a, b)
+    if got != qo(res): badq = (k, 'wrong result'); break
+    av.add(got)
+TG = QUO4_DATA['targets']
+out['quo4_lines'] = len(LINES4)
+out['quo4_all_lines_correct'] = badq is None
+out['quo4_first_bad_line'] = badq
+out['quo4_targets_reached'] = badq is None and all(qo(t) in av for t in TG)
+out['quo4_targets_generate_Equ4'] = qclosure([qo(t) for t in TG]) == EQU4
+
 print(json.dumps(out, indent=1))
+
+# A wrong derivation line is also a loud failure, not a false key in the JSON.
+if bad is not None:
+    die('Equ(7) derivation line %d is wrong: %s' % (bad, av7), 1)
+if badq is not None:
+    die('Quo(4) derivation line %d is wrong: %s' % (badq[0], badq[1]), 1)

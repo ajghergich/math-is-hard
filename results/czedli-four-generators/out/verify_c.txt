@@ -6,7 +6,7 @@
   355,
   355
  ],
- "equ7_tables_built_s": 7.5,
+ "equ7_tables_built_s": 5.9,
  "equ7_witness_closure_tables": [
   877,
   877
@@ -251,5 +251,5 @@
    ]
   ]
  ],
- "total_s": 61.1
+ "total_s": 39.3
 }

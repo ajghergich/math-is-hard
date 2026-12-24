@@ -1,13 +1,38 @@
-"""Cross-check the numbers asserted in NOTE.md against the evidence files."""
+"""Cross-check the numbers asserted in NOTE.md against the evidence files.
+
+Run it from anywhere; paths resolve against this file, not the working
+directory.  Set NOTE_PATH to check a different copy of the note.  Output files
+are looked for in ../out first (the published layout) and then beside this
+script (the working layout it was written in).
+"""
 import re, os, json, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-note = open(os.path.join(HERE, '..', '..', 'writeup', 'czedli', 'NOTE.md')).read()
-ev = lambda f: open(os.path.join(HERE, f)).read()
+
+def _note_path():
+    env = os.environ.get('NOTE_PATH')
+    if env:
+        return env
+    for cand in (os.path.join(HERE, '..', 'NOTE.md'),
+                 os.path.join(HERE, '..', '..', 'writeup', 'czedli', 'NOTE.md')):
+        if os.path.exists(cand):
+            return cand
+    sys.exit('consistency.py: cannot find NOTE.md; set NOTE_PATH')
+
+note = open(_note_path()).read()
+
+def ev(f):
+    for cand in (os.path.join(HERE, '..', 'out', f), os.path.join(HERE, f)):
+        if os.path.exists(cand):
+            return open(cand).read()
+    sys.exit('consistency.py: cannot find output file %s' % f)
 def num(x): return int(str(x).replace(',', ''))
 
 checks = []
+skipped = []
 def chk(label, in_note, truth):
     checks.append((label, in_note, truth, in_note == truth))
+def skip(label, why):
+    skipped.append('%s (%s)' % (label, why))
 
 # window counts
 win = {}
@@ -24,7 +49,13 @@ chk('70,560 in note', '70,560' in note, win['3,4,5,6'][1] == 70560)
 c4 = json.loads(ev('count4.out'))
 chk('650,635,480 four-subsets', '650,635,480' in note, c4['four_subsets_tested'] == 650635480)
 chk('1,372 generating', '1,372' in note, c4['generating'] == 1372)
-chk('dump agrees with count', len(open(os.path.join(HERE,'quo4_all.txt')).read().split('\n')) - 1 == 1372, True)
+_dump = os.path.join(HERE, 'quo4_all.txt')
+if os.path.exists(_dump):
+    chk('dump agrees with count',
+        len(open(_dump).read().split('\n')) - 1 == 1372, True)
+else:
+    skip('dump agrees with count',
+         'quo4_all.txt is not published; build dump_gens.c and run it here')
 ql = json.loads(ev('quo4_lower.out'))
 k = [v for v in ql.values() if isinstance(v, int) and v > 1000]
 chk('7,393,585 three-subsets', '7,393,585' in note, 7393585 in [num(x) for x in k])
@@ -65,6 +96,11 @@ chk('the 351-line certificate is called lines, not steps',
 
 bad = [c for c in checks if not c[3]]
 print(json.dumps({'checks': len(checks), 'failed': len(bad),
-                  'failures': [c[0] for c in bad]}, indent=1))
+                  'skipped': len(skipped),
+                  'failures': [c[0] for c in bad],
+                  'skipped_checks': skipped}, indent=1))
 for label, a, b, ok in checks:
     print(('  ok   ' if ok else '  FAIL ') + label)
+for label in skipped:
+    print('  skip ' + label)
+sys.exit(1 if bad else 0)

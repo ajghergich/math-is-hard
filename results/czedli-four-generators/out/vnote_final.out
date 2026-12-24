@@ -70,5 +70,10 @@
  "closure_contains_bottom_and_top": [
   true,
   true
- ]
+ ],
+ "quo4_lines": 24,
+ "quo4_all_lines_correct": true,
+ "quo4_first_bad_line": null,
+ "quo4_targets_reached": true,
+ "quo4_targets_generate_Equ4": true
 }
