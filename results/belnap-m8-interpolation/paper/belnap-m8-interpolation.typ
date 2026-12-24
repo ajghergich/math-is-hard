@@ -159,8 +159,9 @@
   #set par(first-line-indent: 0em, justify: true)
   #set text(size: 9.2pt, fill: muted, style: "italic")
   Published to GitHub on December 24, 2026 to put the result on record with a date.
-  Not submitted to any journal, and not sent to the authors. An independent review
-  has passed; see Section 9.
+  Not submitted to any journal. Wesley Fussner and Andrew Tedder were emailed on the
+  same day and had not replied when this version was finished. A separate AI model
+  checked the argument independently and found no gap; see Section 9.
 ]
 
 // --------------------------------------------------------------------- body
@@ -235,8 +236,8 @@ from" is read as the plain test above. That rules out one route to an answer and
 settles nothing else: *this note makes no claim either way about the property once
 constants are allowed.*
 
-The question was genuinely open. The authors say in print that what was already
-known is "not sufficient to determine" whether the property holds. Section 9 sets
+Fussner and Tedder treat the question as open: they say in print that what was
+already known is "not sufficient to determine" whether the property holds. Section 9 sets
 out what this note does and does not claim.
 
 One caveat belongs here. Fussner and Tedder never print the table. The answer above
@@ -278,7 +279,8 @@ Fussner and Tedder never define the matrix, and never give its size. They write 
 "Belnap's [2] model *M*", citing Belnap's 1959 Yale dissertation. The tables below
 are the ones printed by Kazimierz Świrydowicz in a 1995 research report, and the
 last part of this section is the argument that his table is the one they mean. That
-report is a scan with no searchable text, so everything is reproduced here and the
+report is a scan with no searchable text, so every table it gives is reproduced here
+and the
 reader does not have to chase it.
 
 == The elements and the order
@@ -708,7 +710,7 @@ Since $phi$ is valid, fact 1 makes it a theorem, and the derivation runs:
       inset: (x: 0pt, y: 3.0pt),
       column-gutter: (10pt, 16pt),
       [1.], $sigma$, [premise],
-      [2.], $(y and z) arrow.r (y and z)$, [axiom A1],
+      [2.], $(y and z) arrow.r (y and z)$, [axiom A1, which is $A arrow.r A$],
       [3.], $sigma and ((y and z) arrow.r (y and z))$, [from 1 and 2, adjunction],
       [4.], $phi$, [theorem],
       [5.], $alpha$, [from 3 and 4, modus ponens],
@@ -784,9 +786,11 @@ and it matches the hand argument exactly: counting $#V.a$ as true forces countin
 $1$ as true.
 
 ($S$ is inside $T$, as it must be, since $alpha$ follows from $sigma$. The same
-enumeration was also run over every smaller table built from this one by taking a
-part and then merging values, and it gives the same 64 and the same 16. Those
-smaller tables are where the algebraic reading of Section 4 locates the building
+enumeration was also run over the smaller tables built from this one by taking a
+part and then merging values. There are twenty of them, and most are far too small
+to carry 64 anything: the two-value ones manage four term functions each. Run over
+all twenty at once, as a single domain of 53 values, the enumeration gives the same
+64 and the same 16. Those smaller tables are where the algebraic reading of Section 4 locates the building
 blocks of this logic, so the check speaks to that reading too. The main argument
 does not rely on it.)
 
@@ -907,13 +911,15 @@ Several independent builds of the matrix were compared.
   relational composition. These two agree on all 264 table entries, covering
   negation, meet, join, fusion and implication, and on the designated set and the
   unit. That comparison ran against a hand transcription of the first build's
-  definitions, not against its code. The transcription sits at the top of the
-  comparison script.
+  definitions, not against its code. The transcription sits at the top of that
+  comparison script, which is in the private working folder named in Section 10, not
+  in the public release.
 
 - A third build came from the Routley--Meyer ternary frame on three worlds (Maddux,
   Table 6), taking all eight subsets of the frame as values. In it, implication read
   off the frame agrees with $not (X dot.op not Y)$ in all 64 cells. That check is an
-  assertion inside `scratch/interp/code/dipcheck.py`, in the function `belnap_RM()`.
+  assertion inside the function `belnap_RM()` of `scratch/interp/code/dipcheck.py`,
+  which is again in the private working folder, not in the public release.
 
 - The relations build was then compared with the tables printed in LP-95-03: there
   are exactly two isomorphisms onto the rebuilt matrix, and zero mismatches among the
@@ -996,10 +1002,13 @@ maximum effort, reconstructed the argument from a fixed packet of the evidence f
 and reported no mathematical gap. It checked all 51 evidence files by checksum before
 and after. It also supplied the shorter padding used in Section 6.1, in place of a
 longer one found first, and it read Belnap's 1960 tables, which were not obtained
-here. Chat of record:\
+here. The chat is kept as the record of that review. It is private to the author and opens
+only in the tool that made it, so the identifier below is given for the record and is
+not a link a reader can follow:
 // The address goes on a line of its own: a break inside the identifier would
 // look like an added hyphen, and holding it together inside the paragraph
 // stretched the four lines above it.
+
 #h(1.2em)#box(`codex://threads/01a2a6aa-32e3-7971-a439-0d381201afa5`).
 
 *Priority not fully established.* The check for prior work is incomplete. Searched:
@@ -1009,9 +1018,13 @@ and December 2026; Zenodo; GitHub; and this project's own records. The independe
 reviewer added an OpenAlex lookup, which shows a single citation of the paper, and
 that one is about Craig interpolation in a different logic. Not searched: Semantic
 Scholar, which was rate-limited throughout, and the arXiv listings between the
-November 2025 preprint and the September 2026 publication. The authors were not
-asked. *We found no prior record of an answer*, which is not the same as
-establishing that there is none.
+November 2025 preprint and the September 2026 publication. The authors were emailed
+on December 24, 2026, asking whether the answer is already known and whether the
+matrix used here is the one they meant; they had not replied when this version was
+finished, and a follow-up is planned if there is no reply. That is the one check
+that could settle the question, and it is outstanding rather than unattempted.
+*We found no prior record of an answer*, which is not the same as establishing that
+there is none.
 
 *Two limits on the claim.* The theorem is about the language without constants. With
 $#cT$ and $#cF$ allowed, this note says nothing either way, as Section 7 explains.
@@ -1065,19 +1078,23 @@ still an answer to a question that was asked in print.
 
 #v(0.4em)
 
-*Supporting files.* Two are published here beside this note; the rest stay in the
-private working folder they were written in, `scouting/hunts/2026-12-24-quiet/`.
+*Supporting files.* Two sets of scripts are public, in the GitHub release at
 
-Published with this note:
+#h(1.2em)#link("https://github.com/ajghergich/math-is-hard/tree/main/results/belnap-m8-interpolation")[#text(size: 0.92em)[`https://github.com/ajghergich/math-is-hard/tree/main/results/belnap-m8-interpolation`]]
+
+which also holds this note and the instructions for rerunning both checks. The rest
+stay in a private working folder. All the names below are that folder's or the
+release's; none of them is a link.
+
+Public, in the release:
 
 - `verify/verify*.py` --- the nine-script pass written from the printed tables for
-  this note, which is step 1 of the README. In the working folder these are
-  `scratch/interp-writeup/verify*.py`.
+  this note. In the working folder these are `scratch/interp-writeup/verify*.py`.
 
 - `review/verify.py` --- the independent reviewer's own verifier, written separately
-  from ours, which is step 2 of the README.
+  from ours.
 
-Not published, and named here so the record is complete:
+Not public, and named here so the record is complete:
 
 - `deep/interp/REPORT.md` --- the first route to the result
 
