@@ -67,6 +67,16 @@ python3 review/verify.py
 It reports `0 failures of 512` for the padded implication and `separators 0` for the
 go-between search.
 
+## The paper
+
+[belnap-m8-interpolation.pdf](paper/belnap-m8-interpolation.pdf) is the same note typeset
+as a 15-page paper, with the truth tables set as tables and the order drawn as a figure.
+The words are the note's, unchanged apart from one shortened column header; the note is
+what the independent review passed, so it was typeset rather than rewritten. To rebuild
+it, run `typst compile belnap-m8-interpolation.typ` in the `paper` folder with Typst
+0.15.1. It uses the Charter and Avenir Next fonts that come with macOS, and New Computer
+Modern Math.
+
 [SHA256SUMS](SHA256SUMS) lists a checksum for every other file here.
 
 ## Who did this, and what that means
