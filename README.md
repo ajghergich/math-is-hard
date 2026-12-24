@@ -34,6 +34,8 @@ Each result will have its own page with a link to the original question, a short
 
 **Prime representations.** Almost every prime has many representations of the kind counted by Lei Zhou’s sequence A337121. We bound how many primes can have few representations. Whether every prime from 7 onward has one remains open. [Read the research note.](results/oeis-a337121-density/)
 
+**Angell’s logic.** The logic AC does not let a conclusion bring up anything the premises did not mention. Its truth tables need exactly nine values. If every argument has just one premise, seven are enough and six are not. This answers a question of Richard Zach. [Read the paper and check the proofs.](results/angell-ac-minimal-matrix/)
+
 **Two pentagons that tile only in layers.** One pentagon with whole-number corners covers the plane exactly four times. Another covers it exactly six times. Neither can tile it once. These answer two questions of Kota Chida, Hiro Ito and their coauthors. [See the tilings and check the Lean proofs.](results/multifold-tilings/) · [Permanent copy on Zenodo.](https://doi.org/10.5281/zenodo.25553853)
 
 **G7 tilings.** One repeating arrangement of a seven-square tile covers the plane three times. Another covers it five times. [See the two patterns and check the Lean proofs.](results/g7-tilings/) · [Permanent copy on Zenodo.](https://doi.org/10.5281/zenodo.25553853)
