@@ -1007,9 +1007,11 @@ map the names like this:
 | `deep/czedli/out/verify_*.txt` and every other program output | `out/` |
 | `scratch/Q2/pilot/*` and `scratch/czedli-writeup/*` | `search/`, except the five checkers and `lat.py`, which are in `checkers/` |
 
-Two groups of files in the table are not published: the source PDFs, which are
-the authors' and are linked instead, and Czédli's own programs and result
-files, which are his and are on his website. The Sources list at the end of
+Three entries in the table are not published, and each says so in its own row:
+the source PDFs, which are the authors' and are linked instead; Czédli's own
+programs and result files, which are his and are on his website; and
+`source_hashes.txt`, which records absolute paths on the machine it was written
+on. The Sources list at the end of
 this note gives a SHA-256 checksum for each paper, so a reader can confirm they
 read the same copy we did.
 
@@ -1021,7 +1023,7 @@ read the same copy we did.
 | `deep/czedli/out/quo4_cert.json` | 351-step certificate for Theorem B |
 | `deep/czedli/out/equ7_cert.json` | 873-step certificate for Theorem A |
 | `deep/czedli/out/verify_*.txt` | checker outputs |
-| `deep/czedli/out/source_hashes.txt` | SHA-256 of the source PDFs, of Czédli's own programs and result files, and of checkers A to C. It does **not** cover the search programs or the note checkers. The search programs predate it and were not added; the note checkers were written after it. |
+| `deep/czedli/out/source_hashes.txt` | **Not published.** SHA-256 of the source PDFs, of Czédli's own programs and result files, and of checkers A to C. It does **not** cover the search programs or the note checkers: the search programs predate it and were not added; the note checkers were written after it. It is withheld because it records absolute paths on the machine it was written on. The Sources list below carries a checksum for each paper, which is the part of it a reader can use. |
 | `scratch/Q2/pilot/quo4.c`, `equ.c` | the original search programs that found the two witnesses |
 | `scratch/Q2/pilot/check_quo4.py`, `check_equ7.py` | the confirmations run at search time, before checkers A to C existed; they are not among the five |
 | `scratch/czedli-writeup/lat.py` | relation/partition toolkit used by the searches below; its transitive closure matches checker A's |
