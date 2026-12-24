@@ -197,6 +197,66 @@ beside what the evidence says. Each check locates its number in a named sentence
 or table row, so changing a figure in one place is caught even when the same
 digits occur elsewhere in the note.
 
+## Machine-checked in Lean
+
+Both generating results are proved in Lean 4 and checked by its kernel. The
+files are in [lean/](lean/). They are core Lean 4 with **no imports at all** —
+not Mathlib, not even Std — so nothing here depends on a library you would have
+to pin or trust.
+
+The two statements are:
+
+- `quo4_generated : ∀ x, Gen meet joinQ G4 x ↔ IsQuasiorder 4 x`
+- `equ7_generated : ∀ x, Gen meet joinE G7 x ↔ IsEquivalence 7 x`
+
+In words: a relation can be built from the four generators using binary meet and
+binary join exactly when it is a quasiorder on 4 points, or an equivalence on 7.
+Companion theorems `quo4_closure_card` and `equ7_closure_card` give the sizes,
+355 and 877.
+
+Read those two alongside `joinQ_lub`, `joinE_lub`, `meet_quo_glb` and
+`meet_equ_glb`, which is what makes them results about *the lattice* rather than
+about a table-defined operation. Those four prove that the meet and join used are
+the greatest lower bound and least upper bound **among all quasiorders and all
+equivalences**, not merely among the elements listed in the file.
+
+To reproduce, with Lean 4.33.1 on your path:
+
+```
+cd lean && python3 -B check.py && ./replay.sh
+```
+
+`check.py` builds every module and prints the axioms of all 47 theorems. It takes
+about 2 minutes 40 seconds and peaks near 900 MB. `replay.sh` then runs
+`leanchecker`, which re-checks every declaration from the compiled files. That is
+the same kernel a second time, not an independent one.
+
+**What the kernel actually recomputed**, rather than took on faith: the quasiorder
+test on all 65,536 codes; every one of the 355 and 877 certificate steps, replayed
+twice, once with join as the lattice least upper bound and once as a Warshall
+transitive closure; and, for the 7-point case, all 5,040 label codes. Completeness
+for Equ(7) is *proved* rather than searched — every equivalence is the "same label"
+relation of its least-element labelling — so no enumeration of 2^49 relations was
+needed.
+
+`Controls.lean` holds 16 kernel facts in the other direction: the checkers return
+false on a non-transitive relation, on block lists that miss or repeat a point, on
+the certificate replayed with only three generators, on a join step turned into a
+meet, and on an element deleted from the lattice list. A checker that only ever
+says yes proves nothing.
+
+**What is not in Lean.** Corollary 2, that no three of the four generators suffice,
+is not formalized — though the eight drop-one closure sizes are, and they match the
+note. Neither are the census counts, the derivations displayed in §3, or the results
+of Czédli's that we cite. The claim that a transitive closure of a union of two
+quasiorders is again a quasiorder is standard and is assumed, not proved: the
+Warshall replay checks only that every lattice element is reached. Relations are
+encoded as bit masks, and the match between that encoding and the mathematics is
+part of the definitions rather than a theorem.
+
+All 47 theorems depend only on `propext`, `Classical.choice` and `Quot.sound`.
+There is no `sorry`, no `native_decide` and no `ofReduceBool` anywhere.
+
 ## Who did what
 
 AI systems did this work under my direction. Anthropic's Claude models found
@@ -225,8 +285,20 @@ scripts — among them missing credit to Czédli for a point of his own, checker
 that still accepted corrupted input, and steps that failed as printed. Every
 correction from both reviews is applied here.
 
-Neither review included human peer review or proof-assistant verification. No
-mathematician has read this, and no journal has reviewed it. Corrections and
+A third review read the Lean development blind: it was given the definitions and
+the four statements and nothing else — no note, no README, no account of what the
+result was supposed to be — and asked to say in plain English what they claim. It
+stripped the comments from the files before reading them. It reported no vacuity,
+confirmed that the generation relation admits only the four generators under binary
+meet and binary join and adds no top, bottom or reflexivity for free, and found that
+the size bound in each predicate is load-bearing: drop it and the 4-point count reads
+1420 instead of 355. It re-implemented the definitions independently and reproduced
+355, 877 and all eight drop-one sizes. Its two text findings are fixed here — a
+comment that claimed a greatest lower bound where only closure was proved, now proved
+as `meet_quo_glb` and `meet_equ_glb`, and a theorem cited under the wrong name.
+
+So the mathematics is machine-checked, but **no human peer review has taken place**.
+No mathematician has read this, and no journal has reviewed it. Corrections and
 earlier references are welcome.
 
 [SHA256SUMS](SHA256SUMS) lists a checksum for every other file here.
