@@ -37,7 +37,7 @@ The independent program uses elimination modulo the prime 65,537. Hadamard's ine
 
 The score archive contains one line per graph and mask, in graph-file order and then ascending mask order. A singular input gives `S`. Every other line contains the signed decimal determinant, a comma and the decimal integer $H$. The complete uncompressed stream has 14,931,327 bytes and SHA-256 `24aac76b1567d97c307009f00e7fe5d5ed4eee6a8d2c150cd274dc11265efb67`. The two independent decoders used by the coverage and modular programs also agree on the digest of the 25,284,608 matrix bytes. Each byte encodes one row with column $j$ in bit $j$, counting from zero. [Compressed scores](evidence/reference/scores.txt.gz) · [Input and output digests](evidence/reference/streams.json)
 
-Lean verifies that the displayed matrix is admissible and has score 2,670. The exhaustive census supplies the upper bound and the classification. [Optional Lean proof and check instructions](evidence/lean/README.md)
+The [full Lean proof](formalization/) establishes the upper bound, the single class of maximizers and the exact count of 40,320. It checks the cases inside Lean without importing the census tables. The [original witness proof](evidence/lean/README.md) checks just the displayed example and its score.
 
 ## Which matrices attain the maximum?
 
