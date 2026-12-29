@@ -20,17 +20,13 @@ PINNED = ELAN / "toolchains/leanprover--lean4---v4.33.1/bin/lean"
 LEAN = os.environ.get("LEAN") or (str(PINNED) if PINNED.exists() else shutil.which("lean"))
 MODULES = ["Defs", "Statements", "Separation", "Upper", "Controls", "Lower"]
 FINISHED_OK = {"propext", "Classical.choice", "Quot.sound"}
-UNPROVED = {"claimS_lower", "claimM_lower", "claimM_lowerP"}
-EXPECTED_WARNINGS = {  # the declared sorrys, and nothing else
-    "AngellAC/Lower.lean:34:8: warning: declaration uses `sorry`",
-    "AngellAC/Lower.lean:50:8: warning: declaration uses `sorry`",
-}
+REQUIRED = {"claimS_lower", "claimM_lower", "claimM_lowerP", "claimS_upper", "claimM_upper", "claimM_upperP"}
 fails = []
 
 
 def run(args):
     env = dict(os.environ, LEAN_PATH=str(HERE / "build"))
-    p = subprocess.run(args, cwd=HERE, env=env, capture_output=True, text=True)
+    p = subprocess.run(args, cwd=HERE, env=env, capture_output=True, text=True, timeout=90)
     return p.returncode, (p.stdout + p.stderr).strip()
 
 
@@ -40,27 +36,19 @@ def main():
                  "  elan toolchain install leanprover/lean4:v4.33.1")
     rc, ver = run([LEAN, "--version"])
     print(ver)
-    if "4.33.1" not in ver:
-        print("note: pinned toolchain is leanprover/lean4:v4.33.1 (see lean-toolchain)")
+    if rc or not re.search(r"version 4\.33\.1(?:,|\s|\))", ver):
+        sys.exit("Expected Lean 4.33.1")
     shutil.rmtree(HERE / "build", ignore_errors=True)
     (HERE / "build/AngellAC").mkdir(parents=True)
-    seen_warnings = set()
     for m in MODULES:
         rc, out = run([LEAN, "-R", ".", "-o", f"build/AngellAC/{m}.olean", f"AngellAC/{m}.lean"])
         print(f"== AngellAC/{m}.lean exit {rc}")
         if out:
             print(out)
-        for line in out.splitlines():
-            if re.match(r"AngellAC/\S+:\d+:\d+: (warning|error)", line):
-                if line in EXPECTED_WARNINGS:
-                    seen_warnings.add(line)
-                else:
-                    fails.append(f"unexpected message: {line}")
+            fails.append(f"unexpected compiler output in {m}")
         if rc != 0:
             fails.append(f"{m} failed to compile")
             return
-    if seen_warnings != EXPECTED_WARNINGS:
-        fails.append("expected sorry warnings missing")
     rc, out = run([LEAN, "-R", ".", "-o", "build/AngellAC.olean", "AngellAC.lean"])
     if rc != 0 or out:
         fails.append(f"root module: exit {rc} {out}")
@@ -80,21 +68,19 @@ def main():
     for m in re.finditer(r"'AngellAC\.(\w+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", flat):
         found[m.group(1)] = {a.strip() for a in (m.group(2) or "").split(",") if a.strip()}
     want = set(re.findall(r"^#print axioms (\w+)", (HERE / "Axioms.lean").read_text(), re.M))
-    if set(found) != want:
-        fails.append(f"axiom report incomplete: missing {sorted(want - set(found))}")
+    if set(found) != want or not REQUIRED <= want:
+        fails.append(f"axiom report mismatch: {sorted((want ^ set(found)) | (REQUIRED - want))}")
     for name, ax in found.items():
-        if name in UNPROVED:
-            if "sorryAx" not in ax:
-                fails.append(f"{name} should report sorryAx")
-        elif not ax <= FINISHED_OK:
+        if not ax <= FINISHED_OK:
             fails.append(f"{name} uses {sorted(ax - FINISHED_OK)}")
-    print(f"== axioms: {len(found)} declarations, {len(found) - len(UNPROVED & set(found))} finished, "
-          f"{len(UNPROVED & set(found))} sorry")
+    print(f"== axioms: {len(found)} declarations, "
+          f"{sum(ax <= FINISHED_OK for ax in found.values())} with only standard axioms, "
+          f"{sum('sorryAx' in ax for ax in found.values())} sorry")
     spec = sys.argv[1] if len(sys.argv) > 1 else None
     if spec is None and (HERE / "../notes/LEAN-SPEC.md").exists():
         spec = str(HERE / "../notes/LEAN-SPEC.md")
     p = subprocess.run([sys.executable, "-B", str(HERE / "check_tables.py")] + ([spec] if spec else []),
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, timeout=90)
     print(p.stdout.strip().splitlines()[-1] if p.stdout else p.stderr)
     if p.returncode != 0:
         print(p.stdout)

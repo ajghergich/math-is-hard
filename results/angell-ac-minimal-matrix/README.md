@@ -7,7 +7,7 @@ Angell's logic AC stays on topic: a conclusion may not bring up anything that th
 - **Any number of premises: nine.** No tables with eight or fewer values get every argument right. Ferguson's tables cannot be beaten.
 - **Exactly one premise: seven.** We give seven-valued tables that get every such argument right. No tables with six or fewer values can.
 
-[Read the paper (PDF)](paper/paper.pdf). Section 1 is in plain words and uses no symbols.
+[Read the paper (PDF)](paper/paper.pdf). Section 1 gives the idea in plain words. [Run the Lean proofs](lean/) for both minima or see [how four tests distinguish the values](lean/#how-to-see-why-the-lower-bounds-work).
 
 This is about ordinary tables, where every entry is a single value and the list of passing values is fixed. Damian Szmuc and Martina Zirattu [showed](https://doi.org/10.1007/s10670-025-01037-0) that four values are enough if entries may hold several possible values and extra rules limit which assignments are allowed. Nothing here is about that case.
 
@@ -16,8 +16,8 @@ This is about ordinary tables, where every entry is a single value and the list 
 | Claim | Proof by hand | Checked in Lean | Computer search |
 | --- | --- | --- | --- |
 | The seven-valued tables work for one premise | Yes, Section 3 | **Yes** | Agrees |
-| Six or fewer values cannot work for one premise | Yes, Sections 4 and 5 | No, stated with `sorry` | Agrees |
-| Eight or fewer values cannot match Ferguson's tables on all sets of premises | Yes, Sections 4 and 6 | No, stated with `sorry` | Agrees |
+| Six or fewer values cannot work for one premise | Yes, Sections 4 and 5 | **Yes** | Agrees |
+| Eight or fewer values cannot match Ferguson's tables on all sets of premises | Yes, Sections 4 and 6 | **Yes** | Agrees |
 | The seven-valued tables are the only ones of their size, up to renaming | **No** | No | Says so |
 
 ## Check it in one sitting
@@ -37,10 +37,11 @@ It ends with `PASS`. With this done, the lower bounds can be read and checked by
 ```sh
 cd lean
 elan toolchain install leanprover/lean4:v4.33.1
-python3 check.py
+python3 -B check.py
+shasum -a 256 -c SHA256SUMS
 ```
 
-It lists the axioms behind every result and ends with `49 declarations, 46 finished, 3 sorry`, `TABLES PASS` and `PASS`. The three `sorry` results are the lower bounds and one direct consequence. [Statements.lean](lean/AngellAC/Statements.lean) says exactly what is claimed.
+The checker reports `49 declarations, 49 with only standard axioms, 0 sorry`, then `TABLES PASS` and `PASS`. [Statements.lean](lean/AngellAC/Statements.lean) gives the exact claims. [Lower.lean](lean/AngellAC/Lower.lean) proves the lower bounds by a different argument from Sections 4 to 6. Lean checks agreement with Ferguson's NC matrix. The link between NC and Angell's calculus uses Ferguson's published theorem.
 
 **3. The exhaustive search (a few minutes, optional).** The proofs do not depend on it.
 
@@ -58,9 +59,9 @@ To rebuild the PDF, run `typst compile paper.typ` in the `paper` folder with Typ
 
 All three steps were run on macOS. Other systems are untested. [SHA256SUMS](SHA256SUMS) lists a checksum for every other file here.
 
-## Published version
+## Versions
 
-This paper is published at Hexagon as [hexagon:2612.07040v1](https://hexagonmath.org/2612.07040v1), December 24, 2026. That is the citable record; this folder holds the same paper with the Lean files, the search code and the certificates.
+[Hexagon record and version history](https://hexagonmath.org/2612.07040). The [original preprint](https://hexagonmath.org/2612.07040v1) of December 24, 2026 gave written proofs of the lower bounds. This December 28 revision adds complete Lean proofs of both bounds and updates Appendix B. The two minima are unchanged.
 
 ## Credit
 
@@ -70,4 +71,4 @@ The paper also notes one small slip in two displayed formulas in Zach's paper (R
 
 ## How it was made
 
-AI systems did most of this work under my direction. Anthropic's Claude models found the seven-valued tables, ran the search, wrote the Lean files and drafted the paper. OpenAI's GPT-6.3 Astra, working as an independent reviewer, found the proofs of both lower bounds. [Its report is here.](review/independent-review.md) I have not personally checked every mathematical step. No journal has reviewed this. Corrections and earlier references are welcome.
+AI systems did most of this work under my direction. Anthropic's Claude models found the seven-valued tables, ran the search, wrote the original Lean files and drafted the paper. OpenAI's GPT-6.3 Astra found the written proofs of both lower bounds during [an earlier review](review/independent-review.md). For this revision, GPT-6.3 Astra in Codex developed the four-test proof in Lean and revised the paper and checking scripts. I have not personally checked every mathematical step. Corrections and earlier references are welcome.

@@ -12,7 +12,7 @@
   title: [How many truth values does Angell's\ logic of analytic containment need?],
   author: [AJ Ghergich#footnote[Independent researcher. ORCID 0009-0001-7891-1897. Appendix C says where to
   find the Lean files and the code.]],
-  date: [December 23, 2026],
+  date: [Revised December 28, 2026],
   abstract: [
     Angell's logic AC is a logic in which a conclusion may not bring in a topic
     that the premises did not mention. Ferguson (2016) gave truth tables for AC
@@ -24,17 +24,14 @@
     arguments with exactly one premise, then the smallest possible number is
     seven, and we give seven-valued tables that work. Fine (2016) had already
     proposed that seven values are enough. We prove by hand that nothing smaller
-    works in either case, and a computer search of all smaller cases agrees. We found no
-    earlier proof of either minimum. The
+    works in either case. Lean 4 verifies both minima, and an exhaustive computer
+    search agrees. We found no earlier proof of either minimum. The
     results are about ordinary truth tables (logical matrices), where every entry is
     a single value and the list of passing values is fixed.
   ],
 )
 
 = The question and the answers in plain words <sec:plain>
-
-This section uses no symbols. It says what was asked, what the answers are, and
-what is new.
 
 == What is being asked
 
@@ -741,13 +738,15 @@ paper.]
 This work was done largely by AI systems, under the author's direction. An
 automated sweep of published open problems found the question. Anthropic's Claude
 models (Opus 5, 5.5 and 5.6, and Fable 5.2) found the seven-valued matrix, wrote
-and ran the search, wrote the Lean files and drafted this paper. OpenAI's GPT-6.3
-Astra, acting as an independent reviewer, found the proofs of the two lower bounds
-in Sections 4 to 6. Two other AI reviewers each rebuilt the search from the problem
-statement, and two more checked every step of drafts of this paper. The author directed the work, decided what to claim, and is responsible for
-the paper, but did not personally check every mathematical step. Readers do not
-have to take the result on trust: the proofs above are complete, and @sec:lean and
-@sec:repro say how to check the rest.
+and ran the search, wrote the original Lean files and drafted the paper. OpenAI's
+GPT-6.3 Astra found the proofs of the two lower bounds in Sections 4 to 6.
+For this revision, GPT-6.3 Astra in Codex developed a different proof of both
+lower bounds in Lean and revised the paper and checking scripts.
+
+AI reviewers checked the proofs in earlier drafts and wrote separate programs
+to repeat the search (@sec:search). The author directed the work,
+decided what to claim and takes responsibility for the paper. The author has
+not personally checked every mathematical step.
 
 #counter(heading).update(0)
 #set heading(numbering: "A.1", supplement: [Appendix])
@@ -832,30 +831,29 @@ certificates were checked, with no failures.
 
 = The Lean files <sec:lean>
 
-Lean is a program that checks proofs line by line @lean4. Our Lean files state the
-definitions and both theorems, and prove part of them.
+Lean 4.33.1 @lean4 checks both minima. The formal statements use agreement
+with Ferguson's matrix NC as defined in @sec:results. They take NC as the
+reference and do not reprove Ferguson's theorem relating NC to AC.
 
-- `claimS_upper`: #Ns fits AC for one premise (@thm:seven-upper). *Proved.*
-- `n7_not_adjunctive`: the argument in @prop:split fails in #Ns. *Proved.*
-- `nc_adjunctive`: the same argument holds in NC. *Proved.*
-- `claimM_upper` (finite lists of premises) and `claimM_upperP` (any set of premises): NC
-  agrees with itself, which is true by definition. *Proved.*
-- `claimS_lower`: at least seven values are needed (@thm:seven-lower).
-  #text(fill: teal)[*Not proved in Lean.*]
-- `claimM_lower` (finite lists of premises): at least nine values are needed
-  (@thm:nine-lower). #text(fill: teal)[*Not proved in Lean.*] The version for any set of
-  premises, `claimM_lowerP`, is derived from it, so it is not proved in Lean either.
+- For one premise, `claimS_upper` proves that #Ns works and `claimS_lower`
+  proves that every matrix that works has at least seven values.
+- For finite lists of premises, `claimM_upper` uses NC itself and `claimM_lower`
+  proves that at least nine values are needed. The corresponding results for
+  arbitrary sets are `claimM_upperP` and `claimM_lowerP`. Agreement on all sets
+  implies agreement on finite lists by taking the set of formulas in each list.
+- `n7_not_adjunctive` and `nc_adjunctive` check the two sides of @prop:split.
 
-So @thm:seven-upper and @prop:split are fully checked in Lean. The two lower bounds
-are not. They are stated there and marked with `sorry`, Lean's word for a missing
-proof, and nothing marked as proved depends on them. Their proofs are the ones in
-Sections 4 to 6.
+The Lean proof of the lower bounds takes a different route from Sections 4 to 6.
+Fix a valuation and a formula $x$. For each formula $a$, record which of
+the following four formulas pass under that valuation.
 
-The proved statements use only Lean's standard axioms (`propext`,
-`Classical.choice` and `Quot.sound`). The files need no outside library, and they
-build in a few seconds. They also prove that FDE does not fit AC for one premise
-and that #Ns does not fit AC for all premise sets, which guards against definitions
-that would make every claim true.
+$ x and (x or a), quad x and (x or not a), quad a, quad not a. $
+
+If two formulas have the same value, all four answers must agree because each
+table entry is fixed. So a single differing answer proves the values distinct.
+For one premise the proof finds a valuation with seven distinct patterns of
+answers. When any two passing formulas must also have a passing conjunction,
+the proof finds nine. Neither bound depends on the computer search.
 
 = How to check the results <sec:repro>
 
@@ -870,7 +868,8 @@ in the folder `results/angell-ac-minimal-matrix`. The README there gives the com
 - `search/indep2.c` is the independent C version, which writes the certificates, and
   `search/verify_certs.py` checks them.
 - `lean/` holds the Lean files, and `check.py` in that folder rebuilds them and lists
-  the axioms that each result uses.
+  the axioms that each result uses. All 49 declarations checked by the script use
+  only standard axioms (`propext`, `Classical.choice` and `Quot.sound`).
 - `paper/` holds the source of this paper. The README gives the command that builds it.
 
 #v(0.6em)

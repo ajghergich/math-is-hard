@@ -49,7 +49,12 @@ open AngellAC
 #print axioms orCounter_facts
 #print axioms fde_not_characterizes
 #print axioms N7_not_characterizes_consequence
--- Unproved: expect sorryAx.
+-- Check both lower bounds and the version for arbitrary premise sets.
 #print axioms claimS_lower
 #print axioms claimM_lower
 #print axioms claimM_lowerP
+
+-- Check the exact types independently of the names in the axiom report.
+example : ClaimS_lower := claimS_lower
+example : ClaimM_lower := claimM_lower
+example : ClaimM_lowerP := claimM_lowerP

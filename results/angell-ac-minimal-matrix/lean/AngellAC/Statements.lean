@@ -2,9 +2,8 @@
 # Angell's AC: the claims, stated without proof
 
 Every claim of the project is a named `Prop` here, so a reader can check what is
-asserted by reading this file and `Defs.lean` alone.  Proofs live in
-`Upper.lean` and `Separation.lean`; the two lower bounds in `Lower.lean` are
-NOT proved in Lean (they are `sorry`).
+asserted by reading this file and `Defs.lean` alone.  The proofs are in Upper.lean,
+Separation.lean and Lower.lean.
 -/
 import AngellAC.Defs
 
