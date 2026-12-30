@@ -1,0 +1,352 @@
+{
+  "problem": "shastry-sutherland-dimer-phase-boundary",
+  "as_of_utc": "2026-12-29T19:58:26.692354+00:00",
+  "launch_revision": "12df23a849b0fbc162b19b5b74172ea8766f0737",
+  "launch_thresholds": [
+    "0.63",
+    "0.7050"
+  ],
+  "open_proposals": [
+    {
+      "pr": 225789,
+      "author": "rpinho",
+      "draft": false,
+      "head": "1ae3d7e66ea55c29d535b6f6eb477896e2f95c06",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/rpinho-1/claim.json",
+      "interval": [
+        "1/2",
+        "0.7019074"
+      ]
+    },
+    {
+      "pr": 226376,
+      "author": "PhantasticUniverse",
+      "draft": false,
+      "head": "be9ce77953507bb0dce586e267aa50f6b53fcd47",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/PhantasticUniverse-1/claim.json",
+      "interval": [
+        "1/2",
+        "6933/10000"
+      ]
+    },
+    {
+      "pr": 228728,
+      "author": "laurilehtinen",
+      "draft": false,
+      "head": "299fb6c4fa353973f13b0e0804915ebfacf547e8",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/laurilehtinen-1/claim.json",
+      "interval": [
+        "127/200",
+        "1"
+      ]
+    },
+    {
+      "pr": 228826,
+      "author": "rmmajor",
+      "draft": false,
+      "head": "40de7b8322833eb5a9648c2a9eb5a880fbd89dc0",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/rmmajor-1/claim.json",
+      "interval": [
+        "1/2",
+        "6921/10000"
+      ]
+    },
+    {
+      "pr": 229151,
+      "author": "minimumnz",
+      "draft": false,
+      "head": "c4e42c459bc4169111ed0844484e7b6365bbe263",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/minimumnz-1/claim.json",
+      "interval": [
+        "1/2",
+        "691/1000"
+      ]
+    },
+    {
+      "pr": 232306,
+      "author": "ajghergich",
+      "draft": false,
+      "head": "d85330fb3a3be9eb928a3e2e7be180adb4569a54",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-1/claim.json",
+      "interval": [
+        "16/25",
+        "1"
+      ]
+    },
+    {
+      "pr": 240507,
+      "author": "ajghergich",
+      "draft": false,
+      "head": "075667a92368328ba2000cd4beea7a4d656b2638",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-2/claim.json",
+      "interval": [
+        "13/20",
+        "1"
+      ]
+    },
+    {
+      "pr": 241998,
+      "author": "rgoldman73-dev",
+      "draft": false,
+      "head": "26a6f1a7455c750b60ff17a5b72ac88d437bd1a5",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/rgoldman73-dev-1/claim.json",
+      "interval": [
+        "1/2",
+        "1727/2500"
+      ]
+    },
+    {
+      "pr": 242079,
+      "author": "SimonkingCat",
+      "draft": true,
+      "head": "f05431f2fd2eff0919746a8d8ca4def302d90816",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/SimonkingCat-1/claim.json",
+      "interval": [
+        "1/2",
+        "343/500"
+      ]
+    },
+    {
+      "pr": 244030,
+      "author": "jwr404",
+      "draft": false,
+      "head": "869f28ff503b6bc3c04d5728a6755fa95c2e6cde",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/jwr404-1/claim.json",
+      "interval": [
+        "0.6315",
+        "1"
+      ]
+    },
+    {
+      "pr": 245869,
+      "author": "hrishikeshio",
+      "draft": false,
+      "head": "f162e46196eb4385c2d8be51beda360b0d5d0553",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/hrishikeshio-1/claim.json",
+      "interval": [
+        "1/2",
+        "1371/2000"
+      ]
+    },
+    {
+      "pr": 250607,
+      "author": "rough93",
+      "draft": true,
+      "head": "09e3d37b8b5117ea232718f1537b31a281810a78",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/rough93-1/claim.json",
+      "interval": [
+        "4161/6400",
+        "342712376549/500000000000"
+      ]
+    },
+    {
+      "pr": 251402,
+      "author": "skimmilk",
+      "draft": false,
+      "head": "0a894348b8150c5fa357f61b24a4e6e4aefb691c",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/skimmilk-1/claim.json",
+      "interval": [
+        "149/250",
+        "7147/10000"
+      ]
+    },
+    {
+      "pr": 258009,
+      "author": "enjoymoon-busdriver",
+      "draft": false,
+      "head": "c0a9f75782a3a4faeab3bd46e216a9c6741ba364",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/enjoymoon-busdriver-1/claim.json",
+      "interval": [
+        "16287/25000",
+        "68347/100000"
+      ]
+    },
+    {
+      "pr": 262576,
+      "author": "ajghergich",
+      "draft": false,
+      "head": "b85f824d6794e50e5178306f9f5023c296aa2853",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-3/claim.json",
+      "interval": [
+        "65207/100000",
+        "68063/100000"
+      ]
+    },
+    {
+      "pr": 276986,
+      "author": "xor2k",
+      "draft": false,
+      "head": "8d588fe43364c16bafbac48b8e28824e60e9592a",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/xor2k-1/claim.json",
+      "interval": [
+        "1/2",
+        "88/125"
+      ]
+    },
+    {
+      "pr": 278318,
+      "author": "mrcoven94",
+      "draft": false,
+      "head": "a3cd2deefa503c6c526fd9fe419d2a4918218c94",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/mrcoven94-1/claim.json",
+      "interval": [
+        "0.652235",
+        "0.680517"
+      ]
+    },
+    {
+      "pr": 287699,
+      "author": "Ajaypal260",
+      "draft": false,
+      "head": "59809cb5ae0612bd7db88a7d300e7c224ff81c39",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/Ajaypal260-1/claim.json",
+      "interval": [
+        "0.6522703",
+        "0.680394"
+      ]
+    },
+    {
+      "pr": 292544,
+      "author": "ajghergich",
+      "draft": false,
+      "head": "ce4b05a8c54abc5c1e381fc81164f67f95dd586c",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-4/claim.json",
+      "interval": [
+        "1/2",
+        "13603/20000"
+      ]
+    },
+    {
+      "pr": 294613,
+      "author": "7fff-zip",
+      "draft": false,
+      "head": "8e470f9b3e7eac356e17ecfc7c9d6b202e655cd1",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/7fff-zip-1/claim.json",
+      "interval": [
+        "1/2",
+        "340071501/500000000"
+      ]
+    },
+    {
+      "pr": 295132,
+      "author": "raidwaleed",
+      "draft": false,
+      "head": "e903fd977bce6ebfdc39cf0e1c2e7394eb4e9abc",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/raidwaleed-1/claim.json",
+      "interval": [
+        "1/2",
+        "0.702"
+      ]
+    },
+    {
+      "pr": 296541,
+      "author": "rongou",
+      "draft": false,
+      "head": "a5fe35187524df48cf1ab6bb0b5f55e965c37985",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/rongou-1/claim.json",
+      "interval": [
+        "0.65227910",
+        "0.67998961"
+      ]
+    },
+    {
+      "pr": 301450,
+      "author": "treybeathard-jpg",
+      "draft": false,
+      "head": "6c88ed301e45f9de1ec1d6e2704eb890cf3d066d",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/treybeathard-jpg-1/claim.json",
+      "interval": [
+        "0.65227910",
+        "0.67992154"
+      ]
+    },
+    {
+      "pr": 310235,
+      "author": "jacklarmer",
+      "draft": false,
+      "head": "3041b05019706061d3899f1130bad6ab81c169c0",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/jacklarmer-1/claim.json",
+      "interval": [
+        "259/400",
+        "1"
+      ]
+    },
+    {
+      "pr": 324850,
+      "author": "magnusbjorklof",
+      "draft": false,
+      "head": "e07f381ad5a2f4912a786afd8d08108b3950fe7e",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/magnusbjorklof-1/claim.json",
+      "interval": [
+        "0.65227935",
+        "0.8"
+      ]
+    },
+    {
+      "pr": 345672,
+      "author": "chelindos-eng",
+      "draft": false,
+      "head": "791f060b3af87d37ab3a31b2954bccfffd0b150a",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/chelindos-eng-2/claim.json",
+      "interval": [
+        "1/2",
+        "702/1000"
+      ]
+    },
+    {
+      "pr": 360576,
+      "author": "jjoshua2",
+      "draft": false,
+      "head": "982255455a2319b8dfc37602c2c34c06732abf08",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/jjoshua2-1/claim.json",
+      "interval": [
+        "0.5",
+        "0.6793"
+      ]
+    },
+    {
+      "pr": 370640,
+      "author": "coracle-us",
+      "draft": false,
+      "head": "f277c08e68ce1f7ebffdb2f7aef0a9e693e2e747",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/coracle-us-1/claim.json",
+      "interval": [
+        "1/2",
+        "697/1000"
+      ]
+    },
+    {
+      "pr": 383949,
+      "author": "green87945",
+      "draft": false,
+      "head": "3dcb15fea5074268d4426f504ec24fa1a9b36a80",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/green87945-1/claim.json",
+      "interval": [
+        "0.5",
+        "0.67918"
+      ]
+    },
+    {
+      "pr": 394412,
+      "author": "olekkut",
+      "draft": false,
+      "head": "e0df41b45e2706e0d8c369a71e71a6f798e1a749",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/olekkut-1/claim.json",
+      "interval": [
+        "0.635",
+        "0.69246"
+      ]
+    },
+    {
+      "pr": 402548,
+      "author": "ajghergich",
+      "draft": false,
+      "head": "43af85e2f360ffbfcfc7152fedc386d3d99b74f8",
+      "path": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-5/claim.json",
+      "interval": [
+        "1/2",
+        "1357/2000"
+      ]
+    }
+  ]
+}

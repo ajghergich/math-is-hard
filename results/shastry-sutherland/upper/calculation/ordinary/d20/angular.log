@@ -1,0 +1,10 @@
+recorded computation
+worker python3.14 -Bu ./ordinary/d20/exact20.py 
+time 0.015 rss 35110912 multiplicities {0: 26, 1: 49, 2: 31, 3: 9, 4: 1} charges [1, 10, 41, 90, 116, 90, 41, 10, 1]
+time 17.181 rss 89112576 exact center errors in 1e-18 units [2451, 2478, 6457, 6047] operator limit 250 /100
+time 50.825 rss 89112576 PASS 01110210 spin-two basis, exact inverse, rejected changed center and excessive inverse
+       50.99 real        40.72 user         0.61 sys
+            89112576  maximum resident set size
+            95846928  peak memory footprint
+exit 0
+recorded computation

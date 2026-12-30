@@ -1,0 +1,58 @@
+> **Method reference.** Use the formulas and arguments cited by the [G20 calculation](../../../README.md). Earlier dimensions, trial prices and diagnostic examples on this page supply no G20 charges. Use the G20 inputs, arithmetic bounds and corrections listed there.
+
+## State and cavity response
+
+A cell has lower left corner $(2x,2y+1)$. It contains four internal $g$-bonds. Each east or north cell link contains two $g$-bonds and a unit dimer bond. An independent coordinate enumeration on a 10 by 8 torus checks all 200 physical bonds and the dimer covering. The dimer reference is $-3/2$ per cell.
+
+The 6,854 coefficients in `p3.npy` use the virtual spin list $(0,1,1,1,0)$ on each of the west, south, east and north legs. Their order is the multiplicity quadruple, incoming coupled spin, outgoing coupled spin, then the ordered physical sectors. The physical corner pairs are $(0,3)$ and $(1,2)$. The rational Clebsch–Gordan recurrence factors out the square root of the two input magnetic binomials divided by the output magnetic binomial. The intermediate binomials cancel apart from the rational factor on the incoming coupled spin. Clearing denominators makes each template
+$$
+       W_{pabcd}\,\frac{\sqrt{B(a)B(b)B(c)B(d)}}{\sqrt N},
+       \qquad B(j,m)=\binom{2j}{m}.
+$$
+Here $W$ is integer and $N$ is its weighted squared norm. The checker verifies the integer angular-momentum identities, pairwise orthogonality in each multiplicity quadruple and the physical internal energy eigenvalues. It rounds each exact binary64 coefficient divided by $\sqrt N$ to denominator $2^{59}$ by exact integer square comparison, with ties toward zero. The resulting ket $A$ is exact and spin invariant in the dual incoming representation. The ket displacement from the exact source template combination is at most $3.179\times10^{-15}$ in Frobenius norm. Its squared norm and internal energy are rational.
+
+The weighted rational sphere chart gives positive $s_i$ constant within each spin multiplet with $\sum_i s_i^2=1$ on the repeated list. For multiplet weights $\nu_i$ and dyadic chart coordinates $t_i$, put $f=\sum_i\nu_i t_i^2$, $s_0=(1-f)/(1+f)$ and $s_i=2t_i/(1+f)$ on the other multiplets. With $r=\mathrm{diag}(s_i^2)$, $\alpha=16777215/16777216$ and $\tau=1-\alpha\|A\|^2$, the local state is
+$$
+ R_i=r-\alpha\,\operatorname{Tr}_{\ne i}|A\rangle\langle A|,
+ \qquad
+ \rho=\alpha |A\rangle\langle A|+
+       \tau\,\frac{I_{16}}{16}\bigotimes_i(R_i/\tau).
+$$
+All four residuals have trace $\tau>0$. Each has a verified Gershgorin lower bound greater than $9.0059\times10^{-12}$. Thus $\rho$ is spin invariant, positive definite, has trace one and every virtual marginal is exactly $r$. Multiply each ket and bra virtual index by $s_i^{-1/2}$, join neighbors by the unnormalized maximally entangled projection and apply $\mathrm{diag}(s)$ to each boundary leg. This gives a positive physical operator with strictly positive trace, which can be normalized in any finite box. The mixed repair shifts the local tree reference by less than $1.132\times10^{-7}$ per cell. The full check evaluates the repaired state throughout.
+
+Write $T$ for the ordinary double tensor, $e=\operatorname{vec}(\mathrm{diag}(s))$, and $Q=I-ee^T$. Closing all legs gives one and leaving only one open leg gives $e$. Let $h$ be the internal mean energy, $z_{i,b}$ the spin-$z$ contraction with only leg $i$ open, and $b_i=\sum_{ab}3J_i(a,b)\langle z_{i,a},z_{i^*,b}\rangle$ the tree link energy, where $i^*=i\mathbin{\mathrm{xor}}2$. Spin invariance of the fully contracted trial permits using three times the spin-$z$ product for the physical link. For an omitted side $i$, supply a first-order field
+$$
+ C_i=T[u_{i^*}]+\sum_{ab}3J_i(a,b)T[S_a^z][z_{i^*,b}]-b_iT[e].
+$$
+A vector on a leg means contraction on that leg. Use the linear first-variation system defining $u_i$ as the derivative of the leaf opened on side $i$. Its transfer blocks are $QM_{ij}Q=M_{ij}-ee^T$. Its right side uses the centered internal insertion and all other missing fields. The scalar component along $e$ vanishes by the definitions of $h$ and $b_i$. For system $Lu=b$, the checker encloses $u$ using the certified contraction $\|I-KL\|_\infty<1$ for a proposed left inverse $K$. The defect is less than $3.251\times10^{-10}$ and the response entry radius is below $6.323\times10^{-11}$. The unprojected leaf and isolated-vertex controls enclose zero. The checker rejects a missing bond, a swapped marginal, an invalid inverse and a sign-reversed leaf response.
+
+## Graph verification
+
+Work to first order with $t^2=0$. At order zero contract all omitted sides with $e$. At order one add the centered internal term, the centered term on every selected link, and $C_i$ on each omitted incident side. A leaf and its edge can be removed to produce the same missing field at the surviving vertex. Therefore the subset difference of this contraction vanishes at a leaf. The differences factor over connected components. In a finite box its full normalization consequently has activities $w(P)+t d(P)$ for vertex-disjoint connected nonempty edge sets $P$ of minimum degree two. The derivative divided by the ordinary value gives the centered mean energy numerator.
+
+For a simple polygon use the projected transfer $X=M-ee^T$. A marked site includes its two missing fields. A marked link includes the centered physical link with the **full** inner contraction and the outer $Q$'s. In a polygon the disconnected pieces subtracted at a marked link vanish under the outer $Q$'s, since their ordinary single leg is $e$. This simplification is specific to the polygon geometry. The exact spin intertwiners yield ordinary block sizes 13, 21 and 9. A marked block is averaged over its magnetic index because the ordinary remainder intertwines spin. This twirling leaves the trace unchanged without requiring a local spin-$z$ marked tensor to be invariant. The code reconstructs the ordinary transfers and compares the full and reduced square traces.
+
+The east-first walk from the lowest-row leftmost vertex fixes a unique translation and orientation of a polygon. At that vertex there can only be east and north edges. The explicit perimeters 4 through 18 have checked counts 1, 2, 7, 28, 124, 588, 2,938 and 15,268. The derivative includes the wrapped marked link. At lengths 20 through 54, fix the first three direction labels of a rooted walk. Overcount admissible words by the integer first-return count $N$ with spatial closure. Bound the squared transfers by a covariance $P_\ell=\sum XX^T$ over a larger word set. Cauchy–Schwarz bounds their absolute traces with a given mark $Y$ by $\sqrt{Nm\,\mathrm{Tr}(Y P_\ell Y^T)}$ for block size $m$. The ordinary mark is the product of two ordinary transfers. A certified dyadic gauge satisfies $\sum_j F_{ij}F_{ij}^T\preceq r I$ for the same rational $r$ on each direction of a spin block. This both propagates the covariance error in operator norm and bounds the infinite tail beyond 54 geometrically with squared even-length rate $(a\sqrt{3r})^2$. Divide rooted oriented walk counts by two for reversal. For the derivative this root count already marks each term once per orientation.
+
+The short branch checker exhausts translated vertex sets through eight vertices and their relevant edge subsets. A connected nonsimple leafless graph with at most nine edges has at most eight vertices. The 24 classes have edge counts 7, 8 and 9 in multiplicities 2, 2 and 20. Their full direct contractions include all missing fields. Exhaustively subtract the proper leafless subsets, each consisting only of isolated cycle components. The proper disconnected pair therefore subtracts the product of the full single-square contractions in the first-order algebra.
+
+For a bridge between two unit-square lobes, let $N,D,Z$ denote the ordinary, derivative and spin emissions with the meeting leg open. If $c+t h_\square$ is the complete square contraction, replace these emissions by $N-ce$, $D-cu_i-h_\square e$, and $Z-cz_i$. Using leaf removal after replacing either lobe by the bare site shows that this subtracts one product of the full single-square contractions. The ordinary adjustment belongs to the scalar spin space perpendicular to $e$. A marked physical link uses the magnetic-zero spin-one space at its spin insertion. The checker compares all eight one-edge placements with direct unprojected subtraction and exhausts the simple paths through length five, rejecting intersections and dividing by two for reversal. For $k\ge5$ interior vertices, the checked constants $u,v,F,m,A,B$ give
+$$
+ |w|\le u^2m^k,\qquad
+ |d|\le2uvm^k+(2uF+ku^2A)m^{k-1}+(k-1)u^2Bm^{k-2}.
+$$
+The constants bound the end lobe, differentiated lobe, marked end link, ordinary transfer, marked internal vertex and marked internal link, respectively. There are at most $8\cdot3^k$ placements up to translation. The weighted ratio $3am$ is below 0.348329. The entire pair family after the one-edge placements costs below 0.000004431 in rooted ordinary weight and 0.000001635 in derivative per cell.
+
+## Normalization, energy and the boundary
+
+Use the rooted sums $\sum_{P\ni0}\max(\pm w(P),0)a^{n(P)-1}$. If these are at most $q_+$ and $q_-$, deletion induction puts each normalization ratio in $[1-q_-,1+q_+]$. The term covering the deleted vertex has the normalization with its other $n(P)-1$ vertices removed, whose ratio is at most $a^{n(P)-1}$. After a lexicographic partial deletion from an explicit bulk shape, suppose $k$ unit squares remain at the current vertex. For $w_4>0$ the ratio is in
+$$
+ [1-q_-+k w_4/(1+q_+)^3,\quad 1+q_+-(4-k)w_4 a^3].
+$$
+The lower bound retains $k$ definite positive contributions. The upper bound subtracts the allowance of the other $4-k$ squares. Multiply the appropriate reciprocal ratios according to the sign of the derivative. Every unpaid shape costs its absolute derivative times $a^{n(P)}$, once per translation. All known graph families are evaluated under these rules for the same exact state.
+
+A substitute exterior matrix is bounded relative to $\operatorname{diag}(s)$ by conjugating with $\operatorname{diag}(s^{-1/2})$. Bound the accompanying physical operator by its norm. Add the missing tree-reference bond counts and the norms of the physical bonds crossing tiles. The total coefficient is below 31.793852 per side length. For a finite signed shape with coordinate spans $w,h$, at most $(w+h+4)L$ of the $L^2$ nominal translates in an $L\times L$ box touch the boundary or fail to fit for sufficiently large $L$. Charge $a^n|d|$ per such translate. This gives the combined boundary coefficient stated above. After a remaining-family proof leaves an energy margin $\delta>0$, a large enough tile with $L>31.804692/\delta$ then has energy below the dimer reference even after tiling and restoring the crossing bonds.
+
+## Arithmetic, limits and commands
+
+The package uses Python and NumPy. All matrix enclosures assume ordinary IEEE-754 binary64 operations and standard double-precision BLAS dot products with normal accumulation or fused multiply-add, with no overflow. The padded dot bound $(n+4)2^{-50}$ exceeds the usual roundoff bound for $2n+2$ operations. It applies independent of summation order within that model. The code uses the absolute dot, all three error-input products and a $2^{-900}$ underflow allowance. Gram positivity, inverses and quadratic weights are certified by entry enclosures and verified residual or congruence inequalities. The conventional numerical factorizations propose dyadic witnesses. The final budget adds the exact round-trip values of the printed bounds as fractions.

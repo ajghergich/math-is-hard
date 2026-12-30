@@ -1,0 +1,13 @@
+recorded computation
+worker python3.14 -Bu ./review2/prefix.py 8 
+perimeter 4 final room before higher ranks -12.575077404652406
+unique configuration keys 82 explicit placements 308
+perimeter 6 final room before higher ranks 420.8009263997723
+unique configuration keys 480 explicit placements 76
+perimeter 8 final room before higher ranks 443.86931425865663
+all changes and subtotals agree
+        0.07 real         0.04 user         0.01 sys
+            22052864  maximum resident set size
+            13042024  peak memory footprint
+exit 0
+recorded computation

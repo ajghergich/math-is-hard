@@ -1,0 +1,27 @@
+recorded computation
+worker python3.14 -Bu ./ordinary/d20/radii20.py 
+partial trace 1.031668e-10 < 1.1e-10
+projected wire 4.300804e-11 < 5e-11
+pre-reflection tensor 1.169701e-07 < 1.18e-7
+both signs and every spin 9.663134e-07 < 1/800000
+low-low multiplier 3.002001 < 3.01
+high-low multiplier 5.745001 < 5.75
+high-high multiplier 8.488001 < 8.5
+low Gram 3.406283e-12 < 1e-11
+root square 2.261384e-09 < 6e-9
+bend square 2.574124e-09 < 1.2e-8
+angular dot 4.174758e-14 < 1/20000000000000
+recoupling 8.65e-12 < 1.1e-11
+dense square 1.742252e-09 < 1.8e-8
+cross norm 2.706703e-11 < 1e-10
+factor comparison 8.62528e-10 < 2e-9
+diagonal remainder 2.273731e-11 < 1e-10
+scaled overlap 1.396069e-08 < 2e-8
+final shifted Gram 2.489725e-08 < 3e-8
+overlap threshold 0.999999 < 1
+PASS rational allowance inequalities and rejected an inadequate reserve
+        0.09 real         0.02 user         0.01 sys
+            16629760  maximum resident set size
+             8929664  peak memory footprint
+exit 0
+recorded computation

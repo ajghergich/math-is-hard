@@ -1,0 +1,35 @@
+recorded computation
+worker python3.14 -Bu ./shift/endmerge.py g20 ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json ./methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json ./shift/g20-end1-0.json ./shift/g20-end1-1.json --save ./shift/g20-end1/both.json 
+class width6-18 18 ordinary, marked 0.1172742 0.29738
+class width6-19 19 ordinary, marked 0.1727123 0.4953157
+class width6-20 20 ordinary, marked 0.2431266 0.7789525
+class width6-21 21 ordinary, marked 0.3381436 1.1980229
+class width6-22 22 ordinary, marked 0.3832734 1.482951
+class width6-23 23 ordinary, marked 0.382945 1.568269
+class width6-24 24 ordinary, marked 0.3606501 1.5254171
+class width6-tail 25 ordinary, marked 2.7580508 13.1432126
+class width5-18 18 ordinary, marked 3.4478591 14.3558261
+class width5-19 19 ordinary, marked 2.4300939 10.3258176
+class width5-20 20 ordinary, marked 1.6811048 7.1608331
+class width5-21 21 ordinary, marked 1.1832904 5.1765877
+class width5-22 22 ordinary, marked 0.7842703 3.4931511
+class width5-23 23 ordinary, marked 0.4989901 2.2533487
+class width5-24 24 ordinary, marked 0.3361576 1.5177757
+class width5-tail 25 ordinary, marked 1.2381729 5.7806583
+class width13-15-end8-stop0 28 ordinary, marked 1.07819 6.93621
+class width11-12-end9-stop0 24 ordinary, marked 1.83567 11.25026
+class width10-10-end9-stop0 22 ordinary, marked 1.82044 10.93267
+class width9-9-end9-stop22 20 ordinary, marked 0.0003 0.00056
+class width8-8-end9-stop22 18 ordinary, marked 0.01601 0.03692
+class width7-7-end9-stop22 18 ordinary, marked 0.41125 1.168
+class width9-9-end11-stop0 22 ordinary, marked 1.31935 7.08612
+class width8-8-end11-stop0 22 ordinary, marked 2.67368 13.50642
+class width7-7-end11-stop0 22 ordinary, marked 5.25271 24.56564
+new totals 30.7637151 146.0363191
+independent addition from same two logs ./shift/g20-end1/logged-sum.json 714a7c7fba748c31372194b637f06eb74f99347bde1d1f2ff72ffdd20b261de5
+saved ./shift/g20-end1/both.json 48385f9f9f3a3fdb0c7b9d201817ed4169e582b828f0c80b68fcd2e58ebb82a8
+        0.06 real         0.03 user         0.01 sys
+            24281088  maximum resident set size
+            15106432  peak memory footprint
+exit 0
+recorded computation

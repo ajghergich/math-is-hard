@@ -1,0 +1,26 @@
+PASS ordinary, marked and allowance identities 6b698e3a0f817a22ea1fce402ce4ccd46af07bcd19b7ee7bbf0b1de8ceacb13a 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780
+different JSON schemas, identical 20 chart entries 0f74149687ca85bca8752d540d49a5eb4033ab57ddc8e7ffc8264696c9adb0f8 aa48b84958cea57276b31443d10aa819694889582d3aeef69527a74961cab790
+allowance 06e2e61f0366efdc73bacfa749bc1892dc3915b9ebc220645450a21077ca902c
+receipt control 2.10 1.24 0.14 46187024 84
+receipt sign-check 0.71 0.37 0.06 23740944 27
+receipt stream-plus 30.66 22.22 1.82 1859979136 69
+receipt check 2.26 1.94 0.15 44646928 69
+receipt angular 50.99 40.72 0.61 95846928 0
+receipt freeze-g20 24.07 19.81 0.43 214057608 18
+receipt adapter-g20 11.51 9.83 0.24 197935704 0
+PASS worker source 22c54d535b7091a051e825d045c4ac45bb0bfe20729c606a5b4b4194ec51f2e0
+receipt join-g20-both 101.59 72.33 5.51 886391984 36
+receipt low-g20-both 71.28 55.50 2.52 1047627024 87
+receipt side0-g20-0 115.26 67.97 9.76 2734066328 66
+receipt side0-g20-1 140.21 76.70 16.04 2430683536 66
+receipt side1-g20-0 161.88 76.04 16.95 2519763320 66
+receipt side1-g20-1 167.85 81.14 20.48 2618182104 66
+receipt plus-g20-0 115.16 79.97 6.17 1887766496 87
+receipt plus-g20-1 118.42 84.75 6.09 1860126688 87
+receipt minus-g20-0 98.45 80.60 3.84 1939359640 87
+receipt minus-g20-1 151.32 89.27 10.53 1982498856 87
+receipt radii 0.09 0.02 0.01 8929664 0
+receipt audit-g20 2.59 1.63 0.11 32965112 0
+PASS ten stage records, ten NPZ headers, exact manifest and output receipt cb8bdd2a8790eab292333ad8438110ad1a6a9ac943d49173158e16ebf3d431b7
+matmul warnings in nine workers and join {'divide by zero encountered in matmul': 245, 'overflow encountered in matmul': 245, 'invalid value encountered in matmul': 245}
+exit 0

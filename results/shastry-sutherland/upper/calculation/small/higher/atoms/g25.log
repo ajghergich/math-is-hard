@@ -1,0 +1,15 @@
+recorded computation
+worker python3.14 -Bu ./small/higher/atoms/mixed.py g20 ./small/higher/atoms/g16.log ./small/higher/g20/g24.log --save ./small/higher/atoms/g25.json 
+PASS changed inputs, geometry, order, count, content, mask, square, guarded proposals when used and understated price
+verified g16.log 2d3eee107bf5374b9ad047f407cbf4e98043d73cdfdfcf4dff39c9a48c3ef930 1 ranks [16, 10, 4, 2, 1]
+PASS changed inputs, geometry, order, count, content, mask, square, guarded proposals when used and understated price
+verified g24.log 562a4f4b6e87a0a65051b128208e9721304700256f080ef1cf3dfb8a6f97d7ef 24 ranks [6, 4, 2, 1, 1]
+sign-free paid 25 of 513 direct counts 25 25 25
+positive, negative rooted and marked per cell, millionths 12.196970619 12.196970619 16.158920586
+masks positive, negative, marked 0x80010000000000010001401088c00000002000000000000000000000410440000000000080080210000200000000040008000000000088001000000 0x80010000000000010001401088c00000002000000000000000000000410440000000000080080210000200000000040008000000000088001000000 0x80010000000000010001401088c00000002000000000000000000000410440000000000080080210000200000000040008000000000088001000000
+saved ./small/higher/atoms/g25.json e32877431921292a32fb9155a66d8d93e9d118e929dead2b714cb94020d1c7e8
+        0.55 real         0.46 user         0.03 sys
+            39469056  maximum resident set size
+            30196096  peak memory footprint
+exit 0
+recorded computation

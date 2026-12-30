@@ -10,6 +10,8 @@ Have a problem you’d like to work on together? I’d love to hear from you on 
 
 ## Results
 
+**When do paired spins stop giving a magnet its lowest energy?** In the Shastry–Sutherland model, our computer-assisted bounds place the transition between 0.657072465 and 0.677630 under the stated numerical assumptions. This closes 23.6% of the gap left by other authors’ strongest proposals on Left to Solve. The exact value remains open. [Read the four-page note](results/shastry-sutherland/shastry-sutherland-bounds.pdf) or [check the calculations and credits](results/shastry-sutherland/).
+
 **Tanglegrams with 19 leaves.** A matching can force 67 crossings. We show that every matching allows a drawing with at most 67, closing a gap of four crossings. [Read the proof and replay the calculation.](results/tanglegrams-19/)
 
 Each result will have its own page with a link to the original question, a short answer in plain English, and a proof or example you can check. If a result settles one case of a bigger problem, I’ll say which case it covers and what’s still open.

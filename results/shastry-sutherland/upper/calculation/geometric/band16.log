@@ -1,0 +1,26 @@
+recorded computation
+worker python3.14 -W error::RuntimeWarning -Bu ./geometric/sides.py X 16 22 1100 16 --transfer 
+interval X 16 22 height 16
+weighted k 1100 scalar 739729/6250000 band code f3cb84c1c1d96fce0e6bc4fa4dc0a72faa6fe3fc5a0081b353391dc9b69253ba
+PASS 158 block budgets, 24592 contacts, zero rejected, price ranges
+fourth trace and radius 0.17580324783299425 3.1435193700734977e-09 absolute 31.435193700734978
+enclosed row norm 0.64754
+step 2 partial 0.0 residual 1.2279145759111685e-05 norm 0.0670755966615695
+step 3 partial 0.0 residual 1.0745777440076408e-05 norm 0.023316156850985894
+step 4 partial 0.0 residual 8.614910283359699e-06 norm 0.008545738074529784
+step 5 partial 0.0 residual 6.404283244058561e-06 norm 0.003107658104023912
+step 6 partial 0.0 residual 4.496577605222527e-06 norm 0.0011304373946239674
+step 7 partial 0.0 residual 3.053221722052953e-06 norm 0.0004115075329214548
+step 8 partial 1.9123064197771251 residual 2.033444600052898e-06 norm 0.0001498692323129651
+step 9 partial 3.116011912949968 residual 1.349807037582106e-06 norm 5.459988570890632e-05
+step 10 partial 3.349344930048458 residual 8.955098157542315e-07 norm 1.9896402334666573e-05
+step 11 partial 3.3971933347589416 residual 6.000740833547949e-07 norm 7.251522112529234e-06
+step 12 partial 3.4077805351596835 residual 4.0203686866709127e-07 norm 2.643274652572998e-06
+step 13 partial 3.410354376580997 residual 2.6921454544369723e-07 norm 9.635918442354341e-07
+nano 3.413180708022318
+k, tilted band, marked interior per million 1100 8533/2500000000000 2158849/1562500 1.38166336
+       19.88 real        16.70 user         0.57 sys
+           606453760  maximum resident set size
+           681460768  peak memory footprint
+exit 0
+recorded computation

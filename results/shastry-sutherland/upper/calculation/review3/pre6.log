@@ -1,0 +1,48 @@
+recorded computation
+worker python3.14 -Bu ./review3/score.py --save ./review3/pre6.json 
+reduced p,m 0.00884572141 0.00041802734 boundary extra <= 0.12598706900622922 charged 1/L
+returns per cell in millionths [('square', 35.5695313), ('signed branches', 1.2647179), ('absolute rank two', 3.6416664), ('8..11', 3.6029561), ('12..17', 6.9445497), ('narrow', 15.1703851), ('band16..22', 4.9068085), ('width23+', 3.4454396)]
+revised conditional energy room in millionths 127.62247823633757
+sufficient above 0.677756751501866 endpoint 677757/1000000 0.677757 spin margin in millionths 0.18332398274765488
+D <= 7/625 condition t > 0.6777440086936825 selected t 135549/200000 0.677745 slack in millionths per spin 0.5648777339505038
+Narrow gross 146.0363191 55.0416433 interior 130.86593400357881 49.64337278215679
+Gain by lower width [(5, 19.18505971), (6, 9.23807733), (7, 15.83687414), (8, 9.49615212), (9, 4.37162744), (10, 8.85582468), (11, 8.78056937), (13, 5.45837643)]
+PASS 50 oriented rows, both old controls and six rejection tests
+undiscounted band 2158849/1562500 wide <= 1791381251/1000000000 wide contraction <= 13550431/500000000
+wide controls PASS invalid entry, uncovered width, noncontraction
+band16..22 old >= 23.66083819 new <= 1.22495320 save >= 22.43588499
+width23+ old >= 13.47639297 new <= 1.61353017 save >= 11.86286281
+both strips save at least 171493739/5000000 = 34.29874780
+base bill, interior and affine hashes best6 f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a 4200690ecb12ff51c005fcc645b0727ae32468e54e4e2464521b0948ecf88b4e 2e4adc10bf1477c08268d800dac0b8b55bc4b7cb8acb67d6f5189e41b06a2ee1
+PASS unavailable rooted copies [[0, 0, 0, 0], [4, 3, 4, 4], [3, 4, 4, 5], [5, 5, 6, 5]]
+simple square only, and alternate two-halo gains for square, four short, perimeter 6 1.632064235 2.154162629 0.386714465 0.539888644
+finite supplement used True nonnegative subtotal 9.801438199 additional exact negative placements 1.220713503
+simple + clip gain floor µ 11.433502434 room µ 139.05598067082522 threshold ~ 0.6777389929697655 target 677739/1000000 spin slack µ 0.004006079914579848
+simple + signed gain floor µ 12.654215937 room µ 140.27669417412733 threshold ~ 0.6777384574635372 target 677739/1000000 spin slack µ 0.3091569905867831
+nested + signed gain floor µ 13.563028797 room µ 141.1855070342392 threshold ~ 0.6777380587833598 target 677739/1000000 spin slack µ 0.536339757995814
+nested + six + signed gain floor µ 14.102917441 room µ 141.72539567832195 threshold ~ 0.6777378219439532 target 338869/500000 spin slack µ 0.10146290064715051
+PASS alternative credits, 3 damaged branch controls rejected
+Lower gains in millionths per cell [('bowtieLong', 11.72606186), ('dumbbell', 26.02364652), ('thetaGeneric', 27.28115694), ('widths2to6', 28.42313704), ('widths7to15', 52.79942417), ('band16..22', 22.43588499), ('width23+', 11.86286281), ('finite_and_signed', 14.10291744)]
+two_ends 208.84503944
+D <= 7/625 condition t > 0.6777083790567369 selected t 677709/1000000 0.677709 slack in millionths per spin 0.35385173865556213
+broad_and_two_ends 243.14378724
+D <= 7/625 condition t > 0.6776933344614654 selected t 338847/500000 0.677694 slack in millionths per spin 0.3792732922043966
+three_rank_two 192.65334355
+D <= 7/625 condition t > 0.6777154815163842 selected t 169429/250000 0.677716 slack in millionths per spin 0.2954608207921953
+excluding_lobes 296.25392348
+D <= 7/625 condition t > 0.677670039870445 selected t 677671/1000000 0.677671 slack in millionths per spin 0.547171945490956
+excluding_finite 308.17465256
+D <= 7/625 condition t > 0.6776648115498113 selected t 135533/200000 0.677665 slack in millionths per spin 0.10739743547964001
+excluding_large 287.97882220
+D <= 7/625 condition t > 0.6776736693001547 selected t 338837/500000 0.677674 slack in millionths per spin 0.1884628045008852
+perimeter_six 322.27757000
+D <= 7/625 condition t > 0.6776586262458855 selected t 677659/1000000 0.677659 slack in millionths per spin 0.21300376535482443
+all 322.27757000
+D <= 7/625 condition t > 0.6776586262458855 selected t 677659/1000000 0.677659 slack in millionths per spin 0.21300376535482443
+G20 strict bound 0.677659 room µ/cell at 0.6778 322.27757
+PASS disjoint interior replacements. Ordinary, boundary and dimer charges held fixed.
+        0.23 real         0.18 user         0.02 sys
+            28557312  maximum resident set size
+            19267968  peak memory footprint
+exit 0
+recorded computation

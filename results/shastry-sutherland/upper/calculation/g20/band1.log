@@ -1,0 +1,12 @@
+recorded computation
+worker python3.14 -Bu ./g20/band.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json ./methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json --save ./g20/band1.json 
+source f41239aedd1097078478d88603549344efb662d0a03e63d1a1a9da2361f84205 t 51/50 s 11933029/100000000 width 22 elapsed 0.043 peak 44187648
+fourth trace and radius 0.19986832837707869 3.284201568503572e-09 absolute 32.84201568503572 elapsed 0.155 peak 45072384
+enclosed row norm 0.66865 elapsed 0.155 peak 45072384
+nano 10.66256353725756 elapsed 11.8 peak 442564608
+peak n 56 ordinary per million 0.21991808250379888 mark per million at K 20 4.407176002080138 elapsed 11.801 peak 443990016
+       11.95 real         7.34 user         0.42 sys
+           458014720  maximum resident set size
+           520618992  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,65 @@
+recorded computation
+worker python3.9 -Bu ./ordinary/d20/sign_check.py 
+./ordinary/d17/test17.py:34: RuntimeWarning: divide by zero encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d17/test17.py:34: RuntimeWarning: overflow encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d17/test17.py:34: RuntimeWarning: invalid value encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d20/angular20.py:20: RuntimeWarning: divide by zero encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: overflow encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: invalid value encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:19: RuntimeWarning: divide by zero encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: overflow encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: invalid value encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/sign_check.py:31: RuntimeWarning: divide by zero encountered in matmul
+  if len(U):t.match(U@A@U.T,H[J])
+./ordinary/d20/sign_check.py:31: RuntimeWarning: overflow encountered in matmul
+  if len(U):t.match(U@A@U.T,H[J])
+./ordinary/d20/sign_check.py:31: RuntimeWarning: invalid value encountered in matmul
+  if len(U):t.match(U@A@U.T,H[J])
+./ordinary/d20/sign_check.py:30: RuntimeWarning: divide by zero encountered in matmul
+  t.match(U@A@V.T,np.zeros((len(U),len(V))))
+./ordinary/d20/sign_check.py:30: RuntimeWarning: overflow encountered in matmul
+  t.match(U@A@V.T,np.zeros((len(U),len(V))))
+./ordinary/d20/sign_check.py:30: RuntimeWarning: invalid value encountered in matmul
+  t.match(U@A@V.T,np.zeros((len(U),len(V))))
+time 0.154 rss 31211520 PASS signed sectors, rejected one-percent cut (0, 1) (0, 1, 2, 3)
+time 0.168 rss 31293440 PASS signed sectors, rejected one-percent cut (0, 1) (0, 3, 2, 1)
+./ordinary/d17/radial17.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d17/radial17.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d17/radial17.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:98: RuntimeWarning: divide by zero encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: overflow encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: invalid value encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:21: RuntimeWarning: divide by zero encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: overflow encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: invalid value encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+time 0.343 rss 32849920 PASS signed sectors, rejected one-percent cut (0, 2) (0, 1, 2, 3)
+time 0.486 rss 32899072 PASS signed sectors, rejected one-percent cut (0, 2) (0, 3, 2, 1)
+        0.71 real         0.37 user         0.06 sys
+            32980992  maximum resident set size
+            23740944  peak memory footprint
+exit 0
+recorded computation

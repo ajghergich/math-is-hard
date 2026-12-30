@@ -1,0 +1,12 @@
+recorded computation
+worker python3.14 -W error::RuntimeWarning -Bu ./geometric/replay.py band 
+replay 54a342f948a79f65b9215c904fdb39b5f45ebc7ecd3791ba5888eb36cc15d1d0 crosscheck 3c07911b468d4e5649b5ccddd4a000f8ed16801d9630858682686a1847b0c2a4 python 3.14.0 (main, Oct 28 2025, 12:03:45) [Clang 20.1.4 ] numpy 2.5.5
+reconstructed 2 blocks 158 port budgets 440 contact checks 24592 zero rejected
+band scalar 739729/6250000 one(10) 0.202545166015625 tag maximum 0.80915
+nano 3.413180708022318
+PASS band independent inputs, fixed rho and weighted ceiling 8252564569877443/2417851639229258349412352 8533/2500000000000
+       14.70 real        14.13 user         0.19 sys
+           732381184  maximum resident set size
+           703644728  peak memory footprint
+exit 0
+recorded computation

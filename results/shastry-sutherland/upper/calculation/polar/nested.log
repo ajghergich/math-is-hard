@@ -1,0 +1,16 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/cfinal_short.py best6 --with-finite 
+base bill, interior and affine hashes best6 f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a 4200690ecb12ff51c005fcc645b0727ae32468e54e4e2464521b0948ecf88b4e 2e4adc10bf1477c08268d800dac0b8b55bc4b7cb8acb67d6f5189e41b06a2ee1
+PASS unavailable rooted copies [[0, 0, 0, 0], [4, 3, 4, 4], [3, 4, 4, 5], [5, 5, 6, 5]]
+simple square only, and alternate two-halo gains for square, four short, perimeter 6 1.632064235 2.154162629 0.386714465 0.539888644
+finite supplement used True nonnegative subtotal 9.801438199 additional exact negative placements 1.220713503
+simple + clip gain floor µ 11.433502434 room µ 139.05598067082522 threshold ~ 0.6777389929697655 target 677739/1000000 spin slack µ 0.004006079914579848
+simple + signed gain floor µ 12.654215937 room µ 140.27669417412733 threshold ~ 0.6777384574635372 target 677739/1000000 spin slack µ 0.3091569905867831
+nested + signed gain floor µ 13.563028797 room µ 141.1855070342392 threshold ~ 0.6777380587833598 target 677739/1000000 spin slack µ 0.536339757995814
+nested + six + signed gain floor µ 14.102917441 room µ 141.72539567832195 threshold ~ 0.6777378219439532 target 338869/500000 spin slack µ 0.10146290064715051
+PASS alternative credits, 3 damaged branch controls rejected
+        0.14 real         0.10 user         0.01 sys
+            27475968  maximum resident set size
+            18186624  peak memory footprint
+exit 0
+recorded computation

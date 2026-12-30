@@ -1,0 +1,4 @@
+{"stage": "exact positive marginal blocks", "source_sha256": "e557128a2d258e5954b8eb6843a72dd862df1aa20f910a7ee04f8cc019212fbc", "a": "16777215/16777216", "tau": "41538375409596985311008945354326883/696898287454081973172991196020261297061888", "repair_bits": 24, "full_integer_gram_control": true, "relative_gershgorin_lower": [5.960462828478051e-08, 5.9604639473298186e-08, 5.960464160215575e-08, 5.9604642411593666e-08]}
+{"stage": "validated exactly rebuilt marginal response", "base": [-1.4976882855406237, -1.497688285050827], "shift_upper": 1.138396034468169e-07, "canonical_check_upper": 1.0925261490393776e-10, "inverse_defect_upper": 8.8478789714132e-11, "response_radius": 3.852136134440624e-10, "leaf_check_upper": 1.4370554955126827e-08}
+{"stage": "validated exactly rebuilt marginal square", "weight": [0.002070103844208165, 0.002070103846132341], "derivative": [-0.002932109659645513, -0.0029321083363870216]}
+Completed grams 41.856928542

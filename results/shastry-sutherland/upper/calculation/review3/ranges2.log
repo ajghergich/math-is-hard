@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu -c import\ compare\;compare.ranges\(\) 
+Band local guard j15 6076813/50000000 54105/262144 8689452601/102400000000 PASS
+Band local guard g20 11933029/100000000 26979/131072 4428961027/51200000000 PASS
+Band local guard new 739729/6250000 6637/32768 1077613133/12800000000 PASS
+PASS finite joins under 4714752007 batched additions
+        0.53 real         0.38 user         0.03 sys
+            23953408  maximum resident set size
+            17154432  peak memory footprint
+exit 0
+recorded computation

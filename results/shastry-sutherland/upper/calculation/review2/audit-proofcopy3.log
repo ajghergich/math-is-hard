@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu ./ordinary/d20/audit20.py proofcopy3 --log ./ordinary/d20/njoin-proofcopy3-both.log 
+PASS exact sector sizes, signed trace identity and rejected exchanged sign counts {1: [2118, 4758, 4852, 3063, 1377, 404, 86, 9, 1], -1: [2002, 4848, 4762, 3104, 1336, 414, 76, 10, 0]}
+overlap orders per sign [2064, 4626, 4302, 2502, 981, 257, 41, 3]
+PASS 218 prices and integers, all eight exact symmetric bend Gram inequalities 1d765492568a8f3a1fe38228a9400b5895c88b05b04175b20555c7c883d2460c
+PASS rejected missing and 0.1 percent decreased prices, and 1 percent decreased bend bounds
+        1.38 real         1.30 user         0.03 sys
+            44253184  maximum resident set size
+            32899552  peak memory footprint
+exit 0
+recorded computation

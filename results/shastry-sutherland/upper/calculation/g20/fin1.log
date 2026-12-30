@@ -1,0 +1,32 @@
+recorded computation
+worker python3.14 -Bu ./g20/census.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json --check --save ./g20/fin1.json 
+rows 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc g 3389/5000 beta 500/499 no C4 reductions elapsed 0.031 peak 45875200
+through 11 513 a6f93c204c3e6feb4c5888fb3d7428f0e13e89485fa9f04678a936230aef9bfc gross [84.24216590261776, 214.00240020251326] elapsed 0.54 peak 63225856
+after dropping 5 highest prices (must pay separately) 115.18197790113727 elapsed 0.545 peak 63225856
+after dropping 25 highest prices (must pay separately) 65.01319881197765 elapsed 0.548 peak 63225856
+after dropping 64 highest prices (must pay separately) 28.155181683409538 elapsed 0.552 peak 63225856
+after dropping 100 highest prices (must pay separately) 20.107848816749808 elapsed 0.556 peak 63225856
+after dropping 180 highest prices (must pay separately) 9.181808480623086 elapsed 0.56 peak 63225856
+after dropping 250 highest prices (must pay separately) 4.5495153101300465 elapsed 0.563 peak 63225856
+after dropping 350 highest prices (must pay separately) 1.0251721616633729 elapsed 0.567 peak 63225856
+after dropping 409 highest prices (must pay separately) 0.11077891583693487 elapsed 0.57 peak 63225856
+width 2 count 4820 subtotal [0.1389259874949527, 0.17890125519741193] elapsed 0.67 peak 72089600
+width 3 count 224070 subtotal [10.987260222358719, 31.7320719917986] elapsed 3.922 peak 150896640
+width 4 count 931312 subtotal [24.17829016656214, 75.73695156135561] elapsed 22.907 peak 251297792
+width 5 count 692582 subtotal [2.7270107371432872, 6.414130696097198] elapsed 42.008 peak 251297792
+width 6 count 124446 subtotal [0.11914504576296395, 0.18737968967405536] elapsed 46.91 peak 251297792
+width 7 count 8832 subtotal [0.0030731759896418286, 0.003767058263338466] elapsed 48.773 peak 251297792
+all 12 to 17 1986062 [38.1537053353117, 114.25320225238622] elapsed 48.773 peak 251297792
+by size 12 1927 [10.01340083429853, 25.790876768285408] elapsed 48.773 peak 251297792
+by size 13 6616 [9.445597855623394, 29.279622534481103] elapsed 48.773 peak 251297792
+by size 14 28942 [6.992593990030404, 22.440061388646733] elapsed 48.773 peak 251297792
+by size 15 100716 [5.000889153694392, 15.544701834656315] elapsed 48.773 peak 251297792
+by size 16 406185 [3.920471917113361, 12.36762710253853] elapsed 48.773 peak 251297792
+by size 17 1441676 [2.780751584551621, 8.83031262377813] elapsed 48.773 peak 251297792
+saved c3726fd951a7b97747b5b84c7ac1b5a70ae0940b96e9ee6897f2049475053a6a elapsed 48.774 peak 251297792
+complete for requested sizes elapsed 48.774 peak 251297792
+       48.89 real        41.13 user         0.82 sys
+           251297792  maximum resident set size
+           255197904  peak memory footprint
+exit 0
+recorded computation

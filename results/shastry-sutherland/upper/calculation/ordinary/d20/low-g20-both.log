@@ -1,0 +1,368 @@
+recorded computation
+worker python3.9 -Bu ./ordinary/d20/worker20.py g20 low 
+time 1.523 rss 45154304 worker source 22c54d535b7091a051e825d045c4ac45bb0bfe20729c606a5b4b4194ec51f2e0 low None
+time 7.145 rss 155107328 checked state 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 coupling 3389/5000 tau 5.960464555214439e-08 repair distance squared 6.992555248300822e-17
+./ordinary/d20/gauge20.py:54: RuntimeWarning: divide by zero encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:54: RuntimeWarning: overflow encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:54: RuntimeWarning: invalid value encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:57: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:57: RuntimeWarning: overflow encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:57: RuntimeWarning: invalid value encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:59: RuntimeWarning: divide by zero encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:59: RuntimeWarning: overflow encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:59: RuntimeWarning: invalid value encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:61: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+./ordinary/d20/gauge20.py:61: RuntimeWarning: overflow encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+./ordinary/d20/gauge20.py:61: RuntimeWarning: invalid value encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+time 15.249 rss 182747136 exact center errors in 1e-18 units [2517, 2452, 6430, 6551] operator limit 250 /100
+time 15.256 rss 182747136 checked gauge 06a81b0bf00f26bc08617c280fea88727a398ece8f18bc4642335af7c8baa3e6 21c0c4b590bd4071a1f1d9265d6db02775d05e9c7cf559ec1a55c910ee682e4b
+./ordinary/d20/angular20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/block20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/block20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/block20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/angular20.py:98: RuntimeWarning: divide by zero encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: overflow encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: invalid value encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:20: RuntimeWarning: divide by zero encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: overflow encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: invalid value encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:19: RuntimeWarning: divide by zero encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: overflow encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: invalid value encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:21: RuntimeWarning: divide by zero encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: overflow encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: invalid value encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+time 15.934 rss 351010816 signed setup {(0, 1): 17, (0, -1): 9, (1, 1): 22, (1, -1): 27, (2, 1): 18, (2, -1): 13, (3, 1): 4, (3, -1): 5, (4, 1): 1} masses {3: 0.6011570626734183, 5: 0.6100130934220499, 6: 0.6806154847230634, 7: 0.9710233355093273, 9: 0.6006207187372186, 10: 0.6079996190077417, 11: 0.9369347417827509, 12: 0.6807776545385622, 13: 0.9736671838395957, 14: 1.0093322643799136}
+./ordinary/d17/radial17.py:151: RuntimeWarning: divide by zero encountered in matmul
+  A[j]+=Z@Z.T/mult(j)
+./ordinary/d17/radial17.py:151: RuntimeWarning: overflow encountered in matmul
+  A[j]+=Z@Z.T/mult(j)
+./ordinary/d17/radial17.py:151: RuntimeWarning: invalid value encountered in matmul
+  A[j]+=Z@Z.T/mult(j)
+./ordinary/d14/bounds14.py:19: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(L)<25 and norm(V-L@L.T)<1.e-10
+./ordinary/d14/bounds14.py:19: RuntimeWarning: overflow encountered in matmul
+  assert norm(L)<25 and norm(V-L@L.T)<1.e-10
+./ordinary/d14/bounds14.py:19: RuntimeWarning: invalid value encountered in matmul
+  assert norm(L)<25 and norm(V-L@L.T)<1.e-10
+./ordinary/d17/contacts17.py:21: RuntimeWarning: divide by zero encountered in matmul
+  assert g.norm(S)<1.6 and g.norm(A-S@S.T)<1.e-10
+./ordinary/d17/contacts17.py:21: RuntimeWarning: overflow encountered in matmul
+  assert g.norm(S)<1.6 and g.norm(A-S@S.T)<1.e-10
+./ordinary/d17/contacts17.py:21: RuntimeWarning: invalid value encountered in matmul
+  assert g.norm(S)<1.6 and g.norm(A-S@S.T)<1.e-10
+./ordinary/d17/contacts17.py:46: RuntimeWarning: divide by zero encountered in matmul
+  return max(c.op(S[j].T@D[j]@S[j]) for j in C)
+./ordinary/d17/contacts17.py:46: RuntimeWarning: overflow encountered in matmul
+  return max(c.op(S[j].T@D[j]@S[j]) for j in C)
+./ordinary/d17/contacts17.py:46: RuntimeWarning: invalid value encountered in matmul
+  return max(c.op(S[j].T@D[j]@S[j]) for j in C)
+./ordinary/d17/radial17.py:20: RuntimeWarning: divide by zero encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d17/radial17.py:20: RuntimeWarning: overflow encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d17/radial17.py:20: RuntimeWarning: invalid value encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d17/radial17.py:19: RuntimeWarning: divide by zero encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d17/radial17.py:19: RuntimeWarning: overflow encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d17/radial17.py:19: RuntimeWarning: invalid value encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d17/radial17.py:21: RuntimeWarning: divide by zero encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d17/radial17.py:21: RuntimeWarning: overflow encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d17/radial17.py:21: RuntimeWarning: invalid value encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/contact20.py:76: RuntimeWarning: divide by zero encountered in matmul
+  S=P@Q.T
+./ordinary/d20/contact20.py:76: RuntimeWarning: overflow encountered in matmul
+  S=P@Q.T
+./ordinary/d20/contact20.py:76: RuntimeWarning: invalid value encountered in matmul
+  S=P@Q.T
+./ordinary/d17/contacts17.py:97: RuntimeWarning: divide by zero encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: overflow encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: invalid value encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d14/bounds14.py:136: RuntimeWarning: divide by zero encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: overflow encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: invalid value encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:138: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:139: RuntimeWarning: divide by zero encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: overflow encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: invalid value encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:105: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: overflow encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: invalid value encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:108: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:109: RuntimeWarning: divide by zero encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: overflow encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: invalid value encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:110: RuntimeWarning: divide by zero encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: overflow encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: invalid value encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:117: RuntimeWarning: divide by zero encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: overflow encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: invalid value encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:120: RuntimeWarning: divide by zero encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+./ordinary/d14/bounds14.py:120: RuntimeWarning: overflow encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+./ordinary/d14/bounds14.py:120: RuntimeWarning: invalid value encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+./ordinary/d14/bounds14.py:98: RuntimeWarning: divide by zero encountered in matmul
+  A=X[:,i:j].T@X[:,:j]
+./ordinary/d14/bounds14.py:98: RuntimeWarning: overflow encountered in matmul
+  A=X[:,i:j].T@X[:,:j]
+./ordinary/d14/bounds14.py:98: RuntimeWarning: invalid value encountered in matmul
+  A=X[:,i:j].T@X[:,:j]
+time 19.494 rss 1001029632 cross 0 (0, 13, 7) 0.015233269857415075
+time 22.819 rss 1001193472 cross 0 (0, 13, 11) 0.01628413353082265
+time 26.005 rss 1001193472 cross 0 (0, 14, 7) 0.01732254690034494
+time 28.814 rss 1001193472 cross 0 (0, 14, 11) 0.02025748779014301
+time 31.785 rss 1001193472 cross 0 (1, 13, 7) 0.020014856131901605
+time 34.516 rss 1001193472 cross 0 (1, 13, 11) 0.018355830782093442
+time 37.167 rss 1001193472 cross 0 (1, 14, 7) 0.019526851998014287
+time 39.649 rss 1001193472 cross 0 (1, 14, 11) 0.019659113510789947
+time 39.660 rss 1001193472 price low 0 0.12.11 0.026979821398091856
+time 39.660 rss 1001193472 price low 0 0.12.13 0.11679361924630702
+time 39.660 rss 1001193472 price low 0 0.12.3 0.03751079537784372
+time 39.660 rss 1001193472 price low 0 0.12.5 0.09630986011599837
+time 39.660 rss 1001193472 price low 0 0.12.7 0.027599481178669446
+time 39.660 rss 1001193472 price low 0 0.12.9 0.07717716146718315
+time 39.661 rss 1001193472 price low 0 0.13.11 0.01628800853082265
+time 39.661 rss 1001193472 price low 0 0.13.13 0.03871444397453077
+time 39.661 rss 1001193472 price low 0 0.13.3 0.02391910424993412
+time 39.661 rss 1001193472 price low 0 0.13.5 0.030498076849807567
+time 39.661 rss 1001193472 price low 0 0.13.7 0.015237144857415076
+time 39.661 rss 1001193472 price low 0 0.13.9 0.025540406221213018
+time 39.661 rss 1001193472 price low 0 0.14.11 0.02026136279014301
+time 39.661 rss 1001193472 price low 0 0.14.13 0.03556468471707224
+time 39.661 rss 1001193472 price low 0 0.14.3 0.025203003179269934
+time 39.661 rss 1001193472 price low 0 0.14.5 0.028556938775695852
+time 39.661 rss 1001193472 price low 0 0.14.7 0.01732642190034494
+time 39.661 rss 1001193472 price low 0 0.14.9 0.0270867852125466
+time 39.661 rss 1001193472 price low 0 0.5.11 0.026459499554534877
+time 39.661 rss 1001193472 price low 0 0.5.13 0.04028971384775664
+time 39.661 rss 1001193472 price low 0 0.5.3 0.08179991280637353
+time 39.661 rss 1001193472 price low 0 0.5.5 0.03825710977028032
+time 39.661 rss 1001193472 price low 0 0.5.7 0.029898512855715896
+time 39.661 rss 1001193472 price low 0 0.5.9 0.038367984259888514
+time 39.661 rss 1001193472 price low 0 0.6.11 0.028189322813738947
+time 39.661 rss 1001193472 price low 0 0.6.13 0.05103757908808407
+time 39.661 rss 1001193472 price low 0 0.6.3 0.07506043502093586
+time 39.661 rss 1001193472 price low 0 0.6.5 0.04341870783193989
+time 39.661 rss 1001193472 price low 0 0.6.7 0.028573711227660184
+time 39.661 rss 1001193472 price low 0 0.6.9 0.04464263802682703
+time 39.661 rss 1001193472 price low 0 0.7.11 0.03370011990122904
+time 39.661 rss 1001193472 price low 0 0.7.13 0.04826140994630398
+time 39.661 rss 1001193472 price low 0 0.7.3 0.10219827670062817
+time 39.661 rss 1001193472 price low 0 0.7.5 0.040509194196571785
+time 39.661 rss 1001193472 price low 0 0.7.7 0.03853229656392634
+time 39.662 rss 1001193472 price low 0 0.7.9 0.044847697462807194
+time 39.662 rss 1001193472 price low 0 1.10.10 0.03953558429923629
+time 39.662 rss 1001193472 price low 0 1.10.11 0.027291303073822083
+time 39.662 rss 1001193472 price low 0 1.10.14 0.04472389550061691
+time 39.662 rss 1001193472 price low 0 1.10.3 0.07573065151735422
+time 39.662 rss 1001193472 price low 0 1.10.6 0.04714722844694512
+time 39.662 rss 1001193472 price low 0 1.10.7 0.026896336036127375
+time 39.662 rss 1001193472 price low 0 1.11.10 0.04292373430729364
+time 39.662 rss 1001193472 price low 0 1.11.11 0.035573242691521546
+time 39.662 rss 1001193472 price low 0 1.11.14 0.04762468931747522
+time 39.662 rss 1001193472 price low 0 1.11.3 0.09407429290911858
+time 39.662 rss 1001193472 price low 0 1.11.6 0.0509510413422205
+time 39.662 rss 1001193472 price low 0 1.11.7 0.03314751397434355
+time 39.662 rss 1001193472 price low 0 1.12.10 0.08968713366741522
+time 39.662 rss 1001193472 price low 0 1.12.11 0.0295388903208313
+time 39.662 rss 1001193472 price low 0 1.12.14 0.116539688449096
+time 39.662 rss 1001193472 price low 0 1.12.3 0.04356026637317229
+time 39.662 rss 1001193472 price low 0 1.12.6 0.09020209363152186
+time 39.662 rss 1001193472 price low 0 1.12.7 0.028611709169802168
+time 39.662 rss 1001193472 price low 0 1.13.10 0.026423296118400143
+time 39.662 rss 1001193472 price low 0 1.13.11 0.018359705782093443
+time 39.662 rss 1001193472 price low 0 1.13.14 0.03472226078285213
+time 39.662 rss 1001193472 price low 0 1.13.3 0.02557802129816353
+time 39.662 rss 1001193472 price low 0 1.13.6 0.02742851754115411
+time 39.662 rss 1001193472 price low 0 1.13.7 0.020018731131901606
+time 39.662 rss 1001193472 price low 0 1.14.10 0.028149875814924716
+time 39.662 rss 1001193472 price low 0 1.14.11 0.019662988510789948
+time 39.662 rss 1001193472 price low 0 1.14.14 0.03955927957649558
+time 39.662 rss 1001193472 price low 0 1.14.3 0.02728611672843003
+time 39.662 rss 1001193472 price low 0 1.14.6 0.03207622061871141
+time 39.662 rss 1001193472 price low 0 1.14.7 0.019530726998014288
+time 39.662 rss 1001193472 price low 0 1.9.10 0.04097581782272507
+time 39.662 rss 1001193472 price low 0 1.9.11 0.026548801125555844
+time 39.662 rss 1001193472 price low 0 1.9.14 0.04601094512460112
+time 39.663 rss 1001193472 price low 0 1.9.3 0.06347545504199509
+time 39.663 rss 1001193472 price low 0 1.9.6 0.03745286230113242
+time 39.663 rss 1001193472 price low 0 1.9.7 0.02489768234258243
+time 39.663 rss 1001193472 price low 0 10 0.2017939307107383
+time 39.663 rss 1001193472 price low 0 11 0.21520357538921345
+time 39.663 rss 1001193472 price low 0 12 0.680778985126328
+time 39.663 rss 1001193472 price low 0 13 0.22214120265172438
+time 39.663 rss 1001193472 price low 0 14 0.22415862614955054
+time 39.663 rss 1001193472 price low 0 3 0.6011583852991245
+time 39.663 rss 1001193472 price low 0 5 0.1983900720589423
+time 39.663 rss 1001193472 price low 0 6 0.24477036571045588
+time 39.663 rss 1001193472 price low 0 7 0.22478601420251348
+time 39.663 rss 1001193472 price low 0 9 0.21152984044621564
+time 39.663 rss 1001193472 PASS piece low 0 82 rejected reduced and missing low-0.npz b661c843f7a652f36c0f49df60237b0c5d030f021b04a6485f82b2d036f33962
+time 42.600 rss 1001193472 cross 1 (0, 7, 11) 0.01851668649194331
+time 45.525 rss 1001193472 cross 1 (0, 7, 13) 0.01940634968454734
+time 50.306 rss 1001193472 cross 1 (0, 14, 11) 0.020257480821390603
+time 56.034 rss 1001193472 cross 1 (0, 14, 13) 0.019338877624827583
+time 59.648 rss 1001193472 cross 1 (1, 11, 7) 0.016117333646871766
+time 63.054 rss 1001193472 cross 1 (1, 11, 14) 0.015447110833763555
+time 66.259 rss 1001193472 cross 1 (1, 13, 7) 0.020014856131901605
+time 70.970 rss 1001193472 cross 1 (1, 13, 14) 0.01761321288652542
+time 71.042 rss 1001193472 price low 1 0.12.11 0.026979821398091856
+time 71.043 rss 1001193472 price low 1 0.12.13 0.031494969336970643
+time 71.043 rss 1001193472 price low 1 0.12.3 0.03751079537784372
+time 71.043 rss 1001193472 price low 1 0.12.5 0.04657878956022514
+time 71.043 rss 1001193472 price low 1 0.12.7 0.05190805361098976
+time 71.043 rss 1001193472 price low 1 0.12.9 0.07717716146718315
+time 71.043 rss 1001193472 price low 1 0.13.11 0.03312043058272551
+time 71.043 rss 1001193472 price low 1 0.13.13 0.03785424315889181
+time 71.043 rss 1001193472 price low 1 0.13.3 0.044187599246604814
+time 71.043 rss 1001193472 price low 1 0.13.5 0.04345557315988232
+time 71.043 rss 1001193472 price low 1 0.13.7 0.04765477555457584
+time 71.043 rss 1001193472 price low 1 0.13.9 0.0998683238802124
+time 71.043 rss 1001193472 price low 1 0.14.11 0.020261355821390603
+time 71.043 rss 1001193472 price low 1 0.14.13 0.019342752624827583
+time 71.043 rss 1001193472 price low 1 0.14.3 0.025203003179269934
+time 71.043 rss 1001193472 price low 1 0.14.5 0.027488128466992837
+time 71.044 rss 1001193472 price low 1 0.14.7 0.03505704914034265
+time 71.044 rss 1001193472 price low 1 0.14.9 0.0270867852125466
+time 71.044 rss 1001193472 price low 1 0.5.11 0.02586557264898348
+time 71.044 rss 1001193472 price low 1 0.5.13 0.02741557119688971
+time 71.044 rss 1001193472 price low 1 0.5.3 0.03885680121363856
+time 71.044 rss 1001193472 price low 1 0.5.5 0.03825710977028032
+time 71.044 rss 1001193472 price low 1 0.5.7 0.042628101899133596
+time 71.044 rss 1001193472 price low 1 0.5.9 0.07766116428402767
+time 71.044 rss 1001193472 price low 1 0.6.11 0.028189322813738947
+time 71.044 rss 1001193472 price low 1 0.6.13 0.029402424069042216
+time 71.044 rss 1001193472 price low 1 0.6.3 0.07506043502093586
+time 71.044 rss 1001193472 price low 1 0.6.5 0.087646345465152
+time 71.044 rss 1001193472 price low 1 0.6.7 0.11170212415581268
+time 71.044 rss 1001193472 price low 1 0.6.9 0.04464263802682703
+time 71.044 rss 1001193472 price low 1 0.7.11 0.01852056149194331
+time 71.044 rss 1001193472 price low 1 0.7.13 0.01941022468454734
+time 71.044 rss 1001193472 price low 1 0.7.3 0.025982749890068556
+time 71.044 rss 1001193472 price low 1 0.7.5 0.027170996279768177
+time 71.044 rss 1001193472 price low 1 0.7.7 0.036679521925931595
+time 71.044 rss 1001193472 price low 1 0.7.9 0.0274114275076994
+time 71.044 rss 1001193472 price low 1 1.10.10 0.03953558429923629
+time 71.044 rss 1001193472 price low 1 1.10.11 0.04015049548626618
+time 71.044 rss 1001193472 price low 1 1.10.14 0.03112318373725898
+time 71.044 rss 1001193472 price low 1 1.10.3 0.037369623443838804
+time 71.044 rss 1001193472 price low 1 1.10.6 0.09744272724467307
+time 71.044 rss 1001193472 price low 1 1.10.7 0.027628255720744004
+time 71.045 rss 1001193472 price low 1 1.11.10 0.03013931073708396
+time 71.045 rss 1001193472 price low 1 1.11.11 0.03667842305018185
+time 71.045 rss 1001193472 price low 1 1.11.14 0.015450985833763555
+time 71.045 rss 1001193472 price low 1 1.11.3 0.02373110480427308
+time 71.045 rss 1001193472 price low 1 1.11.6 0.027100363292375952
+time 71.045 rss 1001193472 price low 1 1.11.7 0.016121208646871766
+time 71.045 rss 1001193472 price low 1 1.12.10 0.04452241063618555
+time 71.045 rss 1001193472 price low 1 1.12.11 0.0500997784612591
+time 71.045 rss 1001193472 price low 1 1.12.14 0.029814948345965982
+time 71.045 rss 1001193472 price low 1 1.12.3 0.04356026637317229
+time 71.045 rss 1001193472 price low 1 1.12.6 0.09020209363152186
+time 71.045 rss 1001193472 price low 1 1.12.7 0.028611709169802168
+time 71.045 rss 1001193472 price low 1 1.13.10 0.027883433194344092
+time 71.045 rss 1001193472 price low 1 1.13.11 0.03381671242738514
+time 71.045 rss 1001193472 price low 1 1.13.14 0.01761708788652542
+time 71.045 rss 1001193472 price low 1 1.13.3 0.02557802129816353
+time 71.045 rss 1001193472 price low 1 1.13.6 0.02742851754115411
+time 71.045 rss 1001193472 price low 1 1.13.7 0.020018731131901606
+time 71.045 rss 1001193472 price low 1 1.14.10 0.042410639527327716
+time 71.045 rss 1001193472 price low 1 1.14.11 0.048050404158081976
+time 71.045 rss 1001193472 price low 1 1.14.14 0.040935343583078564
+time 71.045 rss 1001193472 price low 1 1.14.3 0.04437115134308096
+time 71.045 rss 1001193472 price low 1 1.14.6 0.12134576957724581
+time 71.045 rss 1001193472 price low 1 1.14.7 0.03563993724988138
+time 71.046 rss 1001193472 price low 1 1.9.10 0.08425930063835471
+time 71.046 rss 1001193472 price low 1 1.9.11 0.09982412964470608
+time 71.046 rss 1001193472 price low 1 1.9.14 0.025021190211056272
+time 71.046 rss 1001193472 price low 1 1.9.3 0.06347545504199509
+time 71.046 rss 1001193472 price low 1 1.9.6 0.03745286230113242
+time 71.046 rss 1001193472 price low 1 1.9.7 0.02489768234258243
+time 71.046 rss 1001193472 price low 1 10 0.20179393071073837
+time 71.046 rss 1001193472 price low 1 11 0.2181296663754542
+time 71.046 rss 1001193472 price low 1 12 0.24637128398778574
+time 71.046 rss 1001193472 price low 1 13 0.22128108005680347
+time 71.046 rss 1001193472 price low 1 14 0.2275803626462943
+time 71.046 rss 1001193472 price low 1 3 0.2055670720645824
+time 71.046 rss 1001193472 price low 1 5 0.1983900720589423
+time 71.047 rss 1001193472 price low 1 6 0.680616815294612
+time 71.047 rss 1001193472 price low 1 7 0.21775524273046712
+time 71.047 rss 1001193472 price low 1 9 0.6006220413092905
+time 71.048 rss 1001193472 PASS piece low 1 82 rejected reduced and missing low-1.npz a2e76d020ba00e91b8891e3cb695e5657d8ad6dff4b661581252b6156b4534ab
+       71.28 real        55.50 user         2.52 sys
+          1001193472  maximum resident set size
+          1047627024  peak memory footprint
+exit 0
+recorded computation

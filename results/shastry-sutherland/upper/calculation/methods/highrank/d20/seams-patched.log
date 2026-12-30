@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu ./review/arithmetic.py d20/runs/d20/g20/patched 
+d20/runs/d20/g20/patched 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 3389/5000
+minimum ordinary by size [(1, 0.1983900720589423), (2, 0.015237144857415076), (4, 0.0001654908617967979), (5, 7.145068714161165e-06), (6, 1.2446462431961805e-06)]
+seam / pair 3.179235405693085 (12, 3, 0, 0)
+gap products and retained single and pair costs above 1/100
+        0.03 real         0.02 user         0.00 sys
+            19431424  maximum resident set size
+            11616616  peak memory footprint
+exit 0
+recorded computation

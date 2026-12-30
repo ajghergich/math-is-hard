@@ -1,0 +1,16 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/frontier/short.py paths 
+PASS case 304 damaged rows rejected 34
+PASS case 73 damaged rows rejected 34
+PASS case 51 damaged rows rejected 34
+PASS case 59 damaged rows rejected 34
+joint inputs 8984e2260d192267383fd492ffcc71494dd8db6ee926f1c76cef147e60899371 e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89 bb9f7ba31b44e9fd9241cae77f95008b7f593880c8ebb69fb67d9499e67b3970
+PASS overlay {'GROUP': 4, 'PORT': 8, 'PAIR': 0, 'J': 0, 'CENTER': 0} using raw derivative e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89
+measured path file 1f5fb93a08c9a7d33fcba3bea39e8231f3276fdb728afa5a4af55d6c49aed05d mode twirl length 6 rows 2252 elapsed 0.588 peak 57999360
+small checked Counter({'sites': 10962, 'paths': 1744}) gross [71.2631327305933, 182.63274774865545] elapsed 1.916 peak 57999360
+saved ./methods/highrank/d20/frontier/short-paths.json 1ea2c18fce8d37e426982bff5c246ce9208d40846d18219a25ad686c7ae15a09 elapsed 1.917 peak 57999360
+        2.04 real         1.82 user         0.04 sys
+            57999360  maximum resident set size
+            50987512  peak memory footprint
+exit 0
+recorded computation

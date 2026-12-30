@@ -1,0 +1,26 @@
+recorded computation
+worker python3.14 -Bu ./slope/branching.py g20 finite --out ./slope/g20finite.json 
+input g20 ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc ./slope/g20diag.log a68bd18495dd542cda1b48b2fae59261b126d569140f4cd08ccb6d7b69693032 state 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780
+uniform charges 0 inside per site, spin, vacuum, K 1266.668495101549 21.32875441657963 17.11000508914322 4000.4149829374187
+uniform charges 1 inside per site, spin, vacuum, K 1401.7983294548148 20.47810103096022 16.418936322137906 3921.9954464508705
+dimer pass {'table': '1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc', 'local': 'a68bd18495dd542cda1b48b2fae59261b126d569140f4cd08ccb6d7b69693032', 'state': '25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780', 'name': 'g20', 'mode': 'finite', 'b': '500/499', 'K': 4001, 'base': '3438979/100000000', 'source': '8bc7f1c80bfcecf55df01d912b3cf7b36926af406b7e67de7a11ea925d8dcfd8', 'script': '0f0c2b00c7ae9aa6a2e4fb03365fc3d304d89ac02e950248f21101082fc17d8a', 'builder': '6ad6570ef5c9c1a745400bd0458b2bfacbda0db527514fefba34152038e98bda'} special [0.11698930223424832, 0.14400991, 0.01511542, 1.0]
+width 2 through 8 count 2 cumulative cell 0.004288153701152701 elapsed 0.679 peak 59211776
+width 3 through 8 count 4 cumulative cell 0.005090798754554694 elapsed 0.681 peak 59392000
+width 2 through 11 count 84 cumulative cell 0.005588493834941612 elapsed 0.691 peak 59932672
+width 3 through 11 count 803 cumulative cell 0.007698815064425948 elapsed 0.72 peak 64028672
+width 4 through 11 count 1073 cumulative cell 0.007837399125291957 elapsed 0.738 peak 64356352
+width 5 through 11 count 1085 cumulative cell 0.007837872748601569 elapsed 0.757 peak 64372736
+width 2 through 17 count 7287 cumulative cell 0.007843078321897031 elapsed 0.888 peak 74973184
+width 3 through 17 count 265485 cumulative cell 0.008079046190324209 elapsed 4.582 peak 145424384
+width 4 through 17 count 1314205 cumulative cell 0.008566349413366642 elapsed 26.606 peak 230277120
+width 5 through 17 count 2114359 cumulative cell 0.008621920179729093 elapsed 47.843 peak 247250944
+width 6 through 17 count 2277217 cumulative cell 0.00862519489847298 elapsed 51.882 peak 247250944
+width 7 through 17 count 2294161 cumulative cell 0.008625327319069467 elapsed 53.703 peak 247250944
+width 8 through 17 count 2294665 cumulative cell 0.008625328618593065 elapsed 60.72 peak 247250944
+result finite dimer cell 0.008625328618593065 elapsed 60.73258133299532
+saved ./slope/g20finite.json 30f652aedcf0766b8e9d82f921a3d3101d8d8e82bda02d3cec287422a78a34b7
+       60.84 real        51.92 user         1.06 sys
+           247250944  maximum resident set size
+           269157120  peak memory footprint
+exit 0
+recorded computation

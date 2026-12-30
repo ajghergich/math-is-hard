@@ -1,0 +1,13 @@
+74 zero sums on each placement, 9 single exchanges, 108 double exchanges
+Rejected balanced asymmetric position change
+Rejected symmetric, balanced but uncancelled double swaps
+primary.stdout 81ee36a8a28accc2ddaedf1c70c0c648370fab64ebb5fef6713d2344bed2b862 matches published bytes
+local.stdout aa7d0d35001c233059350751abdfcaed011865ae453e030c966c58ab424e1631 matches published bytes
+Rejected 9 damaged trace pairs
+8 primary characters, 20 signed sectors, 295771 columns per side, 8 local characters
+Cross ceilings in trillionths, reported and reconstructed 999985127017 999985127018
+Strict pair price 842392471662563567331010350769405857457/116272387741826257500000000000000000000000
+Replacement local charge 27302558253/1433600000000000
+Combined lower endpoint 4759089338423529565859403000000000000000000000/7242868307610845767547208377432054233952759113
+Rounded down to billionths 131414493/200000000 (0.657072465)
+{"interval": ["131414493/200000000", "1"]}

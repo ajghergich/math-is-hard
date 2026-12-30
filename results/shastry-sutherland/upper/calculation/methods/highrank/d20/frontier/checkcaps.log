@@ -1,0 +1,15 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/frontier/checkcaps.py 
+PASS case 304 damaged rows rejected 34
+PASS case 73 damaged rows rejected 34
+PASS case 51 damaged rows rejected 34
+PASS case 59 damaged rows rejected 34
+joint inputs 8984e2260d192267383fd492ffcc71494dd8db6ee926f1c76cef147e60899371 e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89 bb9f7ba31b44e9fd9241cae77f95008b7f593880c8ebb69fb67d9499e67b3970
+PASS overlay {'GROUP': 4, 'PORT': 8, 'PAIR': 0, 'J': 0, 'CENTER': 0} using raw derivative e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89
+measured path file 1f5fb93a08c9a7d33fcba3bea39e8231f3276fdb728afa5a4af55d6c49aed05d mode twirl length 6 rows 2252 elapsed 0.503 peak 57769984
+PASS lookup, masks, all eligibility flags, fallback charges, log upper bounds and reduced-log controls Counter({'upper': 6656, 6: 1070, 'fallback': 408, 5: 398, 4: 142, 3: 54})
+        0.66 real         0.63 user         0.02 sys
+            57769984  maximum resident set size
+            46236176  peak memory footprint
+exit 0
+recorded computation

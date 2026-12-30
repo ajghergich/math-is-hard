@@ -1,0 +1,1807 @@
+[
+  {
+    "stage": "state",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "lead/exact_state.py",
+      "dressing/g20b.npy",
+      "--js",
+      "01110210",
+      "--g",
+      "3389/5000",
+      "--out",
+      "lead/exact-g20.json"
+    ],
+    "record": "lead/exact-g20.log",
+    "seconds": 4.91,
+    "rss": 117342208,
+    "outputs": [
+      "lead/exact-g20.json"
+    ]
+  },
+  {
+    "stage": "freeze",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/freeze20.py",
+      "g20",
+      "--input",
+      "dressing/g20b.npy",
+      "--chart",
+      "lead/exact-g20.json",
+      "--g",
+      "3389/5000",
+      "--gauge",
+      "dressing/g20b-W.npy"
+    ],
+    "record": "ordinary/d20/freeze-g20.log",
+    "seconds": 24.07,
+    "rss": 188841984,
+    "outputs": [
+      "ordinary/d20/g20/input.npy",
+      "ordinary/d20/g20/state.json",
+      "ordinary/d20/g20/W.npy",
+      "ordinary/d20/g20/manifest.json",
+      "ordinary/d20/g20/coeff.npz"
+    ],
+    "clear": [
+      "ordinary/d20/g20"
+    ]
+  },
+  {
+    "stage": "ordinary-low-both",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "low"
+    ],
+    "record": "ordinary/d20/low-g20-both.log",
+    "seconds": 71.28,
+    "rss": 1001193472,
+    "outputs": [
+      "ordinary/d20/g20/low-0.npz",
+      "ordinary/d20/g20/low-1.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-minus-0",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "minus",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/minus-g20-0.log",
+    "seconds": 98.45,
+    "rss": 1667858432,
+    "outputs": [
+      "ordinary/d20/g20/minus-0.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-minus-1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "minus",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/minus-g20-1.log",
+    "seconds": 151.32,
+    "rss": 1079230464,
+    "outputs": [
+      "ordinary/d20/g20/minus-1.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-plus-0",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "plus",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/plus-g20-0.log",
+    "seconds": 115.16,
+    "rss": 1244037120,
+    "outputs": [
+      "ordinary/d20/g20/plus-0.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-plus-1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "plus",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/plus-g20-1.log",
+    "seconds": 118.42,
+    "rss": 1396342784,
+    "outputs": [
+      "ordinary/d20/g20/plus-1.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-side0-0",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "side0",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/side0-g20-0.log",
+    "seconds": 115.26,
+    "rss": 1751908352,
+    "outputs": [
+      "ordinary/d20/g20/side0-0.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-side0-1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "side0",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/side0-g20-1.log",
+    "seconds": 140.21,
+    "rss": 1479901184,
+    "outputs": [
+      "ordinary/d20/g20/side0-1.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-side1-0",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "side1",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/side1-g20-0.log",
+    "seconds": 161.88,
+    "rss": 1487355904,
+    "outputs": [
+      "ordinary/d20/g20/side1-0.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-side1-1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "g20",
+      "side1",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/side1-g20-1.log",
+    "seconds": 167.85,
+    "rss": 1525596160,
+    "outputs": [
+      "ordinary/d20/g20/side1-1.npz"
+    ]
+  },
+  {
+    "stage": "ordinary-join",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "ordinary/d20/join20.py",
+      "g20"
+    ],
+    "record": "ordinary/d20/join-g20-both.log",
+    "seconds": 101.59,
+    "rss": 775290880,
+    "outputs": [
+      "ordinary/d20/g20/caps44.npz"
+    ]
+  },
+  {
+    "stage": "repeat-low-both",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "proofcopy3",
+      "low"
+    ],
+    "record": "ordinary/d20/low-proofcopy3-both.log",
+    "seconds": 80.45,
+    "rss": 1006567424,
+    "outputs": [
+      "ordinary/d20/proofcopy3/low-0.npz",
+      "ordinary/d20/proofcopy3/low-1.npz"
+    ]
+  },
+  {
+    "stage": "repeat-minus-0",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "review2/pinned20.py",
+      "proofcopy3",
+      "minus",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/minus-proofcopy3-0.log",
+    "seconds": 46.49,
+    "rss": 1685929984,
+    "outputs": [
+      "ordinary/d20/proofcopy3/minus-0.npz"
+    ]
+  },
+  {
+    "stage": "repeat-minus-1",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "review2/pinned20.py",
+      "proofcopy3",
+      "minus",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/minus-proofcopy3-1.log",
+    "seconds": 46.58,
+    "rss": 1819885568,
+    "outputs": [
+      "ordinary/d20/proofcopy3/minus-1.npz"
+    ]
+  },
+  {
+    "stage": "repeat-plus-0",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "review2/pinned20.py",
+      "proofcopy3",
+      "plus",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/plus-proofcopy3-0.log",
+    "seconds": 48.16,
+    "rss": 1673641984,
+    "outputs": [
+      "ordinary/d20/proofcopy3/plus-0.npz"
+    ]
+  },
+  {
+    "stage": "repeat-plus-1",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "review2/pinned20.py",
+      "proofcopy3",
+      "plus",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/plus-proofcopy3-1.log",
+    "seconds": 47.57,
+    "rss": 1951891456,
+    "outputs": [
+      "ordinary/d20/proofcopy3/plus-1.npz"
+    ]
+  },
+  {
+    "stage": "repeat-side0-0",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "proofcopy3",
+      "side0",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/side0-proofcopy3-0.log",
+    "seconds": 67.72,
+    "rss": 2083880960,
+    "outputs": [
+      "ordinary/d20/proofcopy3/side0-0.npz"
+    ]
+  },
+  {
+    "stage": "repeat-side0-1",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "proofcopy3",
+      "side0",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/side0-proofcopy3-1.log",
+    "seconds": 84.25,
+    "rss": 2055192576,
+    "outputs": [
+      "ordinary/d20/proofcopy3/side0-1.npz"
+    ]
+  },
+  {
+    "stage": "repeat-side1-0",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "proofcopy3",
+      "side1",
+      "--sweep",
+      "0"
+    ],
+    "record": "ordinary/d20/side1-proofcopy3-0.log",
+    "seconds": 86.7,
+    "rss": 1955512320,
+    "outputs": [
+      "ordinary/d20/proofcopy3/side1-0.npz"
+    ]
+  },
+  {
+    "stage": "repeat-side1-1",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "ordinary/d20/worker20.py",
+      "proofcopy3",
+      "side1",
+      "--sweep",
+      "1"
+    ],
+    "record": "ordinary/d20/side1-proofcopy3-1.log",
+    "seconds": 96.14,
+    "rss": 2105081856,
+    "outputs": [
+      "ordinary/d20/proofcopy3/side1-1.npz"
+    ]
+  },
+  {
+    "stage": "repeat-join",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "review2/join_numpy.py",
+      "proofcopy3"
+    ],
+    "record": "ordinary/d20/njoin-proofcopy3-both.log",
+    "seconds": 52.77,
+    "rss": 1069563904,
+    "outputs": [
+      "ordinary/d20/proofcopy3/caps44.npz"
+    ]
+  },
+  {
+    "stage": "branches",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/branch.py",
+      "20",
+      "g20",
+      "branches.jsonl"
+    ],
+    "record": "methods/highrank/d20/branch-g20.log",
+    "seconds": 84.47,
+    "rss": 1285505024,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/branches.jsonl"
+    ]
+  },
+  {
+    "stage": "base",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "lead/g20base.py",
+      "first-g20",
+      "--source",
+      "dressing/g20b.npy",
+      "--g",
+      "3389/5000",
+      "--down",
+      "1/500",
+      "--up",
+      "3/250"
+    ],
+    "record": "lead/g20base.log",
+    "seconds": 489.73,
+    "rss": 936591360,
+    "outputs": [
+      "allow/first-g20/allowance.json",
+      "allow/first-g20/branch-0.log",
+      "allow/first-g20/branch-12.log",
+      "allow/first-g20/branch-18.log",
+      "allow/first-g20/branch-6.log",
+      "allow/first-g20/bridges.log",
+      "allow/first-g20/cycles-explicit16.log",
+      "allow/first-g20/cycles-explicit18.log",
+      "allow/first-g20/cycles-tail.log",
+      "allow/first-g20/grams.log",
+      "allow/first-g20/input.npy",
+      "allow/first-g20/local.log",
+      "allow/first-g20/state.json"
+    ],
+    "clear": [
+      "allow/first-g20",
+      "methods/highrank/d20/runs/d20/g20/budgetfirst-g20"
+    ]
+  },
+  {
+    "stage": "junctions",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "checkpoint.py",
+      "junctions"
+    ],
+    "record": "lead/g20-rank2.log",
+    "seconds": 1753.12,
+    "rss": 2085896192,
+    "outputs": [
+      "allow/first-g20/rank2/bowtie10.json",
+      "allow/first-g20/rank2/bowtie12.json",
+      "allow/first-g20/rank2/bowtieLong.json",
+      "allow/first-g20/rank2/bowtieShort4.json",
+      "allow/first-g20/rank2/bowtieShort6.json",
+      "allow/first-g20/rank2/bowtieShort8.json",
+      "allow/first-g20/rank2/dumbbell.json",
+      "allow/first-g20/rank2/junction012.log",
+      "allow/first-g20/rank2/junction013.log",
+      "allow/first-g20/rank2/junction023.log",
+      "allow/first-g20/rank2/junction123.log"
+    ],
+    "clear": [
+      "allow/first-g20/rank2"
+    ],
+    "compare": "junctions"
+  },
+  {
+    "stage": "perimeter4",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "checkpoint.py",
+      "perimeter4"
+    ],
+    "record": "lead/recovered-g20.log",
+    "seconds": 717.864,
+    "rss": 2050654208,
+    "outputs": [
+      "allow/first-g20/rank2/compact4.json",
+      "allow/first-g20/rank2/conservative.json",
+      "allow/first-g20/rank2/theta4.json",
+      "allow/first-g20/rank2/theta6.json",
+      "allow/first-g20/rank2/theta8.json",
+      "allow/first-g20/rank2/thetaGeneric.json"
+    ],
+    "timing": "checkpoint",
+    "clear": [
+      "allow/first-g20/rank2/compact6.json",
+      "allow/first-g20/rank2/compact4.json",
+      "allow/first-g20/rank2/conservative.json",
+      "allow/first-g20/rank2/theta4.json",
+      "allow/first-g20/rank2/theta6.json",
+      "allow/first-g20/rank2/theta8.json",
+      "allow/first-g20/rank2/thetaGeneric.json"
+    ]
+  },
+  {
+    "stage": "perimeter8",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "lead/upper20.py",
+      "g20",
+      "first-g20",
+      "rank2",
+      "--compact",
+      "8",
+      "--direct-lobe",
+      "8"
+    ],
+    "record": "lead/upper20.log",
+    "seconds": 3488.11,
+    "rss": 3704733696,
+    "outputs": [
+      "allow/first-g20/rank2/compact6.json",
+      "allow/first-g20/extra8/compact8.json",
+      "allow/first-g20/extra8/inherited.json"
+    ],
+    "clear": [
+      "allow/first-g20/rank2/compact6.json",
+      "allow/first-g20/extra8"
+    ],
+    "compare": "theta"
+  },
+  {
+    "stage": "local-spec",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/driver.py",
+      "20",
+      "g20",
+      "special",
+      "special.json"
+    ],
+    "record": "methods/highrank/d20/spec-g20.log",
+    "seconds": 45.22,
+    "rss": 1077608448,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/special.json"
+    ]
+  },
+  {
+    "stage": "local-ctrl",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/driver.py",
+      "20",
+      "g20",
+      "groups",
+      "controls.jsonl",
+      "--controls",
+      "--spin",
+      "--cache",
+      "24"
+    ],
+    "record": "methods/highrank/d20/ctrl-g20.log",
+    "seconds": 524.09,
+    "rss": 3795025920,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/controls.jsonl"
+    ]
+  },
+  {
+    "stage": "local-low",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/driver.py",
+      "20",
+      "g20",
+      "pairs",
+      "low.jsonl",
+      "--low-only"
+    ],
+    "record": "methods/highrank/d20/low-g20.log",
+    "seconds": 219.66,
+    "rss": 1419476992,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/low.jsonl"
+    ]
+  },
+  {
+    "stage": "local-high",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/driver.py",
+      "20",
+      "g20",
+      "pairs",
+      "high.jsonl",
+      "--high-only"
+    ],
+    "record": "methods/highrank/d20/high-g20.log",
+    "seconds": 1247.54,
+    "rss": 2350727168,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/high.jsonl"
+    ]
+  },
+  {
+    "stage": "local-light",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/light.py",
+      "20",
+      "g20",
+      "light.jsonl",
+      "--spin",
+      "--cache",
+      "24"
+    ],
+    "record": "methods/highrank/d20/light-g20.log",
+    "seconds": 3052.78,
+    "rss": 1665548288,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/light.jsonl"
+    ]
+  },
+  {
+    "stage": "local-or",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/partial.py",
+      "20",
+      "g20",
+      "or.jsonl",
+      "--compare",
+      "--seconds",
+      "1150"
+    ],
+    "record": "methods/highrank/d20/or-g20.log",
+    "seconds": 555.26,
+    "rss": 996507648,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/or.jsonl"
+    ]
+  },
+  {
+    "stage": "local-top",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/partial.py",
+      "20",
+      "g20",
+      "top.jsonl",
+      "--mode",
+      "full",
+      "--ids",
+      "474,475,476,238,253,307,315,317,337,338,343",
+      "--seconds",
+      "1810"
+    ],
+    "record": "methods/highrank/d20/top-g20.log",
+    "seconds": 1045.74,
+    "rss": 1312178176,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/top.jsonl"
+    ]
+  },
+  {
+    "stage": "patch",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/patch_rows.py",
+      "g20",
+      "--measured",
+      "controls.jsonl",
+      "light.jsonl",
+      "top.jsonl",
+      "--partial",
+      "or.jsonl",
+      "--caps",
+      "caps44.npz",
+      "--out",
+      "patched.jsonl"
+    ],
+    "record": "methods/highrank/d20/patch-patched.log",
+    "seconds": 0.2,
+    "rss": 34521088,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/patched.jsonl"
+    ]
+  },
+  {
+    "stage": "pack",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/driver.py",
+      "20",
+      "g20",
+      "pack",
+      "patched",
+      "patched.jsonl",
+      "low.jsonl",
+      "high.jsonl",
+      "--ordinary",
+      "caps44.npz"
+    ],
+    "record": "methods/highrank/d20/pack-patched.log",
+    "seconds": 9.4,
+    "rss": 191234048,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "methods/highrank/d20/runs/d20/g20/patched/modified-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/modified-meta.json",
+      "methods/highrank/d20/runs/d20/g20/patched/plain-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/plain-meta.json"
+    ],
+    "clear": [
+      "methods/highrank/d20/runs/d20/g20/patched"
+    ]
+  },
+  {
+    "stage": "joint",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/joint20.py",
+      "20",
+      "g20",
+      "joint",
+      "--seconds",
+      "1050"
+    ],
+    "record": "methods/highrank/d20/joint-g20.log",
+    "seconds": 514.64,
+    "rss": 1218527232,
+    "outputs": [
+      "methods/highrank/d20/runs/d20/g20/joint.jsonl",
+      "methods/highrank/d20/runs/d20/g20/joint-signed.jsonl"
+    ]
+  },
+  {
+    "stage": "direct-24",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "small/higher/g20/run20.py",
+      "g20",
+      "--ids-file",
+      "small/higher/transfer-0-24.ids",
+      "--square-only"
+    ],
+    "record": "small/higher/g20/g24.log",
+    "seconds": 629.07,
+    "rss": 1152434176,
+    "outputs": [],
+    "compare": "direct"
+  },
+  {
+    "stage": "direct-1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "small/higher/atoms/fast.py",
+      "g20",
+      "--ids",
+      "39",
+      "--ranks",
+      "16",
+      "10",
+      "4",
+      "2",
+      "1",
+      "--square-only"
+    ],
+    "record": "small/higher/atoms/g16.log",
+    "seconds": 327.22,
+    "rss": 1027735552,
+    "outputs": [],
+    "compare": "direct"
+  },
+  {
+    "stage": "direct-13",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "small/higher/g20/run20.py",
+      "g20",
+      "--ids-file",
+      "small/higher/g20/selected60/batch1.ids",
+      "--square-only"
+    ],
+    "record": "small/higher/g20/more1.log",
+    "seconds": 362.95,
+    "rss": 1179516928,
+    "outputs": [],
+    "compare": "direct"
+  },
+  {
+    "stage": "merge25",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "small/higher/atoms/mixed.py",
+      "g20",
+      "small/higher/atoms/g16.log",
+      "small/higher/g20/g24.log",
+      "--save",
+      "small/higher/atoms/g25.json"
+    ],
+    "record": "small/higher/atoms/g25.log",
+    "seconds": 0.55,
+    "rss": 39469056,
+    "outputs": [
+      "small/higher/atoms/g25.json"
+    ]
+  },
+  {
+    "stage": "merge38",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "small/higher/atoms/mixed.py",
+      "g20",
+      "small/higher/atoms/g16.log",
+      "small/higher/g20/g24.log",
+      "small/higher/g20/more1.log",
+      "--save",
+      "small/higher/atoms/g38.json"
+    ],
+    "record": "small/higher/atoms/g38.log",
+    "seconds": 0.57,
+    "rss": 39845888,
+    "outputs": [
+      "small/higher/atoms/g38.json"
+    ]
+  },
+  {
+    "stage": "merge42",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/joint_check.py",
+      "joint",
+      "--log",
+      "methods/highrank/d20/joint-g20.log",
+      "--merge",
+      "small/higher/atoms/g38.json",
+      "--save",
+      "direct42"
+    ],
+    "record": "methods/highrank/d20/read-joint42.log",
+    "seconds": 0.05,
+    "rss": 25296896,
+    "outputs": [
+      "methods/highrank/d20/direct42.json"
+    ]
+  },
+  {
+    "stage": "gross-fin1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "g20/census.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "--check",
+      "--save",
+      "g20/fin1.json"
+    ],
+    "record": "g20/fin1.log",
+    "seconds": 48.89,
+    "rss": 251297792,
+    "outputs": [
+      "g20/fin1.json"
+    ]
+  },
+  {
+    "stage": "gross-short1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "g20/shortside.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "--save",
+      "g20/short1.json"
+    ],
+    "record": "g20/short1.log",
+    "seconds": 95.61,
+    "rss": 1649115136,
+    "outputs": [
+      "g20/short1.json"
+    ]
+  },
+  {
+    "stage": "gross-band1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "g20/band.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "--save",
+      "g20/band1.json"
+    ],
+    "record": "g20/band1.log",
+    "seconds": 11.95,
+    "rss": 458014720,
+    "outputs": [
+      "g20/band1.json"
+    ]
+  },
+  {
+    "stage": "gross-mark1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "g20/corrections.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "--tilt",
+      "1.009",
+      "--out",
+      "g20/mark1.json"
+    ],
+    "record": "g20/mark1.log",
+    "seconds": 1.98,
+    "rss": 147030016,
+    "outputs": [
+      "g20/mark1.json"
+    ]
+  },
+  {
+    "stage": "gross-row1",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "g20/rowprice.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "--save",
+      "g20/row1.json"
+    ],
+    "record": "g20/row1.log",
+    "seconds": 1.56,
+    "rss": 128385024,
+    "outputs": [
+      "g20/row1.json"
+    ]
+  },
+  {
+    "stage": "gross-wide",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "g20/wide.py",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "--width",
+      "7",
+      "--tilt",
+      "1.009",
+      "--lr",
+      "7550",
+      "9300",
+      "--term",
+      "6",
+      "7",
+      "--open",
+      "6",
+      "8",
+      "9",
+      "10",
+      "11",
+      "--budget",
+      ".0035",
+      "--iterations",
+      "7",
+      "--corrections",
+      "--first",
+      "16",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "--mark",
+      "33"
+    ],
+    "record": "g20/wide1.log",
+    "seconds": 195.84,
+    "rss": 1433026560,
+    "outputs": [],
+    "compare": "wide"
+  },
+  {
+    "stage": "end-0",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "shift/endprice.py",
+      "g20",
+      "0",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "--save",
+      "shift/g20-end1-0.json"
+    ],
+    "record": "shift/g20-end1-0.log",
+    "seconds": 79.44,
+    "rss": 1465024512,
+    "outputs": [
+      "shift/g20-end1-0.json"
+    ]
+  },
+  {
+    "stage": "end-1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "shift/endprice.py",
+      "g20",
+      "1",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "--save",
+      "shift/g20-end1-1.json"
+    ],
+    "record": "shift/g20-end1-1.log",
+    "seconds": 80.25,
+    "rss": 1586184192,
+    "outputs": [
+      "shift/g20-end1-1.json"
+    ]
+  },
+  {
+    "stage": "end-merge",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "shift/endmerge.py",
+      "g20",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json",
+      "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json",
+      "shift/g20-end1-0.json",
+      "shift/g20-end1-1.json",
+      "--save",
+      "shift/g20-end1/both.json"
+    ],
+    "record": "shift/g20-end1-both.log",
+    "seconds": 0.06,
+    "rss": 24281088,
+    "outputs": [
+      "shift/g20-end1/both.json",
+      "shift/g20-end1/logged-sum.json"
+    ],
+    "clear": [
+      "shift/g20-end1"
+    ]
+  },
+  {
+    "stage": "cuts",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/cuts20.py",
+      "g20",
+      "patched",
+      "--limit",
+      "17",
+      "--baseline",
+      "g20/fin1.json",
+      "--save",
+      "finite-cuts17"
+    ],
+    "record": "methods/highrank/d20/cuts-g17.log",
+    "seconds": 162.88,
+    "rss": 262176768,
+    "outputs": [
+      "methods/highrank/d20/finite-cuts17.json"
+    ]
+  },
+  {
+    "stage": "gross",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "g20/close2.py",
+      "--folder",
+      "d20/runs/d20/g20/patched",
+      "--short",
+      "shift/g20-end1/both",
+      "--direct",
+      "higher/atoms/direct42.json",
+      "--finite",
+      "methods/highrank/d20/finite-cuts17",
+      "--check",
+      "--reprice",
+      "--save",
+      "g20/best6.json"
+    ],
+    "record": "g20/best6.log",
+    "seconds": 1.13,
+    "rss": 75612160,
+    "outputs": [
+      "g20/best6.json"
+    ]
+  },
+  {
+    "stage": "basic",
+    "python": "legacy",
+    "argv": [
+      "-Bu",
+      "g20/second.py",
+      "g20/best6.json",
+      "--save",
+      "g20/rbest6.json"
+    ],
+    "record": "g20/rbest6.log",
+    "seconds": 0.05,
+    "rss": 15843328,
+    "outputs": [
+      "g20/rbest6.json"
+    ]
+  },
+  {
+    "stage": "interior",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review2/interior.py",
+      "g20/best6.json",
+      "--save",
+      "g20/ibest6.json"
+    ],
+    "record": "g20/ibest6.log",
+    "seconds": 0.12,
+    "rss": 25853952,
+    "outputs": [
+      "g20/ibest6.json"
+    ]
+  },
+  {
+    "stage": "dimer",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "slope/diagonal.py",
+      "g20"
+    ],
+    "record": "slope/g20diag.log",
+    "seconds": 58.14,
+    "rss": 636502016,
+    "outputs": [],
+    "compare": "dimer"
+  },
+  {
+    "stage": "dimer-finite",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "slope/branching.py",
+      "g20",
+      "finite",
+      "--out",
+      "slope/g20finite.json"
+    ],
+    "record": "slope/g20finite.log",
+    "seconds": 60.84,
+    "rss": 247250944,
+    "outputs": [
+      "slope/g20finite.json"
+    ]
+  },
+  {
+    "stage": "dimer-narrow",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "slope/branching.py",
+      "g20",
+      "narrow",
+      "--out",
+      "slope/g20narrow.json"
+    ],
+    "record": "slope/g20narrow.log",
+    "seconds": 51.07,
+    "rss": 1224802304,
+    "outputs": [
+      "slope/g20narrow.json"
+    ]
+  },
+  {
+    "stage": "dimer-sum",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "slope/collect.py",
+      "g20"
+    ],
+    "record": "slope/g20collect.log",
+    "seconds": 0.38,
+    "rss": 29425664,
+    "outputs": [],
+    "compare": "sum"
+  },
+  {
+    "stage": "square-slope",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review2/endpoint.py",
+      "g20/best6.json",
+      "g20/ibest6.json",
+      "--save",
+      "g20/tbest6.json"
+    ],
+    "record": "g20/tbest6.log",
+    "seconds": 0.24,
+    "rss": 25608192,
+    "outputs": [
+      "g20/tbest6.json"
+    ]
+  },
+  {
+    "stage": "affine",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review2/affine.py",
+      "g20/best6.json",
+      "g20/ibest6.json",
+      "--save",
+      "g20/dbest6.json"
+    ],
+    "record": "g20/dbest6.log",
+    "seconds": 0.1,
+    "rss": 25477120,
+    "outputs": [
+      "g20/dbest6.json"
+    ]
+  },
+  {
+    "stage": "radial",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/build.py"
+    ],
+    "record": "tailgain/build.log",
+    "seconds": 123.21,
+    "rss": 961544192,
+    "outputs": [
+      "tailgain/blocks.npz",
+      "tailgain/blocks.sha256"
+    ]
+  },
+  {
+    "stage": "bowtie-theta",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/price.py"
+    ],
+    "record": "tailgain/price.log",
+    "seconds": 48.02,
+    "rss": 630046720,
+    "outputs": [
+      "tailgain/bowtie.json",
+      "tailgain/new.json"
+    ]
+  },
+  {
+    "stage": "lobes",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/lobes.py"
+    ],
+    "record": "tailgain/lobes-full.log",
+    "seconds": 89.91,
+    "rss": 940589056,
+    "outputs": [
+      "tailgain/lobes/012.json",
+      "tailgain/lobes/013.json",
+      "tailgain/lobes/021.json",
+      "tailgain/lobes/023.json",
+      "tailgain/lobes/031.json",
+      "tailgain/lobes/032.json",
+      "tailgain/lobes/120.json",
+      "tailgain/lobes/123.json",
+      "tailgain/lobes/130.json",
+      "tailgain/lobes/132.json",
+      "tailgain/lobes/230.json",
+      "tailgain/lobes/231.json",
+      "tailgain/lobes/bridge.json"
+    ],
+    "clear": [
+      "tailgain/lobes"
+    ]
+  },
+  {
+    "stage": "dumbbell",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/ledger.py"
+    ],
+    "record": "tailgain/account.log",
+    "seconds": 4.97,
+    "rss": 168165376,
+    "outputs": [
+      "tailgain/dumbbell.json"
+    ]
+  },
+  {
+    "stage": "tail-delta",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/delta.py",
+      "--write"
+    ],
+    "record": "tailgain/delta.log",
+    "seconds": 1.14,
+    "rss": 96780288,
+    "outputs": [
+      "tailgain/delta.json"
+    ]
+  },
+  {
+    "stage": "tail-sum",
+    "python": "legacy",
+    "argv": [
+      "-W",
+      "ignore",
+      "-Bu",
+      "tailgain/three.py",
+      "--write"
+    ],
+    "record": "tailgain/three-final.log",
+    "seconds": 13.99,
+    "rss": 152813568,
+    "outputs": [
+      "tailgain/three.json"
+    ]
+  },
+  {
+    "stage": "cap-common5",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/ends.py",
+      "0",
+      "5",
+      "--control",
+      "--save",
+      "polar/common5.json"
+    ],
+    "record": "polar/common5.log",
+    "seconds": 25.7,
+    "rss": 793509888,
+    "outputs": [
+      "polar/common5.json"
+    ]
+  },
+  {
+    "stage": "cap-oldgap",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "0",
+      "control",
+      "--save",
+      "polar/oldgap.json"
+    ],
+    "record": "polar/oldgap.log",
+    "seconds": 13.5,
+    "rss": 516882432,
+    "outputs": [
+      "polar/oldgap.json"
+    ]
+  },
+  {
+    "stage": "cap-distinct0",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/ends.py",
+      "0",
+      "6",
+      "5",
+      "--save",
+      "polar/distinct0.json"
+    ],
+    "record": "polar/distinct0.log",
+    "seconds": 50.71,
+    "rss": 1677393920,
+    "outputs": [
+      "polar/distinct0.json"
+    ]
+  },
+  {
+    "stage": "cap-distinct1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/ends.py",
+      "1",
+      "6",
+      "5",
+      "--save",
+      "polar/distinct1.json"
+    ],
+    "record": "polar/distinct1.log",
+    "seconds": 48.69,
+    "rss": 1701642240,
+    "outputs": [
+      "polar/distinct1.json"
+    ]
+  },
+  {
+    "stage": "cap-sev",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "0",
+      "seven",
+      "--save",
+      "polar/sev.json"
+    ],
+    "record": "polar/sev.log",
+    "seconds": 46.95,
+    "rss": 1136672768,
+    "outputs": [
+      "polar/sev.json"
+    ]
+  },
+  {
+    "stage": "cap-sevy",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "1",
+      "seven",
+      "--save",
+      "polar/sevy.json"
+    ],
+    "record": "polar/sevy.log",
+    "seconds": 49.51,
+    "rss": 1086406656,
+    "outputs": [
+      "polar/sevy.json"
+    ]
+  },
+  {
+    "stage": "cap-eight-0",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "0",
+      "eight",
+      "--save",
+      "polar/eight-0.json"
+    ],
+    "record": "polar/eight-0.log",
+    "seconds": 57.79,
+    "rss": 1910489088,
+    "outputs": [
+      "polar/eight-0.json"
+    ]
+  },
+  {
+    "stage": "cap-eight-1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "1",
+      "eight",
+      "--save",
+      "polar/eight-1.json"
+    ],
+    "record": "polar/eight-1.log",
+    "seconds": 58.65,
+    "rss": 1818034176,
+    "outputs": [
+      "polar/eight-1.json"
+    ]
+  },
+  {
+    "stage": "cap-g9to15-0",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "0",
+      "nine",
+      "ten",
+      "twelve",
+      "fifteen",
+      "--save",
+      "polar/g9to15-0.json"
+    ],
+    "record": "polar/g9to15-0.log",
+    "seconds": 56.96,
+    "rss": 1348075520,
+    "outputs": [
+      "polar/g9to15-0.json"
+    ]
+  },
+  {
+    "stage": "cap-g9to15-1",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "polar/gaps.py",
+      "1",
+      "nine",
+      "ten",
+      "twelve",
+      "fifteen",
+      "--save",
+      "polar/g9to15-1.json"
+    ],
+    "record": "polar/g9to15-1.log",
+    "seconds": 56.28,
+    "rss": 1403158528,
+    "outputs": [
+      "polar/g9to15-1.json"
+    ]
+  },
+  {
+    "stage": "weighted-band",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "geometric/sides.py",
+      "X",
+      "16",
+      "22",
+      "1100",
+      "16",
+      "--transfer"
+    ],
+    "record": "geometric/band16.log",
+    "seconds": 19.88,
+    "rss": 606453760,
+    "outputs": [],
+    "compare": "band"
+  },
+  {
+    "stage": "weighted-wide",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "geometric/widescan.py",
+      "1800"
+    ],
+    "record": "geometric/w1800.log",
+    "seconds": 96.37,
+    "rss": 1316421632,
+    "outputs": [],
+    "compare": "wide"
+  },
+  {
+    "stage": "verify-band",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "geometric/replay.py",
+      "band"
+    ],
+    "record": "geometric/reband.log",
+    "seconds": 14.7,
+    "rss": 732381184,
+    "outputs": [],
+    "compare": "replay"
+  },
+  {
+    "stage": "verify-wide",
+    "python": "current",
+    "argv": [
+      "-W",
+      "error::RuntimeWarning",
+      "-Bu",
+      "geometric/replay.py",
+      "wide"
+    ],
+    "record": "geometric/rewide.log",
+    "seconds": 64.32,
+    "rss": 1090764800,
+    "outputs": [],
+    "compare": "replay"
+  },
+  {
+    "stage": "finite",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/cfinal.py",
+      "g20",
+      "patched",
+      "--limit",
+      "17",
+      "--baseline",
+      "methods/highrank/d20/finite-cuts17.json",
+      "--save",
+      "cfinal1"
+    ],
+    "record": "methods/highrank/d20/cfinal1-run.log",
+    "seconds": 125.15,
+    "rss": 251052032,
+    "outputs": [
+      "methods/highrank/d20/cfinal1.json"
+    ]
+  },
+  {
+    "stage": "chain-probe",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/frontier/probe.py"
+    ],
+    "record": "methods/highrank/d20/frontier/probe.log",
+    "seconds": 3.54,
+    "rss": 147128320,
+    "outputs": [
+      "methods/highrank/d20/frontier/probe14.npz"
+    ]
+  },
+  {
+    "stage": "chain-price",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/frontier/price.py",
+      "20",
+      "g20",
+      "6",
+      "chain6.jsonl"
+    ],
+    "record": "methods/highrank/d20/frontier/price.log",
+    "seconds": 41.23,
+    "rss": 1076428800,
+    "outputs": [
+      "methods/highrank/d20/frontier/chain6.jsonl"
+    ]
+  },
+  {
+    "stage": "chain-large",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/frontier/eval.py",
+      "--mode",
+      "twirl",
+      "--limit",
+      "17",
+      "--save",
+      "full17.json"
+    ],
+    "record": "methods/highrank/d20/frontier/full17.log",
+    "seconds": 153.21,
+    "rss": 235831296,
+    "outputs": [
+      "methods/highrank/d20/frontier/full17.json"
+    ]
+  },
+  {
+    "stage": "chain-small",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "methods/highrank/d20/frontier/short.py",
+      "paths"
+    ],
+    "record": "methods/highrank/d20/frontier/short-paths.log",
+    "seconds": 2.04,
+    "rss": 57999360,
+    "outputs": [
+      "methods/highrank/d20/frontier/short-paths.json"
+    ]
+  },
+  {
+    "stage": "six",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review3/score.py",
+      "--save",
+      "review3/pre6.json"
+    ],
+    "record": "review3/pre6.log",
+    "seconds": 0.23,
+    "rss": 28557312,
+    "outputs": [
+      "review3/pre6.json"
+    ]
+  },
+  {
+    "stage": "eight",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review3/score.py",
+      "--eight",
+      "--save",
+      "review3/full8.json"
+    ],
+    "record": "review3/full8.log",
+    "seconds": 0.21,
+    "rss": 30048256,
+    "outputs": [
+      "review3/full8.json"
+    ]
+  },
+  {
+    "stage": "final",
+    "python": "current",
+    "argv": [
+      "-Bu",
+      "review3/pathscore.py",
+      "--save"
+    ],
+    "record": "review3/combined.log",
+    "seconds": 0.31,
+    "rss": 30474240,
+    "outputs": [
+      "review3/paths.json"
+    ]
+  }
+]

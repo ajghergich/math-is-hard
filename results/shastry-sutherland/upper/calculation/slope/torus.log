@@ -1,0 +1,11 @@
+recorded computation
+worker python3.9 -Bu ./slope/torus.py 
+periodic order 4, sectors tested 12870 rows, orbit count 58
+square bond energy per spin >= -701781/1000000 rejected uniform and -0.7
+at 339/500 D < 50403759/500000000 0.100807518
+at 3389/5000 D < 503335809/5000000000 0.1006671618
+        0.29 real         0.21 user         0.02 sys
+            13615104  maximum resident set size
+             9208216  peak memory footprint
+exit 0
+recorded computation

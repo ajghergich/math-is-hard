@@ -1,0 +1,168 @@
+recorded computation
+worker python3.9 -Bu ./ordinary/d20/worker20.py g20 side1 --sweep 0 
+time 0.857 rss 48594944 worker source 22c54d535b7091a051e825d045c4ac45bb0bfe20729c606a5b4b4194ec51f2e0 side1 0
+time 5.726 rss 150962176 checked state 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 coupling 3389/5000 tau 5.960464555214439e-08 repair distance squared 6.992555248300822e-17
+./ordinary/d20/gauge20.py:54: RuntimeWarning: divide by zero encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:54: RuntimeWarning: overflow encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:54: RuntimeWarning: invalid value encountered in matmul
+  assert np.array_equal(P@x@P.T,x)
+./ordinary/d20/gauge20.py:57: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:57: RuntimeWarning: overflow encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:57: RuntimeWarning: invalid value encountered in matmul
+  assert norm(a)<18 and norm(b)<18 and norm(a.T@b-np.eye(n))<2.e-13
+./ordinary/d20/gauge20.py:59: RuntimeWarning: divide by zero encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:59: RuntimeWarning: overflow encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:59: RuntimeWarning: invalid value encountered in matmul
+  for m in range(-j,j+1):W+=C[j,m]@z@C[j,m].T
+./ordinary/d20/gauge20.py:61: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+./ordinary/d20/gauge20.py:61: RuntimeWarning: overflow encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+./ordinary/d20/gauge20.py:61: RuntimeWarning: invalid value encountered in matmul
+  assert norm(W[:2].transpose(0,2,1)@W[2:]-np.eye(q))<5.e-12
+time 18.786 rss 175964160 exact center errors in 1e-18 units [2517, 2452, 6430, 6551] operator limit 250 /100
+time 18.793 rss 175964160 checked gauge 06a81b0bf00f26bc08617c280fea88727a398ece8f18bc4642335af7c8baa3e6 21c0c4b590bd4071a1f1d9265d6db02775d05e9c7cf559ec1a55c910ee682e4b
+./ordinary/d20/angular20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/block20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/block20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/block20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m,s]=(np.vstack([self.rot[x]@b.U[i,m][b.col[m][x[0]]] for x in box])
+./ordinary/d20/angular20.py:98: RuntimeWarning: divide by zero encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: overflow encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: invalid value encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:20: RuntimeWarning: divide by zero encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: overflow encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: invalid value encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:19: RuntimeWarning: divide by zero encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: overflow encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: invalid value encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:21: RuntimeWarning: divide by zero encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: overflow encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: invalid value encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+time 19.455 rss 347013120 signed setup {(0, 1): 17, (0, -1): 9, (1, 1): 22, (1, -1): 27, (2, 1): 18, (2, -1): 13, (3, 1): 4, (3, -1): 5, (4, 1): 1} masses {3: 0.6011570626734183, 5: 0.6100130934220499, 6: 0.6806154847230634, 7: 0.9710233355093273, 9: 0.6006207187372186, 10: 0.6079996190077417, 11: 0.9369347417827509, 12: 0.6807776545385622, 13: 0.9736671838395957, 14: 1.0093322643799136}
+time 27.538 rss 1405386752 angular signs 1 0 45697600
+time 47.981 rss 1412136960 angular signs 1 1 232352160
+time 52.043 rss 1412136960 angular signs 1 2 276607876
+time 52.215 rss 1412136960 angular signs 1 3 277818408
+time 52.217 rss 1412136960 angular signs 1 4 277822224
+time 52.340 rss 1412136960 angular sign complete 1 {0: 2118, 1: 4758, 2: 4852, 3: 3063, 4: 1377, 5: 404, 6: 86, 7: 9, 8: 1} full mass 1.539712049703322
+./ordinary/d20/contact20.py:129: RuntimeWarning: divide by zero encountered in matmul
+  G.setdefault(s,{})[J]=X.T@X if side else X@X.T
+./ordinary/d20/contact20.py:129: RuntimeWarning: overflow encountered in matmul
+  G.setdefault(s,{})[J]=X.T@X if side else X@X.T
+./ordinary/d20/contact20.py:129: RuntimeWarning: invalid value encountered in matmul
+  G.setdefault(s,{})[J]=X.T@X if side else X@X.T
+time 54.085 rss 1412136960 side Gram 1 1
+time 65.533 rss 1487355904 angular signs -1 0 44836416
+time 83.213 rss 1487355904 angular signs -1 1 230010192
+time 88.232 rss 1487355904 angular signs -1 2 272817504
+time 88.525 rss 1487355904 angular signs -1 3 273968704
+time 88.525 rss 1487355904 angular signs -1 4 273968704
+time 88.862 rss 1487355904 angular sign complete -1 {0: 2002, 1: 4848, 2: 4762, 3: 3104, 4: 1336, 5: 414, 6: 76, 7: 10, 8: 0} full mass 1.4770708674804254
+time 91.410 rss 1487355904 side Gram 1 -1
+./ordinary/d17/contacts17.py:97: RuntimeWarning: divide by zero encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: overflow encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: invalid value encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+time 93.659 rss 1487355904 paired both signs 0 1
+./ordinary/d20/contact20.py:76: RuntimeWarning: divide by zero encountered in matmul
+  S=P@Q.T
+./ordinary/d20/contact20.py:76: RuntimeWarning: overflow encountered in matmul
+  S=P@Q.T
+./ordinary/d20/contact20.py:76: RuntimeWarning: invalid value encountered in matmul
+  S=P@Q.T
+./ordinary/d20/contact20.py:148: RuntimeWarning: divide by zero encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d20/contact20.py:148: RuntimeWarning: overflow encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d20/contact20.py:148: RuntimeWarning: invalid value encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: divide by zero encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: overflow encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: invalid value encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:138: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:139: RuntimeWarning: divide by zero encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: overflow encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: invalid value encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:105: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: overflow encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: invalid value encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:108: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:109: RuntimeWarning: divide by zero encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: overflow encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: invalid value encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:110: RuntimeWarning: divide by zero encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: overflow encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: invalid value encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:117: RuntimeWarning: divide by zero encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: overflow encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: invalid value encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+time 107.921 rss 1487355904 dense bound 0 1 (0, 15, 7) 0.02730076864597858
+time 129.359 rss 1487355904 dense bound 0 1 (0, 15, 11) 0.0258641812865862
+time 146.228 rss 1487355904 dense bound 0 1 (1, 15, 7) 0.026853319489109698
+time 160.950 rss 1487355904 dense bound 0 1 (1, 15, 11) 0.02483896109470624
+time 160.974 rss 1487355904 price side1 0 0.15.11 0.0258641812865862
+time 160.975 rss 1487355904 price side1 0 0.15.7 0.02730076864597858
+time 160.975 rss 1487355904 price side1 0 1.15.11 0.02483896109470624
+time 160.976 rss 1487355904 price side1 0 1.15.7 0.026853319489109698
+time 160.977 rss 1487355904 PASS piece side1 0 4 rejected reduced and missing side1-0.npz 5cf43920506813831160c6cec59ec102c39b98daa802db05b88273f2327807e7
+      161.88 real        76.04 user        16.95 sys
+          1487355904  maximum resident set size
+          2519763320  peak memory footprint
+exit 0
+recorded computation

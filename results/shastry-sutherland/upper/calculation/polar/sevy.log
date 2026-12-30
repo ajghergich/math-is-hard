@@ -1,0 +1,27 @@
+recorded computation
+worker python3.14 -Bu ./polar/gaps.py 1 seven --save ./polar/sevy.json 
+PASS toy switches, horizontal crossing, spanning group and prescribed terminal
+PASS source cancellation, both exits, shared pair link, clipping and empty word links
+source change 3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03 1 False
+end price g20 b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc 1 fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9 841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c
+polar inputs 1 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 edf962183ce7150cff7d5f7d5f897baf0d92de78dab4cd17e2cb9374823f4418
+gap code eb39bf3c415b4b0528b8d4f6aba33bd52b243c17601fde5b891631b6039b913f b6326064ab80f7ab018e594ee65b72aebbc9075b82f145f4c921ffdd6d9dd97a fe4dfd86790389089a6b1f1c0de617b525db17dc5b140cdc784141e509df0d08 1 False
+replaced constants 0.11699047212827067 0.11977200531827394 0.20613814200178202 dyadic log -25358 source 5282aed466757ac4964b9580bd8c7d2415a9bbfb65ebefaaae176f58781f910e elapsed 0.056 peak 47513600
+gap states 7 512 22750 elapsed 1.638 peak 286949376
+finite gap 7 9 7 24 [[0.00084365 0.00149581]
+ [0.00298285 0.00622618]
+ [0.00845129 0.02005613]
+ [0.0151714  0.04246963]
+ [0.02783987 0.08650129]
+ [0.04315776 0.14846497]] elapsed 1.706 peak 286949376
+record width7-7-end9-stop24 18 1969/20000 15261/50000 0.09845 0.30522
+gap states 7 512 22750 elapsed 49.301 peak 1074921472
+gap passes 7 11 elapsed 49.317 peak 1075167232
+gap bill 7 12 7 0 [0.40409785 1.80210211] elapsed 49.338 peak 1075167232
+record width7-7-end12-stop0 24 40411/100000 180213/100000 0.40411 1.80213
+saved a7ea70d11e0291d654b316150668096d12463c8eceb1fc342b658973644b77bb
+       49.51 real        45.29 user         1.07 sys
+          1086406656  maximum resident set size
+          1444529856  peak memory footprint
+exit 0
+recorded computation

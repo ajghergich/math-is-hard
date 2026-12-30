@@ -1,0 +1,24 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/reader.py 20 g20 --folder patched --caps caps44.npz --groups patched.jsonl --pairs low.jsonl high.jsonl 
+case g20 01110210 3389/5000 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780
+caps caps44.npz cb8bdd2a8790eab292333ad8438110ad1a6a9ac943d49173158e16ebf3d431b7
+centers [-0.20613608046142995, -0.20613608021652124] [-0.20608711196951604, -0.20608711172462976] local a49ddc504af21f9a1eca5085700447bf33882348f13497ae90af4e39a2a7aab6
+patched.jsonl a41a4c96db1ffc9f56447fc24baf9f7f78d4c457c72f244c403bb508b3986009
+low.jsonl 8d84258e9ff19d2790c71e159f787525ad1b458168acf1679ea7c1849720fa53
+high.jsonl bf25bef97ae147f979620df15031d0d5bda82ef0c8c53ee4a60c00aa98c613bd
+matched all 24 group controls including ports
+pairs with strict improvements among 44 large pairs 44
+plain 7585c24ccf3f38ab7cde55619e40f03e180dfbf3343a8b1d125c0fefdee81e67 Counter({'lower': 1004, 'closed': 48, 'zero': 36})
+modified 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc Counter({'lower': 1004, 'closed': 48, 'zero': 36})
+minimum 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc Counter({'lower': 1004, 'closed': 48, 'zero': 36})
+rejected changed PAIR
+rejected changed PORT
+rejected changed GROUP
+rejected changed J
+rejected changed CENTER
+PASS ordinary rounding, contact labels, all prices and exposure geometry
+        0.13 real         0.10 user         0.02 sys
+            36962304  maximum resident set size
+             1491256  peak memory footprint
+exit 0
+recorded computation

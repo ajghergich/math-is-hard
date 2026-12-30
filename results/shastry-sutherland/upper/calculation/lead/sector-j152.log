@@ -1,0 +1,34 @@
+recorded computation
+worker env PYTHONWARNINGS=ignore python3.9 -Bu ./lead/magtest.py j15 
+specialization calculation/allow/check.py c46f774672a8580dba96c82a1b77a30bf3b7ae84b326264e6a6f5a07ea6f72b4 f808deb062a9e5622dd0e91edd497de970c1bea21f3eb3f40f02ef9478957345
+specialization calculation/allow/memo.py a5c91b2f78f360e42c7bf35fc4cb90a9a998831967ca57f414c4059f38a7ae26 fefa2304a08e3812c46c5890bf36822d85717bf86c118e47c693feb9283dcf93
+specialization test6785/repair/lp3-review-delta/exact_tensor.py 220b2a7c774533ddfd8b834d077f85a4ac7f558ff827f355457854de2bee052c bf4f5c62f5de3abeff6a613ebf9d21d84ec0d95db99330f4d1255656bf7633ec
+specialization test6785/repair/lp3-review-delta/certified_cycles.py d58719b9504a883775577bd1549f99aaa2b5ae4a3b40c863e449409f754d263c d2f1ae6ac32c199fe0c12a18b635441ef40f885f284901282858d74a5d9a5695
+specialization calculation/allow/joint.py 7751576aa4387bbaba5378ccaea02d1b6db863ce880dce819e16ded8196c8eac a52d16f828b7850661e999902f5962d662397366c280bc2f5dc0be68d655bf9d
+specialization group6785/two/common.py b10d2c2436af27779cc689940ae1127f006058cc73104c40c4e74d67031a501e 2dbe6c5b095255b3d851e389288681d64945ac2d3daa4e376054e134c75fa8b1
+specialization group6785/two/theta_compact.py 618dc2ca52328fdeaa7fd1fd8c47bd78ab354b03afbfcc75e2b42dcd4755561d 963ddf9e3bc119cb058e76eceb56396ce564901e375776e71866bfb28f831757
+specialization group6785/two/theta_generic.py 382d8f46c4628e40b3d6a85b85e3cce0aa908a748e23e0f9cb4fb0176c149d62 766c6d0a84221b20482172bb087ef0c945a27e977739e4db4b904216882b4f23
+specialization group6785/two/dumbbells.py 97491504e8893f95227b19e16ecfd382d247c77bae2c742fd8d8728324ba8706 f68d157a28c2b99e45928d2ae4bc84f097fb7a72d9ebe5ad52a295e086cad09f
+specialization test6785/theta/certify_sparse.py 99c34754361265160c5f4ead27c6d28ff9ae43d5ed43ae5cb71f8aef55312096 5f8851214457fcae420e85b5062a54dd0f5044315a1d94a94c726ace2742737a
+load edited module check
+load edited module joint
+load edited module exact_tensor
+load edited module certified_cycles
+load edited module common
+load edited module certify_sparse
+{"stage": "exact positive local state", "source_sha256": "06b2e5ac4419c106987ee5ce51e1a97b79a87a961bca62559307040dfa36a5c6", "a": "16777215/16777216", "tau": 5.960464190681133e-08, "pre_repair_norm": 1.0000000000000029, "min_s": 0.005019471477441219, "rounded_ket_frob_distance_upper": 5.725530451819708e-15, "gershgorin_lower": [1.3502295117014683e-12, 1.3495607797508537e-12, 1.3454162150942278e-12, 1.3464460324012065e-12], "onsite_exact": "-30300106158254322743301005978173559437822509/27875931498163278926919647840810451882475520", "onsite_interval": [-1.0869630010480826, -1.0869630010480822]}
+load edited module theta_generic
+load edited module theta_compact
+None residual 5.957479801476734e-136 direct 1.5361727115547805e-10 sector 1.7184922495171945e-10 seconds 9.466897709
+1 residual 5.957479801476734e-136 direct 3.246271022940738e-13 sector 7.303379632891209e-13 seconds 10.330538959
+local residual 5.957479801476734e-136 direct 1.7042261515470581e-09 sector 9.347099160557062e-09 seconds 13.302956709
+rotated residual 5.957479801476734e-136 direct 1.7261035439827964e-09 sector 9.368976552885215e-09 seconds 13.553411666999999
+free leg residual 5.957479801476734e-136 direct 1.0928833163933357e-10 sector 1.0929374130988168e-10 seconds 14.014841792
+bounded trivalent kernel 15 (16, 56, 81, 56, 16)
+adjacent residual 5.957479801476734e-136 direct 1.4214753393920548e-09 sector 1.4279561931916062e-09 seconds 22.207865917
+PASS j15 22.208028917
+       22.49 real        12.14 user         1.41 sys
+          1223491584  maximum resident set size
+          1535805120  peak memory footprint
+exit 0
+recorded computation

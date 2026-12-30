@@ -1,0 +1,14 @@
+recorded computation
+worker python3.14 -Bu ./polar/rotation_check.py 
+PASS toy switches, horizontal crossing, spanning group and prescribed terminal
+PASS source cancellation, both exits, shared pair link, clipping and empty word links
+source change 3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03 0 False
+end price g20 b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc 0 fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9 841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c
+polar inputs 0 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 edf962183ce7150cff7d5f7d5f897baf0d92de78dab4cd17e2cb9374823f4418
+PASS all group, pair, port and contact maps 489 98 1088 147968
+PASS insertion channels in all 942 terminal paths
+        0.18 real         0.09 user         0.03 sys
+            62308352  maximum resident set size
+            50692600  peak memory footprint
+exit 0
+recorded computation

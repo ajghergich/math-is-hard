@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu ./review2/balance.py ./g20/best6.json ./g20/rbest6.json 
+infinite continuation contraction and energy 0.03708840612646516 16.921832542123937
+unrefined 42 direct 3112.1997301357355 1579.9841299751624 53.07642471350656
+gross endpoint 677783/1000000 0.677783
+room per cell 117.61576165303003 endpoint 677761/1000000 0.677761 slack per spin 0.6326999976834187
+        0.05 real         0.04 user         0.00 sys
+            25624576  maximum resident set size
+            16466304  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,126 @@
+{
+  "parent": "311b41c819bc053ef3e3df3c55f2f7b8e83f0227d631f6850c96b85f48a6f50a",
+  "state": "25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780",
+  "prior_floor": "12762247823/100000000",
+  "lower_gains": {
+    "bowtieLong": "586303093/50000000",
+    "dumbbell": "650591163/25000000",
+    "thetaGeneric": "1364057847/50000000",
+    "theta8": "2230594507/100000000",
+    "widths2to6": "355289213/12500000",
+    "widths7to15": "5279942417/100000000",
+    "band16..22": "2243588499/100000000",
+    "width23+": "1186286281/100000000",
+    "finite_and_signed": "44071617/3125000",
+    "small_paths": "188874241/25000000",
+    "medium_paths": "934524863/25000000"
+  },
+  "cases": {
+    "without_eight": {
+      "keys": [
+        "band16..22",
+        "bowtieLong",
+        "dumbbell",
+        "finite_and_signed",
+        "medium_paths",
+        "small_paths",
+        "thetaGeneric",
+        "width23+",
+        "widths2to6",
+        "widths7to15"
+      ],
+      "g": "3389/5000",
+      "D": "7/625",
+      "millionths": "4590169177/12500000",
+      "threshold": "13088318000000/19314590169177",
+      "endpoint": "677639/1000000",
+      "spin_slack": "1567650933103/33890000000000"
+    },
+    "without_small_paths": {
+      "keys": [
+        "band16..22",
+        "bowtieLong",
+        "dumbbell",
+        "finite_and_signed",
+        "medium_paths",
+        "theta8",
+        "thetaGeneric",
+        "width23+",
+        "widths2to6",
+        "widths7to15"
+      ],
+      "g": "3389/5000",
+      "D": "7/625",
+      "millionths": "38196450959/100000000",
+      "threshold": "104706544000000/154518196450959",
+      "endpoint": "677633/1000000",
+      "spin_slack": "85015652700047/271120000000000"
+    },
+    "without_lobes": {
+      "keys": [
+        "band16..22",
+        "bowtieLong",
+        "finite_and_signed",
+        "medium_paths",
+        "small_paths",
+        "theta8",
+        "thetaGeneric",
+        "width23+",
+        "widths2to6",
+        "widths7to15"
+      ],
+      "g": "3389/5000",
+      "D": "7/625",
+      "millionths": "36349583271/100000000",
+      "threshold": "104706544000000/154516349583271",
+      "endpoint": "677641/1000000",
+      "spin_slack": "69647957343711/271120000000000"
+    },
+    "without_broad": {
+      "keys": [
+        "bowtieLong",
+        "dumbbell",
+        "finite_and_signed",
+        "medium_paths",
+        "small_paths",
+        "theta8",
+        "thetaGeneric",
+        "widths2to6",
+        "widths7to15"
+      ],
+      "g": "3389/5000",
+      "D": "7/625",
+      "millionths": "35522073143/100000000",
+      "threshold": "104706544000000/154515522073143",
+      "endpoint": "135529/200000",
+      "spin_slack": "25391050997647/54224000000000"
+    },
+    "all": {
+      "keys": [
+        "band16..22",
+        "bowtieLong",
+        "dumbbell",
+        "finite_and_signed",
+        "medium_paths",
+        "small_paths",
+        "theta8",
+        "thetaGeneric",
+        "width23+",
+        "widths2to6",
+        "widths7to15"
+      ],
+      "g": "3389/5000",
+      "D": "7/625",
+      "millionths": "38951947923/100000000",
+      "threshold": "104706544000000/154518951947923",
+      "endpoint": "67763/100000",
+      "spin_slack": "13340847106249/27112000000000"
+    }
+  },
+  "universal": {
+    "dimer": "1/8",
+    "threshold": "135560000000000/200038951947923",
+    "endpoint": "677669/1000000",
+    "spin_slack": "196527597031487/271120000000000"
+  }
+}

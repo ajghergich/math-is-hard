@@ -1,0 +1,15 @@
+recorded computation
+worker python3.14 -Bu ./review2/flags.py --clean 
+3.14.0 numpy 2.5.5 BLAS accelerate
+49 49 49 all five exact products pass {}
+116 116 116 all five exact products pass {}
+400 116 244 all five exact products pass {}
+512 49 128 all five exact products pass {}
+2048 40 64 all five exact products pass {}
+2300 116 12 all five exact products pass {}
+verified 30 results, rejected 30 altered results 606c87d0983c38d0903f0cb8237384b4a3e52002ece1f0fe9e9d25d21079df40
+        0.17 real         0.08 user         0.02 sys
+            52101120  maximum resident set size
+            39092728  peak memory footprint
+exit 0
+recorded computation

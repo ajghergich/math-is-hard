@@ -1,0 +1,22 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/frontier/recount.py 
+PASS case 304 damaged rows rejected 34
+PASS case 73 damaged rows rejected 34
+PASS case 51 damaged rows rejected 34
+PASS case 59 damaged rows rejected 34
+joint inputs 8984e2260d192267383fd492ffcc71494dd8db6ee926f1c76cef147e60899371 e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89 bb9f7ba31b44e9fd9241cae77f95008b7f593880c8ebb69fb67d9499e67b3970
+PASS overlay {'GROUP': 4, 'PORT': 8, 'PAIR': 0, 'J': 0, 'CENTER': 0} using raw derivative e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89
+measured path file 1f5fb93a08c9a7d33fcba3bea39e8231f3276fdb728afa5a4af55d6c49aed05d mode twirl length 6 rows 2252 elapsed 0.523 peak 57901056
+all 513 small keys and prices matched elapsed 0.653 peak 63062016
+all counts and both grid sums at width 2 matched; rows 4820 elapsed 1.297 peak 102662144
+all counts and both grid sums at width 3 matched; rows 228890 elapsed 25.745 peak 225148928
+all counts and both grid sums at width 4 matched; rows 1160202 elapsed 104.37 peak 279642112
+all counts and both grid sums at width 5 matched; rows 1852784 elapsed 151.255 peak 279642112
+all counts and both grid sums at width 6 matched; rows 1977230 elapsed 159.047 peak 279642112
+all counts and both grid sums at width 7 matched; rows 1986062 elapsed 160.674 peak 279642112
+PASS independent path enumeration and reverse-order replay through 17
+      160.82 real       154.76 user         1.59 sys
+           279642112  maximum resident set size
+           291308288  peak memory footprint
+exit 0
+recorded computation

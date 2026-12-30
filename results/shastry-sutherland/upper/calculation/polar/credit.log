@@ -1,0 +1,18 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/cfinal_credit.py best6 
+PASS original 38 dyadic rows, 3 reversed signs, 6 broken finite tables
+base bill, interior and affine hashes best6 f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a 4200690ecb12ff51c005fcc645b0727ae32468e54e4e2464521b0948ecf88b4e 2e4adc10bf1477c08268d800dac0b8b55bc4b7cb8acb67d6f5189e41b06a2ee1
+post-interior gross-to-gross change 8..11 2.079342333
+post-interior gross-to-gross change 12..17 1.314186150
+nonnegative clipping and extra negative credit 6.407909716 1.220713503
+finite only gain rounded down µ 3.393528483 room µ 131.01600671946835 threshold ~ 0.6777425199905792 target 677743/1000000 spin slack µ 0.27352517043103836
+clip only gain rounded down µ 6.407909716 room µ 134.03038795238345 threshold ~ 0.6777411976206316 target 338871/500000 spin slack µ 0.45722307156398023
+signed only gain rounded down µ 7.628623219 room µ 135.25110145568556 threshold ~ 0.6777406621109193 target 677741/1000000 spin slack µ 0.19254084968936072
+finite + clip gain rounded down µ 9.801438199 room µ 137.42391643551423 threshold ~ 0.6777397089298777 target 33887/50000 spin slack µ 0.16586202604212413
+finite + signed gain rounded down µ 11.022151702 room µ 138.64462993881634 threshold ~ 0.677739173422518 target 33887/50000 spin slack µ 0.4710133869627426
+PASS gain > 10 millionths after interior discounts for the specified baseline
+        0.14 real         0.12 user         0.01 sys
+            27262976  maximum resident set size
+            17973608  peak memory footprint
+exit 0
+recorded computation

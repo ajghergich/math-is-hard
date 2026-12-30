@@ -1,0 +1,90 @@
+{
+  "label": "g20",
+  "definition": {
+    "js": "01110210",
+    "input_sha256": "e557128a2d258e5954b8eb6843a72dd862df1aa20f910a7ee04f8cc019212fbc",
+    "chart_sha256": "0f74149687ca85bca8752d540d49a5eb4033ab57ddc8e7ffc8264696c9adb0f8",
+    "state_sha256": "25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780",
+    "g": "3389/5000",
+    "gauge_sha256": "21c0c4b590bd4071a1f1d9265d6db02775d05e9c7cf559ec1a55c910ee682e4b",
+    "coeff_sha256": "06a81b0bf00f26bc08617c280fea88727a398ece8f18bc4642335af7c8baa3e6"
+  },
+  "folder": "first-g20",
+  "down": "1/500",
+  "up": "3/250",
+  "b": "500/499",
+  "patches": [
+    [
+      "991eca0684aed0988361145425dbf69f6a9afae6f5f729f17a77a6bfc1bd35c4",
+      "25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780",
+      1
+    ],
+    [
+      "a9dff0c7210e1b044686d2364b6091904f40e0198b8db43d7cc9b2d0f2458f5e",
+      "e557128a2d258e5954b8eb6843a72dd862df1aa20f910a7ee04f8cc019212fbc",
+      1
+    ],
+    [
+      "L/'k12.npy'",
+      "R/'ordinary'/'d20'/'g20'/'input.npy'",
+      2
+    ],
+    [
+      "R/'ordinary'/'coeff.npz'",
+      "R/'ordinary'/'d20'/'g20'/'coeff.npz'",
+      2
+    ],
+    [
+      "'first-k12'",
+      "'first-g20'",
+      4
+    ],
+    [
+      "Q(625,624)",
+      "Q(500,499)",
+      3
+    ],
+    [
+      "b=625/624",
+      "b=500/499",
+      1
+    ],
+    [
+      "Q(13563,20000)",
+      "Q(3389,5000)",
+      2
+    ],
+    [
+      "Q(33,5000)",
+      "Q(3,250)",
+      2
+    ],
+    [
+      "Q(1,625)",
+      "Q(1,500)",
+      1
+    ]
+  ],
+  "originals": {
+    "subtotal": "70427e085a07da8ce55de129769e9a0c8237bc0d2ce84696636177962e90480b",
+    "census": "009a61139974b3e5c473b31dea123b0009b548513c4d57269dab8d4abaf9ee60",
+    "shortside": "58a3ca8f124ffa56220ef9a4c74dbb3467f017dc403e684afa7a4c5705f63cad",
+    "band": "534d6bbea5c3ba9576b2cd223648ebe56ae15f69e1dcea921049e7ec9879d58e",
+    "rowprice": "98c445c2717dc334ee8fd10f91dce155215c36603d6da2bbb90090cf3b854739",
+    "wide": "8107bf1a130e6973a1a7f7e0661374088b699694f93ec86dca1104a2aac4f073",
+    "corrections": "99ed19b364dda8d6af6b07393be20737e8fbe5a8efc6d74876a068ff24522742",
+    "close2": "3ac5a0562cc4899f67f8e52bfe8ec57864897af040425203e59543503450dee9",
+    "sharpen": "f3f2bf855f2102e3885c2ea4d4de5a96d5f25ed15d7d1f78044f2911336be1e8"
+  },
+  "adapted": {
+    "subtotal": "8b930196c6ffa29708bd1c85d1a42c0482d71552b16985d4a132bee4002c8ea5",
+    "census": "9b7777709968e6bfad3a7a58ea092f9859a6a1630d9008617f78d17b515f923b",
+    "shortside": "42a1c90a06fbdebbc887c47b1575bb8d5c2aed49f9d8db4c9fbfcfde955c525b",
+    "band": "534d6bbea5c3ba9576b2cd223648ebe56ae15f69e1dcea921049e7ec9879d58e",
+    "rowprice": "98c445c2717dc334ee8fd10f91dce155215c36603d6da2bbb90090cf3b854739",
+    "wide": "e19a218ef202176159b4cafcac19f069035765c3cbe8e92f49481ae43b3cfe73",
+    "corrections": "99ed19b364dda8d6af6b07393be20737e8fbe5a8efc6d74876a068ff24522742",
+    "close2": "b61fcd73d95f2f37d61826aeb68662c618efe80ee5b088a80b104ecbb2668362",
+    "sharpen": "16fe204a6081b090ab81dd06bd0578887dad8221729d52013bce46095f72ca95"
+  }
+}

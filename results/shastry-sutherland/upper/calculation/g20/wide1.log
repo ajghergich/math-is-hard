@@ -1,0 +1,94 @@
+recorded computation
+worker python3.9 -Bu ./g20/wide.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json --width 7 --tilt 1.009 --lr 7550 9300 --term 6 7 --open 6 8 9 10 11 --budget .0035 --iterations 7 --corrections --first 16 20 21 22 23 24 25 26 27 --mark 33 
+stage table ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc tilt 1009/1000 inflation 1 time 0.018 KiB 28409856
+stage perimeter corrections 83 forced groups 92 time 0.605 KiB 68829184
+stage states 7 m 7804822 422889 time 4.736 KiB 713539584
+stage arcs 7 m 27240106 time 9.056 KiB 1106837504
+stage checked m 7 False 14 time 15.117 KiB 1262288896
+stage checked m 7 True 13 time 31.368 KiB 1433026560
+<string>:242: RuntimeWarning: divide by zero encountered in matmul
+<string>:242: RuntimeWarning: overflow encountered in matmul
+<string>:242: RuntimeWarning: invalid value encountered in matmul
+stage raw 0.9591446882935162 [0.2457918  0.00692187 0.01197183 0.35494613 0.00870511 0.01521887] time 36.361 KiB 1433026560
+stage middle [7550, 9300] [276454910745390753, 70844732938213145, 1995096624649799, 3450649442261472, 102306359928552881, 2509080638658874, 4386544783689140] entry 0.95914565 factors [0.245792, 0.006922, 0.011972, 0.354946, 0.008705, 0.015219] time 36.362 KiB 1433026560
+stage states 6 t 1085785 59466 time 36.922 KiB 1433026560
+stage arcs 6 t 3530005 time 37.364 KiB 1433026560
+stage checked t 6 False 12 time 37.931 KiB 1433026560
+stage checked t 6 True 11 time 38.693 KiB 1433026560
+stage terminal 6 (487155474813266, 648616896403002) budget 0.0035 ratio 0.64295483 time 38.753 KiB 1433026560
+stage checked t 6 False 12 time 39.11 KiB 1433026560
+stage checked t 6 True 11 time 39.761 KiB 1433026560
+stage terminal 6 (399322922876604, 522133466414995) budget 0.002252592 ratio 0.80419098 time 39.841 KiB 1433026560
+stage checked t 6 False 12 time 40.349 KiB 1433026560
+stage checked t 6 True 11 time 41.19 KiB 1433026560
+stage terminal 6 (368393278390361, 477647161801421) budget 0.001813326 ratio 0.91388509 time 41.255 KiB 1433026560
+stage checked t 6 False 12 time 42.022 KiB 1433026560
+stage checked t 6 True 11 time 43.34 KiB 1433026560
+stage terminal 6 (357514810366927, 462000592123867) budget 0.001658829 ratio 0.96627613 time 43.451 KiB 1433026560
+stage checked t 6 False 12 time 43.942 KiB 1433026560
+stage checked t 6 True 11 time 44.801 KiB 1433026560
+stage terminal 6 (353688673087282, 456497434591602) budget 0.001604489 ratio 0.98710132 time 44.876 KiB 1433026560
+stage checked t 6 False 12 time 45.698 KiB 1433026560
+stage checked t 6 True 11 time 46.552 KiB 1433026560
+stage terminal 6 (352342956700589, 454561881046334) budget 0.001585377 ratio 0.99476523 time 46.617 KiB 1433026560
+stage checked t 6 False 12 time 47.062 KiB 1433026560
+stage checked t 6 True 11 time 47.882 KiB 1433026560
+stage terminal 6 (351869645262149, 453881113335584) budget 0.001578655 ratio 0.99750486 time 48.054 KiB 1433026560
+stage states 7 t 8435386 395330 time 54.481 KiB 1433026560
+stage arcs 7 t 27519745 time 61.432 KiB 1433026560
+stage checked t 7 False 13 time 66.435 KiB 1433026560
+stage checked t 7 True 11 time 73.327 KiB 1433026560
+stage terminal 7 (354394713703622, 486956544191021) budget 0.0035 ratio 0.48270569 time 73.805 KiB 1433026560
+stage checked t 7 False 13 time 76.823 KiB 1433026560
+stage checked t 7 True 11 time 85.727 KiB 1433026560
+stage terminal 7 (226595052125166, 302363149913418) budget 0.001691159 ratio 0.62030399 time 86.131 KiB 1433026560
+stage checked t 7 False 13 time 89.148 KiB 1433026560
+stage checked t 7 True 11 time 94.441 KiB 1433026560
+stage terminal 7 (181301143849599, 237150581179254) budget 0.001050082 ratio 0.78354015 time 94.85 KiB 1433026560
+stage checked t 7 False 13 time 97.384 KiB 1433026560
+stage checked t 7 True 11 time 102.178 KiB 1433026560
+stage terminal 7 (165299853320245, 214144321137570) budget 0.000823604 ratio 0.90208672 time 102.555 KiB 1433026560
+stage checked t 7 False 13 time 105.331 KiB 1433026560
+stage checked t 7 True 11 time 110.147 KiB 1433026560
+stage terminal 7 (159654779126067, 206029240068145) budget 0.000743705 ratio 0.96114347 time 110.531 KiB 1433026560
+stage checked t 7 False 13 time 113.3 KiB 1433026560
+stage checked t 7 True 11 time 118.887 KiB 1433026560
+stage terminal 7 (157663571678761, 203166778241031) budget 0.000715522 ratio 0.9851214 time 119.396 KiB 1433026560
+stage checked t 7 False 13 time 122.838 KiB 1433026560
+stage checked t 7 True 11 time 129.322 KiB 1433026560
+stage terminal 7 (156961205918171, 202157091878671) budget 0.000705581 ratio 0.99403622 time 129.845 KiB 1433026560
+stage states 6 a 1037630 59466 time 130.776 KiB 1433026560
+stage arcs 6 a 3530197 time 131.208 KiB 1433026560
+stage checked a 6 False 15 time 133.009 KiB 1433026560
+stage opening 6 (50969021536008, 90218924704641) time 133.009 KiB 1433026560
+stage states 8 a 3334322 198926 time 134.598 KiB 1433026560
+stage arcs 8 a 10483365 time 136.108 KiB 1433026560
+stage checked a 8 False 14 time 140.327 KiB 1433026560
+stage opening 8 (14490268295711, 25781742446197) time 140.328 KiB 1433026560
+stage states 9 a 5932675 370634 time 144.612 KiB 1433026560
+stage arcs 9 a 18006356 time 147.497 KiB 1433026560
+stage checked a 9 False 15 time 156.088 KiB 1433026560
+stage opening 9 (9662057799241, 18023769215169) time 156.093 KiB 1433026560
+stage states 10 a 4935558 291319 time 159.32 KiB 1433026560
+stage arcs 10 a 14707488 time 161.286 KiB 1433026560
+stage checked a 10 False 16 time 168.194 KiB 1433026560
+stage opening 10 (7970683529842, 15388694196783) time 168.197 KiB 1433026560
+stage states 11 a 6772368 214612 time 175.306 KiB 1433026560
+stage arcs 11 a 21008259 time 179.04 KiB 1433026560
+stage checked a 11 False 16 time 195.536 KiB 1433026560
+stage opening 11 (5844515128129, 11281365080538) time 195.538 KiB 1433026560
+stage verified sweeps {"fields": [276454910745390753, 70844732938213145, 1995096624649799, 3450649442261472, 102306359928552881, 2509080638658874, 4386544783689140], "terminals": {"6": [351869645262149, 453881113335584], "7": [156961205918171, 202157091878671]}, "openings": {"6": [50969021536008, 90218924704641], "8": [14490268295711, 25781742446197], "9": [9662057799241, 18023769215169], "10": [7970683529842, 15388694196783], "11": [5844515128129, 11281365080538]}} time 195.542 KiB 1433026560
+stage width >= 16 K 33 ordinary/energy micro [10.791834325, 356.844221163] time 195.543 KiB 1433026560
+stage width >= 20 K 33 ordinary/energy micro [1.44888269, 47.908946637] time 195.545 KiB 1433026560
+stage width >= 21 K 33 ordinary/energy micro [0.885854889, 29.291794918] time 195.546 KiB 1433026560
+stage width >= 22 K 33 ordinary/energy micro [0.525339787, 17.370954868] time 195.547 KiB 1433026560
+stage width >= 23 K 33 ordinary/energy micro [0.364692045, 12.058955374] time 195.548 KiB 1433026560
+stage width >= 24 K 33 ordinary/energy micro [0.253930209, 8.396489861] time 195.549 KiB 1433026560
+stage width >= 25 K 33 ordinary/energy micro [0.160282463, 5.299921112] time 195.55 KiB 1433026560
+stage width >= 26 K 33 ordinary/energy micro [0.091625693, 3.029707281] time 195.551 KiB 1433026560
+stage width >= 27 K 33 ordinary/energy micro [0.048943832, 1.618383198] time 195.552 KiB 1433026560
+      195.84 real       142.35 user         7.43 sys
+          1433026560  maximum resident set size
+          1685915664  peak memory footprint
+exit 0
+recorded computation

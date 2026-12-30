@@ -1,0 +1,363 @@
+recorded computation
+worker python3.9 -Bu ./ordinary/d20/check20.py 
+./ordinary/d17/test17.py:34: RuntimeWarning: divide by zero encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d17/test17.py:34: RuntimeWarning: overflow encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d17/test17.py:34: RuntimeWarning: invalid value encountered in matmul
+  W+=C@np.concatenate((x,y))@C.T
+./ordinary/d20/angular20.py:20: RuntimeWarning: divide by zero encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: overflow encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:20: RuntimeWarning: invalid value encountered in matmul
+  elif a==1:T=U@X.reshape(n,-1)
+./ordinary/d20/angular20.py:19: RuntimeWarning: divide by zero encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: overflow encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/angular20.py:19: RuntimeWarning: invalid value encountered in matmul
+  if b==1:T=X.reshape(-1,n)@U.T
+./ordinary/d20/check20.py:11: RuntimeWarning: divide by zero encountered in matmul
+  if len(M):t.match(M@X@M.T,Y[s][j])
+./ordinary/d20/check20.py:11: RuntimeWarning: overflow encountered in matmul
+  if len(M):t.match(M@X@M.T,Y[s][j])
+./ordinary/d20/check20.py:11: RuntimeWarning: invalid value encountered in matmul
+  if len(M):t.match(M@X@M.T,Y[s][j])
+./ordinary/d14/bounds14.py:136: RuntimeWarning: divide by zero encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: overflow encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:136: RuntimeWarning: invalid value encountered in matmul
+  U=np.linalg.qr(X.T@(X@U),mode='reduced')[0]
+./ordinary/d14/bounds14.py:139: RuntimeWarning: divide by zero encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: overflow encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:139: RuntimeWarning: invalid value encountered in matmul
+  t=float(np.linalg.eigvalsh(A.T@A)[-1])*1.0001+7.e-8
+./ordinary/d14/bounds14.py:105: RuntimeWarning: divide by zero encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: overflow encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:105: RuntimeWarning: invalid value encountered in matmul
+  assert norm(U)<33 and norm(U.T@U-np.eye(k))<1.e-10
+./ordinary/d14/bounds14.py:109: RuntimeWarning: divide by zero encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: overflow encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:109: RuntimeWarning: invalid value encountered in matmul
+  G=A.T@A
+./ordinary/d14/bounds14.py:110: RuntimeWarning: divide by zero encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: overflow encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:110: RuntimeWarning: invalid value encountered in matmul
+  J=X.T@A-U@G
+./ordinary/d14/bounds14.py:117: RuntimeWarning: divide by zero encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: overflow encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:117: RuntimeWarning: invalid value encountered in matmul
+  H=((1-eps)*t-v)*np.eye(k)-G-(J.T@J)/gap
+./ordinary/d14/bounds14.py:138: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:138: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: divide by zero encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: overflow encountered in matmul
+  A=X@U
+./ordinary/d14/bounds14.py:108: RuntimeWarning: invalid value encountered in matmul
+  A=X@U
+time 0.392 rss 52592640 cross 0 (0, 13, 7) 0.00019652825767348147
+time 0.395 rss 52625408 cross 0 (0, 13, 11) 0.00028382423866293995
+time 0.399 rss 52641792 cross 0 (0, 14, 7) 0.0002591299710492026
+time 0.402 rss 52690944 cross 0 (0, 14, 11) 0.0004511055785840667
+time 0.412 rss 52756480 cross 0 (1, 13, 7) 0.00037517706051737727
+time 0.416 rss 52789248 cross 0 (1, 13, 11) 0.00029677345559719724
+time 0.418 rss 52822016 cross 0 (1, 14, 7) 0.00032996943099171324
+time 0.421 rss 52838400 cross 0 (1, 14, 11) 0.0003327791860807708
+time 0.415 rss 52838400 spin 0 size 10 bound 0.020660764215748847 max 0.020660764215748847 Frobenius bound 0.025218150853286946
+time 0.415 rss 52838400 spin 1 size 12 bound 0.015367891003494413 max 0.020660764215748847 Frobenius bound 0.025407487783718808
+time 0.415 rss 52838400 spin 2 size 12 bound 0.030159918622914828 max 0.030159918622914828 Frobenius bound 0.035298879435307254
+time 0.415 rss 52838400 spin 3 size 3 bound 0.009275209632389345 max 0.030159918622914828 Frobenius bound 0.009275209632389345
+time 0.415 rss 52838400 spin 4 size 1 bound 0.002197265723759313 max 0.030159918622914828 Frobenius bound 0.002197265723759313
+time 0.422 rss 52838400 gate 0 1 (0, 5, 15) balanced 0.0008993263499042912
+time 0.422 rss 52838400 gate 0 1 (0, 6, 15) balanced 0.0002896464265366495
+time 0.423 rss 52838400 gate 0 1 (0, 7, 15) root 0.0006633293894371753
+time 0.423 rss 52838400 gate 0 1 (0, 12, 15) bend Gram
+time 0.423 rss 52838400 gate 0 1 (0, 15, 3) bend Gram
+time 0.424 rss 52838400 gate 0 1 (0, 15, 5) balanced 0.0008794190973515821
+time 0.424 rss 52838400 gate 0 1 (0, 15, 9) balanced 0.0003756530796259323
+time 0.425 rss 52838400 gate 0 1 (0, 15, 13) root 0.0007323035961135691
+time 0.425 rss 52838400 gate 0 1 (1, 9, 15) balanced 0.0001992210983942894
+time 0.425 rss 52854784 gate 0 1 (1, 10, 15) balanced 0.00044845693273235437
+time 0.426 rss 52854784 gate 0 1 (1, 11, 15) root 0.0005349722999796762
+time 0.426 rss 52854784 gate 0 1 (1, 12, 15) bend Gram
+time 0.426 rss 52854784 gate 0 1 (1, 15, 3) bend Gram
+time 0.427 rss 52854784 gate 0 1 (1, 15, 6) balanced 0.0002527271124948153
+time 0.427 rss 52854784 gate 0 1 (1, 15, 10) balanced 0.00053859496278832
+time 0.427 rss 52854784 gate 0 1 (1, 15, 14) root 0.0006589717990570144
+time 0.421 rss 52854784 spin 0 size 4 bound 0.014549683745543739 max 0.014549683745543739 Frobenius bound 0.01714328059172705
+time 0.421 rss 52854784 spin 1 size 16 bound 0.02841208143289817 max 0.02841208143289817 Frobenius bound 0.03797935489898306
+time 0.421 rss 52854784 spin 2 size 8 bound 0.01890983085658068 max 0.02841208143289817 Frobenius bound 0.01890983085658068
+time 0.421 rss 52854784 spin 3 size 4 bound 0.009150479797808099 max 0.02841208143289817 Frobenius bound 0.009150479797808099
+time 0.428 rss 52854784 gate 0 -1 (0, 5, 15) balanced 0.0008560864109452043
+time 0.429 rss 52854784 gate 0 -1 (0, 6, 15) balanced 0.0003076366755751052
+time 0.429 rss 52854784 gate 0 -1 (0, 7, 15) root 0.000645617985433041
+time 0.429 rss 52854784 gate 0 -1 (0, 12, 15) bend Gram
+time 0.429 rss 52854784 gate 0 -1 (0, 15, 3) bend Gram
+time 0.430 rss 52854784 gate 0 -1 (0, 15, 5) balanced 0.0008288936254463243
+time 0.430 rss 52854784 gate 0 -1 (0, 15, 9) balanced 0.0003677500148883422
+time 0.430 rss 52854784 gate 0 -1 (0, 15, 13) root 0.0007013331657050379
+time 0.431 rss 52854784 gate 0 -1 (1, 9, 15) balanced 0.0004248827529315134
+time 0.431 rss 52854784 gate 0 -1 (1, 10, 15) balanced 0.0005659501393775655
+time 0.431 rss 52854784 gate 0 -1 (1, 11, 15) root 0.0006395625483021679
+time 0.431 rss 52854784 gate 0 -1 (1, 12, 15) bend Gram
+time 0.432 rss 52854784 gate 0 -1 (1, 15, 3) bend Gram
+time 0.432 rss 52871168 gate 0 -1 (1, 15, 6) balanced 0.00037014044535844384
+time 0.433 rss 52871168 gate 0 -1 (1, 15, 10) balanced 0.0006002277594699102
+time 0.433 rss 52871168 gate 0 -1 (1, 15, 14) root 0.0006364940950758199
+./ordinary/d20/contact20.py:148: RuntimeWarning: divide by zero encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d20/contact20.py:148: RuntimeWarning: overflow encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d20/contact20.py:148: RuntimeWarning: invalid value encountered in matmul
+  X[:,sl]=A@X[:,sl]
+./ordinary/d17/contacts17.py:200: RuntimeWarning: divide by zero encountered in matmul
+  X[J]=Y@G.pop(J)
+./ordinary/d17/contacts17.py:200: RuntimeWarning: overflow encountered in matmul
+  X[J]=Y@G.pop(J)
+./ordinary/d17/contacts17.py:200: RuntimeWarning: invalid value encountered in matmul
+  X[J]=Y@G.pop(J)
+./ordinary/d17/contacts17.py:182: RuntimeWarning: divide by zero encountered in matmul
+  G[J]=X.T@X if side else X@X.T
+./ordinary/d17/contacts17.py:182: RuntimeWarning: overflow encountered in matmul
+  G[J]=X.T@X if side else X@X.T
+./ordinary/d17/contacts17.py:182: RuntimeWarning: invalid value encountered in matmul
+  G[J]=X.T@X if side else X@X.T
+./ordinary/d20/check20.py:38: RuntimeWarning: divide by zero encountered in matmul
+  P={s:{j:(-1)**j*((Y.T@Y) if side else (Y@Y.T)) for j,Y in signed[s].items()} for s in SIG}
+./ordinary/d20/check20.py:38: RuntimeWarning: overflow encountered in matmul
+  P={s:{j:(-1)**j*((Y.T@Y) if side else (Y@Y.T)) for j,Y in signed[s].items()} for s in SIG}
+./ordinary/d20/check20.py:38: RuntimeWarning: invalid value encountered in matmul
+  P={s:{j:(-1)**j*((Y.T@Y) if side else (Y@Y.T)) for j,Y in signed[s].items()} for s in SIG}
+./ordinary/d17/contacts17.py:127: RuntimeWarning: divide by zero encountered in matmul
+  D[J]=Y@Z.T
+./ordinary/d17/contacts17.py:127: RuntimeWarning: overflow encountered in matmul
+  D[J]=Y@Z.T
+./ordinary/d17/contacts17.py:127: RuntimeWarning: invalid value encountered in matmul
+  D[J]=Y@Z.T
+time 0.505 rss 52920320 PASS signed small, balanced, root, bent, crossed and dense pairs (0, 1) 0
+time 0.584 rss 54231040 PASS all uncompressed four-four angular sign spectra (0, 1) 0
+time 0.597 rss 54263808 cross 1 (0, 7, 11) 0.0002848127255423291
+time 0.599 rss 54263808 cross 1 (0, 7, 13) 0.00025824381703473074
+time 0.603 rss 54280192 cross 1 (0, 14, 11) 0.0004511055785840667
+time 0.607 rss 54280192 cross 1 (0, 14, 13) 0.00040660728392859235
+time 0.612 rss 54280192 cross 1 (1, 11, 7) 0.00034844031886416916
+time 0.615 rss 54280192 cross 1 (1, 11, 14) 0.0003163031514923915
+time 0.618 rss 54280192 cross 1 (1, 13, 7) 0.00037517706051737727
+time 0.621 rss 54280192 cross 1 (1, 13, 14) 0.0003795793094781383
+time 0.616 rss 54280192 spin 0 size 10 bound 0.019454290878824946 max 0.019454290878824946 Frobenius bound 0.029565659356099505
+time 0.617 rss 54280192 spin 1 size 12 bound 0.01960691230135413 max 0.01960691230135413 Frobenius bound 0.03178853790892216
+time 0.617 rss 54280192 spin 2 size 12 bound 0.029852509165555118 max 0.029852509165555118 Frobenius bound 0.0339943912739819
+time 0.618 rss 54280192 spin 3 size 3 bound 0.0059247952929565965 max 0.029852509165555118 Frobenius bound 0.0059247952929565965
+time 0.618 rss 54280192 spin 4 size 1 bound 0.0009563234603606194 max 0.029852509165555118 Frobenius bound 0.0009563234603606194
+time 0.626 rss 54280192 gate 1 1 (0, 5, 15) balanced 0.000851345031533339
+time 0.627 rss 54280192 gate 1 1 (0, 6, 15) bend Gram
+time 0.627 rss 54280192 gate 1 1 (0, 12, 15) balanced 0.0003868025071414341
+time 0.627 rss 54280192 gate 1 1 (0, 13, 15) root 0.0005796267202459819
+time 0.628 rss 54280192 gate 1 1 (0, 15, 3) balanced 0.00029875589550583045
+time 0.628 rss 54280192 gate 1 1 (0, 15, 5) balanced 0.0008319602192409867
+time 0.629 rss 54280192 gate 1 1 (0, 15, 7) root 0.0005606079684578476
+time 0.629 rss 54280192 gate 1 1 (0, 15, 9) bend Gram
+time 0.629 rss 54280192 gate 1 1 (1, 9, 15) bend Gram
+time 0.630 rss 54280192 gate 1 1 (1, 10, 15) balanced 0.0004860605997212119
+time 0.630 rss 54280192 gate 1 1 (1, 12, 15) balanced 0.000295277656964293
+time 0.631 rss 54280192 gate 1 1 (1, 14, 15) root 0.0005325599716479847
+time 0.631 rss 54280192 gate 1 1 (1, 15, 3) balanced 0.00023596392859260524
+time 0.631 rss 54280192 gate 1 1 (1, 15, 6) bend Gram
+time 0.632 rss 54280192 gate 1 1 (1, 15, 10) balanced 0.0005489664978807957
+time 0.632 rss 54280192 gate 1 1 (1, 15, 11) root 0.0006176634714015823
+time 0.626 rss 54280192 spin 0 size 4 bound 0.01302273539214521 max 0.01302273539214521 Frobenius bound 0.019436904290614485
+time 0.626 rss 54280192 spin 1 size 16 bound 0.02362135273877399 max 0.02362135273877399 Frobenius bound 0.0382534392236799
+time 0.626 rss 54280192 spin 2 size 8 bound 0.017047205616150158 max 0.02362135273877399 Frobenius bound 0.017047205616150158
+time 0.626 rss 54280192 spin 3 size 4 bound 0.006380647257025278 max 0.02362135273877399 Frobenius bound 0.006380647257025278
+time 0.633 rss 54280192 gate 1 -1 (0, 5, 15) balanced 0.0007301256399604103
+time 0.633 rss 54280192 gate 1 -1 (0, 6, 15) bend Gram
+time 0.633 rss 54280192 gate 1 -1 (0, 12, 15) balanced 0.0003959465032557821
+time 0.634 rss 54280192 gate 1 -1 (0, 13, 15) root 0.0005132388759101231
+time 0.634 rss 54280192 gate 1 -1 (0, 15, 3) balanced 0.00034016079448869564
+time 0.635 rss 54280192 gate 1 -1 (0, 15, 5) balanced 0.0007206124271688389
+time 0.635 rss 54280192 gate 1 -1 (0, 15, 7) root 0.000516369272784599
+time 0.636 rss 54280192 gate 1 -1 (0, 15, 9) bend Gram
+time 0.636 rss 54280192 gate 1 -1 (1, 9, 15) bend Gram
+time 0.636 rss 54280192 gate 1 -1 (1, 10, 15) balanced 0.0004747120903391575
+time 0.636 rss 54280192 gate 1 -1 (1, 12, 15) balanced 0.00045537180695909285
+time 0.637 rss 54280192 gate 1 -1 (1, 14, 15) root 0.0005276811689380326
+time 0.637 rss 54280192 gate 1 -1 (1, 15, 3) balanced 0.00033679621662880224
+time 0.637 rss 54280192 gate 1 -1 (1, 15, 6) bend Gram
+time 0.638 rss 54280192 gate 1 -1 (1, 15, 10) balanced 0.0005369171585653201
+time 0.638 rss 54280192 gate 1 -1 (1, 15, 11) root 0.0005305510170283248
+time 0.708 rss 54280192 PASS signed small, balanced, root, bent, crossed and dense pairs (0, 1) 1
+time 0.789 rss 55017472 PASS all uncompressed four-four angular sign spectra (0, 1) 1
+./ordinary/d17/radial17.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d17/radial17.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d17/radial17.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: divide by zero encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: overflow encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:55: RuntimeWarning: invalid value encountered in matmul
+  self.U[i,m]=(C@G)@P
+./ordinary/d20/angular20.py:98: RuntimeWarning: divide by zero encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: overflow encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:98: RuntimeWarning: invalid value encountered in matmul
+  self.data[off:off+N*N]=(Z@Z.T).ravel()
+./ordinary/d20/angular20.py:21: RuntimeWarning: divide by zero encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: overflow encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d20/angular20.py:21: RuntimeWarning: invalid value encountered in matmul
+  else:T=U@X.reshape(a,n,b)
+./ordinary/d17/contacts17.py:97: RuntimeWarning: divide by zero encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: overflow encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+./ordinary/d17/contacts17.py:97: RuntimeWarning: invalid value encountered in matmul
+  assert g.norm(L.T@np.diag(list(map(r.mult,right)))@L-np.diag(list(map(r.mult,left))))<1.e-11
+time 0.936 rss 56147968 cross 0 (0, 13, 7) 0.00034896470233755357
+time 0.946 rss 56147968 cross 0 (0, 13, 11) 0.0003523456041576439
+time 0.956 rss 56164352 cross 0 (0, 14, 7) 0.00031485369022091973
+time 0.965 rss 56180736 cross 0 (0, 14, 11) 0.000428920849785513
+time 0.983 rss 56180736 cross 0 (1, 13, 7) 0.0005819216464617917
+time 0.991 rss 56180736 cross 0 (1, 13, 11) 0.0004334069955103244
+time 1.002 rss 56180736 cross 0 (1, 14, 7) 0.0005982184643666622
+time 1.010 rss 56180736 cross 0 (1, 14, 11) 0.00042470391364137356
+time 1.005 rss 56180736 spin 0 size 12 bound 0.016562420818689933 max 0.016562420818689933 Frobenius bound 0.02524527990657858
+time 1.005 rss 56180736 spin 1 size 12 bound 0.01842938839130725 max 0.01842938839130725 Frobenius bound 0.02353630329648619
+time 1.005 rss 56180736 spin 2 size 26 bound 0.03136778646317392 max 0.03136778646317392 Frobenius bound 0.04279213416550205
+time 1.005 rss 56180736 spin 3 size 17 bound 0.026667362639896896 max 0.03136778646317392 Frobenius bound 0.026667362639896896
+time 1.005 rss 56180736 spin 4 size 19 bound 0.032684264286813834 max 0.032684264286813834 Frobenius bound 0.04216794365633388
+time 1.005 rss 56180736 spin 5 size 8 bound 0.01723127128346929 max 0.032684264286813834 Frobenius bound 0.01723127128346929
+time 1.005 rss 56180736 spin 6 size 6 bound 0.013073673600476888 max 0.032684264286813834 Frobenius bound 0.013073673600476888
+time 1.005 rss 56180736 spin 7 size 1 bound 0.003208160539985386 max 0.032684264286813834 Frobenius bound 0.003208160539985386
+time 1.005 rss 56180736 spin 8 size 1 bound 0.0032081605399853844 max 0.032684264286813834 Frobenius bound 0.0032081605399853844
+time 1.012 rss 56180736 gate 0 1 (0, 5, 15) balanced 0.0015921869306863572
+time 1.014 rss 56180736 gate 0 1 (0, 6, 15) balanced 0.00037891614685288177
+time 1.016 rss 56180736 gate 0 1 (0, 7, 15) root 0.0010705929109560794
+time 1.016 rss 56180736 gate 0 1 (0, 12, 15) bend Gram
+time 1.017 rss 56180736 gate 0 1 (0, 15, 3) bend Gram
+time 1.017 rss 56180736 gate 0 1 (0, 15, 5) balanced 0.0016392136640097528
+time 1.018 rss 56180736 gate 0 1 (0, 15, 9) balanced 0.0004474169275882721
+time 1.019 rss 56180736 gate 0 1 (0, 15, 13) root 0.0009879856839425066
+time 1.020 rss 56180736 gate 0 1 (1, 9, 15) balanced 0.0004791471440646695
+time 1.021 rss 56180736 gate 0 1 (1, 10, 15) balanced 0.0005954059995630892
+time 1.022 rss 56180736 gate 0 1 (1, 11, 15) root 0.0008204109741683783
+time 1.022 rss 56180736 gate 0 1 (1, 12, 15) bend Gram
+time 1.022 rss 56180736 gate 0 1 (1, 15, 3) bend Gram
+time 1.023 rss 56180736 gate 0 1 (1, 15, 6) balanced 0.0005163226969488443
+time 1.024 rss 56180736 gate 0 1 (1, 15, 10) balanced 0.000561592361337656
+time 1.025 rss 56180736 gate 0 1 (1, 15, 14) root 0.000763768571935031
+time 1.018 rss 56180736 spin 0 size 4 bound 0.01836771885689965 max 0.01836771885689965 Frobenius bound 0.01858629548665012
+time 1.018 rss 56180736 spin 1 size 18 bound 0.032547861634040706 max 0.032547861634040706 Frobenius bound 0.040837920453021724
+time 1.019 rss 56180736 spin 2 size 20 bound 0.027749074160234727 max 0.032547861634040706 Frobenius bound 0.027749074160234727
+time 1.019 rss 56180736 spin 3 size 22 bound 0.03309506046160661 max 0.03309506046160661 Frobenius bound 0.042851600243547214
+time 1.019 rss 56180736 spin 4 size 14 bound 0.025764892172462153 max 0.03309506046160661 Frobenius bound 0.025764892172462153
+time 1.019 rss 56180736 spin 5 size 10 bound 0.017769747152891147 max 0.03309506046160661 Frobenius bound 0.017769747152891147
+time 1.019 rss 56180736 spin 6 size 4 bound 0.012307993826000438 max 0.03309506046160661 Frobenius bound 0.012307993826000438
+time 1.019 rss 56180736 spin 7 size 2 bound 0.004537328877512254 max 0.03309506046160661 Frobenius bound 0.004537328877512254
+time 1.026 rss 56180736 gate 0 -1 (0, 5, 15) balanced 0.0016343130166733288
+time 1.026 rss 56180736 gate 0 -1 (0, 6, 15) balanced 0.0003973438917137951
+time 1.027 rss 56180736 gate 0 -1 (0, 7, 15) root 0.0010927187595396258
+time 1.028 rss 56180736 gate 0 -1 (0, 12, 15) bend Gram
+time 1.028 rss 56180736 gate 0 -1 (0, 15, 3) bend Gram
+time 1.029 rss 56180736 gate 0 -1 (0, 15, 5) balanced 0.0016720897460025372
+time 1.029 rss 56180736 gate 0 -1 (0, 15, 9) balanced 0.0004528662344659977
+time 1.031 rss 56180736 gate 0 -1 (0, 15, 13) root 0.000995436796966569
+time 1.032 rss 56180736 gate 0 -1 (1, 9, 15) balanced 0.0005269415789169956
+time 1.032 rss 56180736 gate 0 -1 (1, 10, 15) balanced 0.0006492881656121427
+time 1.033 rss 56180736 gate 0 -1 (1, 11, 15) root 0.0008189385387611744
+time 1.033 rss 56180736 gate 0 -1 (1, 12, 15) bend Gram
+time 1.034 rss 56180736 gate 0 -1 (1, 15, 3) bend Gram
+time 1.034 rss 56180736 gate 0 -1 (1, 15, 6) balanced 0.00049100696853895
+time 1.035 rss 56180736 gate 0 -1 (1, 15, 10) balanced 0.0006561080333796812
+time 1.036 rss 56180736 gate 0 -1 (1, 15, 14) root 0.000766093884845727
+./ordinary/d14/bounds14.py:120: RuntimeWarning: divide by zero encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+./ordinary/d14/bounds14.py:120: RuntimeWarning: overflow encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+./ordinary/d14/bounds14.py:120: RuntimeWarning: invalid value encountered in matmul
+  return norm(L)<35 and norm(H-L@L.T)<1.e-9
+time 1.539 rss 56229888 PASS signed small, balanced, root, bent, crossed and dense pairs (0, 2) 0
+time 1.627 rss 56229888 cross 1 (0, 7, 11) 0.00034664083862895654
+time 1.639 rss 56229888 cross 1 (0, 7, 13) 0.0003224654846791079
+time 1.655 rss 56229888 cross 1 (0, 14, 11) 0.0004289208497855128
+time 1.663 rss 56229888 cross 1 (0, 14, 13) 0.0003250619750968559
+time 1.676 rss 56229888 cross 1 (1, 11, 7) 0.0004545765175891832
+time 1.687 rss 56229888 cross 1 (1, 11, 14) 0.000446678586288784
+time 1.698 rss 56229888 cross 1 (1, 13, 7) 0.0005819216464617917
+time 1.706 rss 56229888 cross 1 (1, 13, 14) 0.0005583899173907854
+time 1.703 rss 56229888 spin 0 size 12 bound 0.07071282685870035 max 0.07071282685870035 Frobenius bound 0.07861137686701274
+time 1.703 rss 56229888 spin 1 size 12 bound 0.025284746877565063 max 0.07071282685870035 Frobenius bound 0.025284746877565063
+time 1.703 rss 56229888 spin 2 size 26 bound 0.06086567358899815 max 0.07071282685870035 Frobenius bound 0.06086567358899815
+time 1.703 rss 56229888 spin 3 size 17 bound 0.019941305712134778 max 0.07071282685870035 Frobenius bound 0.019941305712134778
+time 1.703 rss 56229888 spin 4 size 19 bound 0.03279639760725743 max 0.07071282685870035 Frobenius bound 0.03279639760725743
+time 1.703 rss 56229888 spin 5 size 8 bound 0.005149759492227301 max 0.07071282685870035 Frobenius bound 0.005149759492227301
+time 1.703 rss 56229888 spin 6 size 6 bound 0.0049418262214039246 max 0.07071282685870035 Frobenius bound 0.0049418262214039246
+time 1.703 rss 56229888 spin 7 size 1 bound 4.73738808948701e-05 max 0.07071282685870035 Frobenius bound 4.73738808948701e-05
+time 1.703 rss 56229888 spin 8 size 1 bound 0.0006617986306828833 max 0.07071282685870035 Frobenius bound 0.0006617986306828833
+time 1.710 rss 56229888 gate 1 1 (0, 5, 15) balanced 0.0016412522589829598
+time 1.711 rss 56229888 gate 1 1 (0, 6, 15) bend Gram
+time 1.712 rss 56229888 gate 1 1 (0, 12, 15) balanced 0.0006865334532986214
+time 1.713 rss 56229888 gate 1 1 (0, 13, 15) root 0.0013723611289387923
+time 1.714 rss 56229888 gate 1 1 (0, 15, 3) balanced 0.0006627610156811855
+time 1.714 rss 56229888 gate 1 1 (0, 15, 5) balanced 0.0014587003012978383
+time 1.715 rss 56229888 gate 1 1 (0, 15, 7) root 0.0011808809689190403
+time 1.716 rss 56229888 gate 1 1 (0, 15, 9) bend Gram
+time 1.716 rss 56229888 gate 1 1 (1, 9, 15) bend Gram
+time 1.717 rss 56229888 gate 1 1 (1, 10, 15) balanced 0.0011336776357953326
+time 1.717 rss 56229888 gate 1 1 (1, 12, 15) balanced 0.0005960727066623907
+time 1.718 rss 56229888 gate 1 1 (1, 14, 15) root 0.0015569928289567404
+time 1.718 rss 56229888 gate 1 1 (1, 15, 3) balanced 0.0006825879179366079
+time 1.719 rss 56229888 gate 1 1 (1, 15, 6) bend Gram
+time 1.719 rss 56229888 gate 1 1 (1, 15, 10) balanced 0.0010797883540108431
+time 1.720 rss 56229888 gate 1 1 (1, 15, 11) root 0.0016364149823982926
+time 1.714 rss 56229888 spin 0 size 4 bound 0.027287508560219567 max 0.027287508560219567 Frobenius bound 0.031405381241938465
+time 1.714 rss 56229888 spin 1 size 18 bound 0.026431248621120656 max 0.027287508560219567 Frobenius bound 0.036222795469081005
+time 1.714 rss 56229888 spin 2 size 20 bound 0.0437755914746619 max 0.0437755914746619 Frobenius bound 0.056116725531095916
+time 1.714 rss 56229888 spin 3 size 22 bound 0.034025286654662326 max 0.0437755914746619 Frobenius bound 0.034025286654662326
+time 1.714 rss 56229888 spin 4 size 14 bound 0.018070936375541444 max 0.0437755914746619 Frobenius bound 0.018070936375541444
+time 1.714 rss 56229888 spin 5 size 10 bound 0.005191711516315236 max 0.0437755914746619 Frobenius bound 0.005191711516315236
+time 1.714 rss 56229888 spin 6 size 4 bound 0.004934099239905899 max 0.0437755914746619 Frobenius bound 0.004934099239905899
+time 1.714 rss 56229888 spin 7 size 2 bound 0.0006643165530917445 max 0.0437755914746619 Frobenius bound 0.0006643165530917445
+time 1.721 rss 56229888 gate 1 -1 (0, 5, 15) balanced 0.0014725642157968546
+time 1.722 rss 56229888 gate 1 -1 (0, 6, 15) bend Gram
+time 1.722 rss 56229888 gate 1 -1 (0, 12, 15) balanced 0.0005434974736785113
+time 1.723 rss 56229888 gate 1 -1 (0, 13, 15) root 0.0010681426579900778
+time 1.724 rss 56229888 gate 1 -1 (0, 15, 3) balanced 0.0005826402793975162
+time 1.724 rss 56229888 gate 1 -1 (0, 15, 5) balanced 0.001486576313329265
+time 1.725 rss 56229888 gate 1 -1 (0, 15, 7) root 0.0010287905278401506
+time 1.725 rss 56229888 gate 1 -1 (0, 15, 9) bend Gram
+time 1.726 rss 56229888 gate 1 -1 (1, 9, 15) bend Gram
+time 1.726 rss 56229888 gate 1 -1 (1, 10, 15) balanced 0.0007291486696251637
+time 1.727 rss 56229888 gate 1 -1 (1, 12, 15) balanced 0.0003777734322050179
+time 1.728 rss 56229888 gate 1 -1 (1, 14, 15) root 0.00096455643605285
+time 1.728 rss 56229888 gate 1 -1 (1, 15, 3) balanced 0.0004432103471183643
+time 1.728 rss 56229888 gate 1 -1 (1, 15, 6) bend Gram
+time 1.729 rss 56229888 gate 1 -1 (1, 15, 10) balanced 0.0006657836910597223
+time 1.730 rss 56229888 gate 1 -1 (1, 15, 11) root 0.0010167153076027185
+time 2.156 rss 56229888 PASS signed small, balanced, root, bent, crossed and dense pairs (0, 2) 1
+        2.26 real         1.94 user         0.15 sys
+            56229888  maximum resident set size
+            44646928  peak memory footprint
+exit 0
+recorded computation

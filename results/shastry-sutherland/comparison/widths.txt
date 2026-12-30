@@ -1,0 +1,13 @@
+Open proposals as of 2026-12-29T19:58:26.692354+00:00
+Interval | Lower | Upper | Width | Reduction from LTS thresholds
+LTS thresholds | 0.630000000 | 0.705000000 | 0.075000000 | 0.000000%
+Other authors | 0.652279350 | 0.679180000 | 0.026900650 | 64.132467%
+All open at snapshot | 0.652279350 | 0.678500000 | 0.026220650 | 65.039133%
+Compact programs | 0.655060000 | 0.678500000 | 0.023440000 | 68.746667%
+Research bounds | 0.657072465 | 0.677630000 | 0.020557535 | 72.589953%
+Reduction relative to other authors: 23.579783%
+Changes at lower and upper ends: 0.004793115 0.001550000
+Percentage points on original scale: 8.457487
+Earlier comparison relative to #258009: 10.722101%
+Full calculations relative to #258009: 35.737621%
+This compares intervals. It does not verify the underlying proofs.

@@ -1,0 +1,27 @@
+recorded computation
+worker python3.14 -Bu ./polar/gaps.py 1 eight --save ./polar/eight-1.json 
+PASS toy switches, horizontal crossing, spanning group and prescribed terminal
+PASS source cancellation, both exits, shared pair link, clipping and empty word links
+source change 3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03 1 False
+end price g20 b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc 1 fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9 841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c
+polar inputs 1 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 edf962183ce7150cff7d5f7d5f897baf0d92de78dab4cd17e2cb9374823f4418
+gap code eb39bf3c415b4b0528b8d4f6aba33bd52b243c17601fde5b891631b6039b913f b6326064ab80f7ab018e594ee65b72aebbc9075b82f145f4c921ffdd6d9dd97a fe4dfd86790389089a6b1f1c0de617b525db17dc5b140cdc784141e509df0d08 1 False
+replaced constants 0.11699047212827067 0.11977200531827394 0.20613814200178202 dyadic log -25358 source 5282aed466757ac4964b9580bd8c7d2415a9bbfb65ebefaaae176f58781f910e elapsed 0.052 peak 47464448
+gap states 8 1024 54862 elapsed 1.529 peak 290258944
+finite gap 8 9 8 24 [[5.15799780e-06 6.77797247e-06]
+ [4.05496430e-05 6.21107357e-05]
+ [2.10052090e-04 3.82976920e-04]
+ [5.76424102e-04 1.27035775e-03]
+ [1.41543652e-03 3.60265178e-03]
+ [2.89524129e-03 8.29606128e-03]] elapsed 1.683 peak 290258944
+record width8-8-end9-stop24 18 103/20000 1363/100000 0.00515 0.01363
+gap states 8 1024 54862 elapsed 58.453 peak 1818034176
+gap passes 8 12 elapsed 58.491 peak 1818034176
+gap bill 8 12 8 0 [0.17874971 0.85017255] elapsed 58.529 peak 1818034176
+record width8-8-end12-stop0 24 4469/25000 85019/100000 0.17876 0.85019
+saved adf1358c4044335b379811b0b228a6d204d191202b37ee591aca2d32840887ff
+       58.65 real        54.92 user         1.48 sys
+          1818034176  maximum resident set size
+          2185676888  peak memory footprint
+exit 0
+recorded computation

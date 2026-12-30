@@ -1,0 +1,15 @@
+recorded computation
+worker python3.14 -W error::RuntimeWarning -Bu ./geometric/crosscheck.py X 
+reconstructed 2 blocks 158 port budgets 440 contact checks 24592 zero rejected
+band PASS 11 singles 49 pairs 92 squares 30 nonisolated tag keys, max 16183/20000 scalar 739729/6250000
+sweep 0 blocks 175 contacts 22671 maximum v [(1, 89.95), (2, 307.927), (4, 45.309), (6, 75.482)]
+sweep 1 blocks 175 contacts 22671 maximum v [(1, 88.575), (2, 305.419), (4, 45.308), (6, 69.206)]
+active prices 1800 999/1000 rates 83 e99a25bb3f22a631e4696c46d16e4309a11bd841948e7ba61cd93972dffbafb0
+reconstructed 0 blocks 175 port budgets 425 contact checks 22671 zero rejected
+reconstructed 1 blocks 175 port budgets 425 contact checks 22671 zero rejected
+wide PASS 11 sites 98 edges 83 discounts 92 mask patterns, lower correction rejected
+        2.15 real         2.11 user         0.02 sys
+            39256064  maximum resident set size
+            29868440  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,13 @@
+b10d2c2436af27779cc689940ae1127f006058cc73104c40c4e74d67031a501e  ../../group6785/two/common.py
+4829116dbefa6e44a52370063ebd585ad64b80768509da2706a1c632e4903188  ../../group6785/two/bowties.py
+97491504e8893f95227b19e16ecfd382d247c77bae2c742fd8d8728324ba8706  ../../group6785/two/dumbbells.py
+92d8af919028e13de33fb2a3ff4c59bf5dbf936af04f5227b394e8d430efb37e  ../../group6785/two/frobenius.py
+618dc2ca52328fdeaa7fd1fd8c47bd78ab354b03afbfcc75e2b42dcd4755561d  ../../group6785/two/theta_compact.py
+382d8f46c4628e40b3d6a85b85e3cce0aa908a748e23e0f9cb4fb0176c149d62  ../../group6785/two/theta_generic.py
+52a3b3e2a47983ffff0276698c028c86eea6b6949b3c5b1439bcf575ed4a7d6c  ../../group6785/two/theta_group.py
+e2f3c66e58df345e00a3337beac2768759ee7d1044c6700b51d2fcb4e30a3ea9  ../../group6785/two/theta_matched.py
+4b24a1dddbfcbf7ffd09dd2ac5784a58e570604a6d088298d14918f5324c1efd  ../../group6785/two/lobe_tail.py
+a464e4f0d19b564f522151e69186c088d7f32c2190be70beb8b7c584ff222a92  ../../test6785/theta/certify_paths.py
+99c34754361265160c5f4ead27c6d28ff9ae43d5ed43ae5cb71f8aef55312096  ../../test6785/theta/certify_sparse.py
+e748d792abed0c17883023b2753e7583f589236f420f4d6fa98ec0342ae1c2bb  ../../test6785/theta/geometry.py
+518a7f04a3589bacb8cdce2a521cde4ca8d5ca590379e8c8e5aec21aa5aad65d  ../../test6785/repair/lp3-review-delta/local_bounds.py

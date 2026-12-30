@@ -1,0 +1,12 @@
+recorded computation
+worker python3.9 -Bu ./g20/second.py ./g20/best6.json --save ./g20/rbest6.json 
+input best6.json f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a price offers rechecked True
+p and m 8887801/1000000000 26251/62500000 base energy 53.07642471350656
+square gain 35.28614340656443 other gains [('8..11', 2.92921445), ('12..17', 6.10652124), ('narrow', 11.86857021), ('band16..22', 4.90481734), ('width23+', 3.44407129)]
+conditional room cell, spin 117.61576165303003 29.40394041325751
+sufficient t strictly above 0.677760142362319 test 677761/1000000 0.677761 spin slack 0.6326999976834187
+        0.05 real         0.03 user         0.01 sys
+            15843328  maximum resident set size
+            10928536  peak memory footprint
+exit 0
+recorded computation

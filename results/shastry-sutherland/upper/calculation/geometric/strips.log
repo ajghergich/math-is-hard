@@ -1,0 +1,5 @@
+undiscounted band 2158849/1562500 wide <= 1791381251/1000000000 wide contraction <= 13550431/500000000
+wide controls PASS invalid entry, uncovered width, noncontraction
+band16..22 old >= 23.66083819 new <= 1.22495320 save >= 22.43588499
+width23+ old >= 13.47639297 new <= 1.61353017 save >= 11.86286281
+both strips save at least 171493739/5000000 = 34.29874780

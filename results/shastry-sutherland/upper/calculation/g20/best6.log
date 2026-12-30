@@ -1,0 +1,23 @@
+recorded computation
+worker python3.9 -Bu ./g20/close2.py --folder d20/runs/d20/g20/patched --short ./shift/g20-end1/both --direct higher/atoms/direct42.json --finite ./methods/highrank/d20/finite-cuts17 --check --reprice --save ./g20/best6.json 
+row prices 158 440 24592 K 129.641506 negative control rejected
+marked inequalities 34224 variables 550 rates 83 support 201 mark cap 46.307533 control rejected
+unit 1e-6 per cell, conditional ordinary +/- and marked slack
+base to rank two 3214.646666094194 1682.4310659336213 420.8009263997723
+12..17 charge 35.910650846 106.269335799 left 3178.736015248 1646.520415088 314.531590601
+narrow charge 30.7637151 146.0363191 left 3147.972300148 1615.756699988 168.495271501
+band16..22 charge 0.219918083 28.567646706 left 3147.752382066 1615.536781905 139.927624795
+width23+ charge 0.364692045 16.921832543 left 3147.387690021 1615.17208986 123.005792252
+would remain in energy without direct calls -88.35563118258199
+direct alternatives 42 saving 141.43210430855038
+8..11 charge 35.187959885 69.929319126 left 3112.199730136 1579.984129975 53.076473126
+boundary plus reserve charge 0.0 4.8412e-05 left 3112.199730136 1579.984129975 53.076424714
+all positive True slack per spin in millionths 13.26910617837664
+conditional sufficient t above 0.6777820128770107 round up 677783/1000000 0.677783 slack per spin 0.7282009337542844
+Rejected missing widths, missing terms, bad contraction and invalid direct entries
+Arithmetic only. All intervals, coverage and numerical hypotheses require separate justification.
+        1.13 real         0.74 user         0.14 sys
+            75612160  maximum resident set size
+            61325888  peak memory footprint
+exit 0
+recorded computation

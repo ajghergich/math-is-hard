@@ -1,0 +1,12 @@
+recorded computation
+worker python3.14 -Bu ./review2/affine.py ./g20/best6.json ./g20/ibest6.json --save ./g20/dbest6.json 
+reduced p,m 0.00884572141 0.00041802734 boundary extra <= 0.12598706900622922 charged 1/L
+returns per cell in millionths [('square', 35.5695313), ('signed branches', 1.2647179), ('absolute rank two', 3.6416664), ('8..11', 3.6029561), ('12..17', 6.9445497), ('narrow', 15.1703851), ('band16..22', 4.9068085), ('width23+', 3.4454396)]
+revised conditional energy room in millionths 127.62247823633757
+sufficient above 0.677756751501866 endpoint 677757/1000000 0.677757 spin margin in millionths 0.18332398274765488
+D <= 7/625 condition t > 0.6777440086936825 selected t 135549/200000 0.677745 slack in millionths per spin 0.5648777339505038
+        0.10 real         0.08 user         0.01 sys
+            25477120  maximum resident set size
+            16220544  peak memory footprint
+exit 0
+recorded computation

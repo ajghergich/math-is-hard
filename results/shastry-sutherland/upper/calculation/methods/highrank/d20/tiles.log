@@ -1,0 +1,10 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/tile_control.py 
+verified pairwise.py 579a78ee9c9e142d520c5410a02195b02a63917238c59ad32d0b0827bd7f3f09
+verified pairs.py a7c300f797185fe08ee410f4538b0219bed4f15d2c54657700d617de7d03bc6e
+PASS exact dyadics, all four seams, one and multiple tiles [288, 52]
+        0.44 real         0.36 user         0.03 sys
+            44122112  maximum resident set size
+             1474872  peak memory footprint
+exit 0
+recorded computation

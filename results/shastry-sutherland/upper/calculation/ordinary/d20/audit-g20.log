@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu ./ordinary/d20/audit20.py g20 
+PASS exact sector sizes, signed trace identity and rejected exchanged sign counts {1: [2118, 4758, 4852, 3063, 1377, 404, 86, 9, 1], -1: [2002, 4848, 4762, 3104, 1336, 414, 76, 10, 0]}
+overlap orders per sign [2064, 4626, 4302, 2502, 981, 257, 41, 3]
+PASS 218 prices and integers, all eight exact symmetric bend Gram inequalities cb8bdd2a8790eab292333ad8438110ad1a6a9ac943d49173158e16ebf3d431b7
+PASS rejected missing and 0.1 percent decreased prices, and 1 percent decreased bend bounds
+        2.59 real         1.63 user         0.11 sys
+            42057728  maximum resident set size
+            32965112  peak memory footprint
+exit 0
+recorded computation

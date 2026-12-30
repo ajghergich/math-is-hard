@@ -1,0 +1,12 @@
+recorded computation
+worker python3.9 -Bu ./g20/rowprice.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json ./methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json --save ./g20/row1.json 
+table 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc spec 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29
+./g20/rowprice.py:48: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  opt=linprog(np.r_[np.zeros(K),1.],A_ub=M,b_ub=np.array(rhs,dtype=float),
+row prices 158 440 24592 K 129.641506 negative control rejected
+row prices 158 440 24592 K 129.641506 negative control rejected
+        1.56 real         1.02 user         0.19 sys
+           128385024  maximum resident set size
+           111116888  peak memory footprint
+exit 0
+recorded computation

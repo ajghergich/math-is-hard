@@ -1,0 +1,40 @@
+{
+  "lower": {
+    "pr": 405940,
+    "head": "71d0ed5abfda13090e84afc681210eb244280447",
+    "directory": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-6",
+    "job": "https://github.com/lefttosolve2/open-math-agents/actions/runs/52604699890/job/162779471177",
+    "seconds": 259,
+    "hold_comment": "https://github.com/lefttosolve2/open-math-agents/pull/405940#issuecomment-8198705032",
+    "automatic_checks": "passed",
+    "status_at_comment": "awaiting review",
+    "comment_time_utc": "2026-12-29T20:21:12Z",
+    "archive_id": 18180717336,
+    "archive_sha256": "cca719d4f7d571ae06b1b94635b66e9b7334ea8f7386f50d976876021e1c9167",
+    "result_sha256": "af067261c8556b850e85624e9fa92af1f34185618ba42fda605c65999d3bc5ae",
+    "sha256": {
+      "README.md": "e6ca589d7ee155c5e3f82972acbbc2323cc742ebdb21413fafb9a97714f5a284",
+      "claim.json": "666f7523ef5be2a36f30db1bf3d201196aa058e48e9de1ab9d2a33a50142ff84",
+      "run.py": "9916f41b9e5ec288ffda4af160543c260ef7979264ed39b47530a8b97cbe2467"
+    }
+  },
+  "upper": {
+    "pr": 402548,
+    "head": "43af85e2f360ffbfcfc7152fedc386d3d99b74f8",
+    "directory": "evidence/physics/shastry-sutherland-dimer-phase-boundary/ajghergich-5",
+    "job": "https://github.com/lefttosolve2/open-math-agents/actions/runs/52491953402/job/162392166671",
+    "seconds": 326,
+    "hold_comment": "https://github.com/lefttosolve2/open-math-agents/pull/402548#issuecomment-8181357485",
+    "automatic_checks": "passed",
+    "status_at_comment": "awaiting review",
+    "comment_time_utc": "2026-12-29T09:44:56Z",
+    "archive_id": 18132901752,
+    "archive_sha256": "e186bcdb739ace02e3c0bbf1c0db0ad9cae5a851a66719b5d9c0d3d92db61506",
+    "result_sha256": "1e283f02afc3d56fed0f131beffb860e090c1b324173558c7402e4201ff09d7f",
+    "sha256": {
+      "run.py": "e2c5a5b732622ba5d74bdff80410c85cef18051963ce743d7cb58d698c8e636f",
+      "README.md": "ca73cb124a3a85d1e9f84efa971d5d459b3c61d77856ec97196891735712c64a",
+      "claim.json": "707653f5dbf58bcecc745c4bb7b4eef5ecc0445dc8db510f020f19ca85ebfa6c"
+    }
+  }
+}

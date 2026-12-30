@@ -1,0 +1,28 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/frontier/read.py paths 
+reading paths with added medium contacts False
+base bill, interior and affine hashes best6 f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a 4200690ecb12ff51c005fcc645b0727ae32468e54e4e2464521b0948ecf88b4e 2e4adc10bf1477c08268d800dac0b8b55bc4b7cb8acb67d6f5189e41b06a2ee1
+medium before and after gross µ, gain gross µ 104.863676769 64.793621264 40.070055504
+post-discount µ medium / small / total additional to cfinal_short --with-finite 37.380994525 7.554969641 44.935964167
+medium alone standalone against best6 165.00347276144558 0.677727610428983 21179/31250 0.2219952742951395
+medium and small standalone against best6 172.55844240335938 0.6777242963173541 27109/40000 0.4009923199383075
+next four rows use old gain column and NEW room, threshold, target and slack
+base bill, interior and affine hashes best6 f41ee852609234e2be718aed89cb5aa55cd21074af3da6d49cc1c34f0755d41a 4200690ecb12ff51c005fcc645b0727ae32468e54e4e2464521b0948ecf88b4e 2e4adc10bf1477c08268d800dac0b8b55bc4b7cb8acb67d6f5189e41b06a2ee1
+PASS unavailable rooted copies [[0, 0, 0, 0], [4, 3, 4, 4], [3, 4, 4, 5], [5, 5, 6, 5]]
+simple square only, and alternate two-halo gains for square, four short, perimeter 6 1.632064235 2.154162629 0.386714465 0.539888644
+finite supplement used True nonnegative subtotal 9.801438199 additional exact negative placements 1.220713503
+simple + clip gain floor µ 11.433502434 room µ 183.99194483784703 threshold ~ 0.6777192808851993 target 16943/25000 spin slack µ 0.40978933885574215
+simple + signed gain floor µ 12.654215937 room µ 185.21265834114917 threshold ~ 0.677718745410121 target 677719/1000000 spin slack µ 0.14507878367706611
+nested + signed gain floor µ 13.563028797 room µ 186.12147120126102 threshold ~ 0.6777183467531346 target 677719/1000000 spin slack µ 0.3722548469487401
+nested + six + signed gain floor µ 14.102917441 room µ 186.66135984534375 threshold ~ 0.6777181099275046 target 677719/1000000 spin slack µ 0.5072108782186944
+PASS alternative credits, 3 damaged branch controls rejected
+combined gain µ 56.369466601 room µ 183.99194483784703 threshold ~ 0.6777192808851993 target 16943/25000 spin slack µ 0.40978933885574215
+combined gain µ 57.590180104 room µ 185.21265834114917 threshold ~ 0.677718745410121 target 677719/1000000 spin slack µ 0.14507878367706611
+combined gain µ 58.498992964 room µ 186.12147120126102 threshold ~ 0.6777183467531346 target 677719/1000000 spin slack µ 0.3722548469487401
+combined gain µ 59.038881609 room µ 186.66135984534375 threshold ~ 0.6777181099275046 target 677719/1000000 spin slack µ 0.5072108782186944
+PASS 6 damaged ledgers rejected, unchanged ordinary and boundary payments used
+        0.18 real         0.16 user         0.01 sys
+            26820608  maximum resident set size
+            17645928  peak memory footprint
+exit 0
+recorded computation

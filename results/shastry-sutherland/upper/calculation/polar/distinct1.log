@@ -1,0 +1,170 @@
+recorded computation
+worker python3.14 -Bu ./polar/ends.py 1 6 5 --save ./polar/distinct1.json 
+PASS toy switches, horizontal crossing, spanning group and prescribed terminal
+PASS source cancellation, both exits, shared pair link, clipping and empty word links
+source change 3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03 1 False
+end price g20 b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc 1 fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9 841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c
+polar inputs 1 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 edf962183ce7150cff7d5f7d5f897baf0d92de78dab4cd17e2cb9374823f4418
+opposite ends b6326064ab80f7ab018e594ee65b72aebbc9075b82f145f4c921ffdd6d9dd97a f615b71fb3ff2ef3370c3c21757eebf1fa58c080004294bba7d4cc0acf6fcb3e 1 False
+replaced constants 0.11699047212827067 0.11977200531827394 0.20613814200178202 dyadic log -25358 source 654c6e8eee57339748a2394b073b60c24934b4fadce81e01b72351d1ce274a9c elapsed 0.051 peak 47775744
+word 6 1 5 1 elapsed 0.519 peak 191791104
+split 1 1 0 elapsed 0.519 peak 191840256
+word 6 2 13 3 elapsed 0.52 peak 191922176
+split 2 3 0 elapsed 0.52 peak 191922176
+word 6 3 51 10 elapsed 0.521 peak 192020480
+split 3 9 1 elapsed 0.521 peak 192020480
+word 6 4 160 37 elapsed 0.527 peak 192823296
+split 4 32 5 elapsed 0.527 peak 192823296
+word 6 5 550 141 elapsed 0.529 peak 193265664
+split 5 116 25 elapsed 0.529 peak 193298432
+word 6 6 1758 512 elapsed 0.532 peak 194445312
+split 6 404 108 elapsed 0.532 peak 194445312
+grouped 6 6 1441 elapsed 0.537 peak 196902912
+word 6 7 5986 1882 elapsed 0.539 peak 197083136
+split 7 1534 348 elapsed 0.539 peak 197083136
+grouped 6 7 3802 elapsed 0.555 peak 204292096
+word 6 8 19034 6684 elapsed 0.558 peak 205242368
+split 8 5219 1465 elapsed 0.559 peak 205242368
+grouped 6 8 9306 elapsed 0.623 peak 241876992
+word 6 9 63132 23574 elapsed 0.63 peak 246448128
+split 9 18758 4816 elapsed 0.635 peak 248741888
+grouped 6 9 19966 elapsed 0.868 peak 302874624
+word 6 10 202838 81578 elapsed 0.893 peak 319160320
+split 10 64500 17078 elapsed 0.906 peak 319193088
+grouped 6 10 40769 elapsed 1.83 peak 384188416
+word 6 11 663173 281443 elapsed 2.015 peak 492879872
+split 11 222782 58661 elapsed 2.067 peak 499171328
+grouped 6 11 73067 elapsed 5.693 peak 547356672
+word 6 12 2135677 960864 elapsed 6.24 peak 1127874560
+split 12 758407 202457 elapsed 6.45 peak 1302331392
+grouped 6 12 127076 elapsed 20.931 peak 1311473664
+word 6 1 5 1 elapsed 21.402 peak 1311473664
+split 1 1 0 elapsed 21.402 peak 1311473664
+word 6 2 13 3 elapsed 21.403 peak 1311473664
+split 2 3 0 elapsed 21.403 peak 1311473664
+word 6 3 51 10 elapsed 21.404 peak 1311473664
+split 3 9 1 elapsed 21.404 peak 1311473664
+word 6 4 160 37 elapsed 21.405 peak 1311473664
+split 4 32 5 elapsed 21.405 peak 1311473664
+word 6 5 550 141 elapsed 21.406 peak 1311473664
+split 5 116 25 elapsed 21.406 peak 1311473664
+word 6 6 1758 512 elapsed 21.409 peak 1311473664
+split 6 404 108 elapsed 21.409 peak 1311473664
+grouped 6 6 1441 elapsed 21.414 peak 1311473664
+word 6 7 5986 1882 elapsed 21.415 peak 1311473664
+split 7 1534 348 elapsed 21.415 peak 1311473664
+grouped 6 7 3802 elapsed 21.43 peak 1311473664
+word 6 8 19034 6684 elapsed 21.432 peak 1311473664
+split 8 5219 1465 elapsed 21.434 peak 1311473664
+grouped 6 8 9306 elapsed 21.491 peak 1311473664
+word 6 9 63132 23574 elapsed 21.497 peak 1311473664
+split 9 18758 4816 elapsed 21.501 peak 1311473664
+grouped 6 9 19966 elapsed 21.729 peak 1311473664
+word 6 10 202838 81578 elapsed 21.754 peak 1311473664
+split 10 64500 17078 elapsed 21.767 peak 1311473664
+grouped 6 10 40769 elapsed 22.665 peak 1311473664
+word 6 11 663173 281443 elapsed 22.772 peak 1311473664
+split 11 222782 58661 elapsed 22.82 peak 1311473664
+grouped 6 11 73067 elapsed 26.555 peak 1311473664
+word 6 12 2135677 960864 elapsed 27.145 peak 1311473664
+split 12 758407 202457 elapsed 27.342 peak 1311473664
+grouped 6 12 127076 elapsed 41.83 peak 1311473664
+finite 6 18 [0.00957061 0.01964409] elapsed 43.237 peak 1311473664
+finite 6 19 [0.01469753 0.0346297 ] elapsed 43.308 peak 1311473664
+finite 6 20 [0.02149768 0.05736824] elapsed 43.392 peak 1311473664
+finite 6 21 [0.03139132 0.09385477] elapsed 43.523 peak 1311473664
+finite 6 22 [0.0404633  0.13393695] elapsed 43.695 peak 1311473664
+finite 6 23 [0.04888122 0.17495304] elapsed 43.917 peak 1311473664
+finite 6 24 [0.05417351 0.20588425] elapsed 44.174 peak 1311473664
+word 5 1 4 1 elapsed 45.604 peak 1311473664
+split 1 0 0 elapsed 45.604 peak 1311473664
+word 5 2 10 3 elapsed 45.604 peak 1311473664
+split 2 0 0 elapsed 45.605 peak 1311473664
+word 5 3 35 10 elapsed 45.605 peak 1311473664
+split 3 0 0 elapsed 45.605 peak 1311473664
+word 5 4 102 37 elapsed 45.605 peak 1311473664
+split 4 0 0 elapsed 45.605 peak 1311473664
+word 5 5 327 125 elapsed 45.605 peak 1311473664
+split 5 0 0 elapsed 45.605 peak 1311473664
+word 5 6 1009 445 elapsed 45.605 peak 1311473664
+split 6 0 0 elapsed 45.606 peak 1311473664
+grouped 5 6 831 elapsed 45.606 peak 1311473664
+word 5 7 3156 1465 elapsed 45.607 peak 1311473664
+split 7 0 0 elapsed 45.607 peak 1311473664
+grouped 5 7 1993 elapsed 45.608 peak 1311473664
+word 5 8 9611 4865 elapsed 45.609 peak 1311473664
+split 8 0 0 elapsed 45.61 peak 1311473664
+grouped 5 8 4589 elapsed 45.614 peak 1311473664
+word 5 9 30017 15745 elapsed 45.617 peak 1311473664
+split 9 0 0 elapsed 45.621 peak 1311473664
+grouped 5 9 8841 elapsed 45.631 peak 1311473664
+word 5 10 91994 51536 elapsed 45.641 peak 1311473664
+split 10 0 0 elapsed 45.654 peak 1311473664
+grouped 5 10 16899 elapsed 45.688 peak 1311473664
+word 5 11 284852 166045 elapsed 45.727 peak 1311473664
+split 11 0 0 elapsed 45.775 peak 1311473664
+grouped 5 11 27954 elapsed 45.872 peak 1311473664
+word 5 12 874124 532635 elapsed 46.033 peak 1322516480
+split 12 0 0 elapsed 46.237 peak 1701642240
+grouped 5 12 45555 elapsed 46.545 peak 1701642240
+word 5 1 4 1 elapsed 46.979 peak 1701642240
+split 1 0 0 elapsed 46.979 peak 1701642240
+word 5 2 10 3 elapsed 46.979 peak 1701642240
+split 2 0 0 elapsed 46.979 peak 1701642240
+word 5 3 35 10 elapsed 46.979 peak 1701642240
+split 3 0 0 elapsed 46.98 peak 1701642240
+word 5 4 102 37 elapsed 46.98 peak 1701642240
+split 4 0 0 elapsed 46.98 peak 1701642240
+word 5 5 327 125 elapsed 46.98 peak 1701642240
+split 5 0 0 elapsed 46.98 peak 1701642240
+word 5 6 1009 445 elapsed 46.98 peak 1701642240
+split 6 0 0 elapsed 46.98 peak 1701642240
+grouped 5 6 831 elapsed 46.981 peak 1701642240
+word 5 7 3156 1465 elapsed 46.981 peak 1701642240
+split 7 0 0 elapsed 46.982 peak 1701642240
+grouped 5 7 1993 elapsed 46.983 peak 1701642240
+word 5 8 9611 4865 elapsed 46.984 peak 1701642240
+split 8 0 0 elapsed 46.985 peak 1701642240
+grouped 5 8 4589 elapsed 46.989 peak 1701642240
+word 5 9 30017 15745 elapsed 46.992 peak 1701642240
+split 9 0 0 elapsed 46.995 peak 1701642240
+grouped 5 9 8841 elapsed 47.005 peak 1701642240
+word 5 10 91994 51536 elapsed 47.015 peak 1701642240
+split 10 0 0 elapsed 47.025 peak 1701642240
+grouped 5 10 16899 elapsed 47.055 peak 1701642240
+word 5 11 284852 166045 elapsed 47.091 peak 1701642240
+split 11 0 0 elapsed 47.13 peak 1701642240
+grouped 5 11 27954 elapsed 47.227 peak 1701642240
+word 5 12 874124 532635 elapsed 47.385 peak 1701642240
+split 12 0 0 elapsed 47.525 peak 1701642240
+grouped 5 12 45555 elapsed 47.864 peak 1701642240
+finite 5 18 [0.56422272 2.03945155] elapsed 47.989 peak 1701642240
+finite 5 19 [0.48783967 1.86214726] elapsed 48.025 peak 1701642240
+finite 5 20 [0.39360171 1.56642912] elapsed 48.079 peak 1701642240
+finite 5 21 [0.30306923 1.2727469 ] elapsed 48.141 peak 1701642240
+finite 5 22 [0.20791121 0.90269879] elapsed 48.22 peak 1701642240
+finite 5 23 [0.13333641 0.59014624] elapsed 48.311 peak 1701642240
+finite 5 24 [0.08835509 0.39257235] elapsed 48.402 peak 1701642240
+width6-18 18 marked old/new 0.0328221 0.0196442
+width6-19 19 marked old/new 0.0599233 0.0346298
+width6-20 20 marked old/new 0.1027868 0.0573684
+width6-21 21 marked old/new 0.1750857 0.0938549
+width6-22 22 marked old/new 0.2597842 0.1339371
+width6-23 23 marked old/new 0.3502324 0.1749533
+width6-24 24 marked old/new 0.4237874 0.2058845
+width6-tail 25 marked old/new 5.8594655 2.4861908
+width5-18 18 marked old/new 3.4356834 2.0394536
+width5-19 19 marked old/new 3.2100939 1.8621492
+width5-20 20 marked old/new 2.7730861 1.5664307
+width5-21 21 marked old/new 2.3185597 1.2727482
+width5-22 22 marked old/new 1.6859822 0.9026997
+width5-23 23 marked old/new 1.1250304 0.5901469
+width5-24 24 marked old/new 0.7657818 0.3925728
+width5-tail 25 marked old/new 2.9249722 1.363222
+marked savings 12.307191
+saved 2aae6f0f6478ff9d18722ce0cf8c6b504060d378212ba580a5dc933a11fabe17
+       48.69 real        46.37 user         1.35 sys
+          1701642240  maximum resident set size
+          1995147376  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,48 @@
+recorded computation
+worker python3.14 -W error::RuntimeWarning -Bu ./geometric/replay.py wide 
+replay 54a342f948a79f65b9215c904fdb39b5f45ebc7ecd3791ba5888eb36cc15d1d0 crosscheck 3c07911b468d4e5649b5ccddd4a000f8ed16801d9630858682686a1847b0c2a4 python 3.14.0 (main, Oct 28 2025, 12:03:45) [Clang 20.1.4 ] numpy 2.5.5
+reconstructed 0 blocks 175 port budgets 425 contact checks 22671 zero rejected
+reconstructed 1 blocks 175 port budgets 425 contact checks 22671 zero rejected
+independent price checksum e99a25bb3f22a631e4696c46d16e4309a11bd841948e7ba61cd93972dffbafb0
+stage states 7 m 3924198 247371 time 2.69 KiB 390496256
+stage arcs 7 m 13564034 time 3.384 KiB 772046848
+stage checked m 7 False 14 time 5.541 KiB 849870848
+stage checked m 7 True 12 time 10.632 KiB 952221696
+stage raw 0.9146171652214259 [0.23904167 0.00564683 0.00839395 0.35008914 0.00703945 0.01057367] time 11.897 KiB 952221696
+replayed m 7 (6, 4, 4) 0 [263620713187033409, 68899138879744249, 1627590322273929, 2419395068545404, 100906426189380609, 2028984719469026, 3047655643674321]
+stage states 6 t 1085785 59466 time 12.293 KiB 952221696
+stage arcs 6 t 3530005 time 12.444 KiB 952221696
+stage checked t 6 False 12 time 12.736 KiB 952221696
+stage checked t 6 True 11 time 13.263 KiB 952221696
+replayed t 6 (7, 7, 7) 328319880508362 (252209501653301, 325718084530892)
+stage states 7 t 7156893 354314 time 17.465 KiB 952221696
+stage arcs 7 t 23461384 time 18.927 KiB 982663168
+stage checked t 7 False 12 time 20.942 KiB 1090764800
+stage checked t 7 True 11 time 24.698 KiB 1090764800
+replayed t 7 (7, 5, 5) 167127339315708 (126898379685461, 164116580073559)
+stage states 6 a 1037630 59466 time 25.43 KiB 1090764800
+stage arcs 6 a 3530197 time 25.586 KiB 1090764800
+stage checked a 6 False 14 time 26.654 KiB 1090764800
+replayed a 6 (7, 7, 7) 0 (41104427568027, 61102528392885)
+stage states 8 a 3334322 198926 time 28.042 KiB 1090764800
+stage arcs 8 a 10483365 time 28.552 KiB 1090764800
+stage checked a 8 False 14 time 31.704 KiB 1090764800
+replayed a 8 (4, 4, 4) 0 (11054216588571, 17336975722641)
+stage states 9 a 5932675 370634 time 34.561 KiB 1090764800
+stage arcs 9 a 18006356 time 35.697 KiB 1090764800
+stage checked a 9 False 14 time 41.778 KiB 1090764800
+replayed a 9 (4, 4, 3) 0 (7426966694907, 12454718410007)
+stage states 10 a 4935558 291319 time 44.328 KiB 1090764800
+stage arcs 10 a 14707488 time 45.155 KiB 1090764800
+stage checked a 10 False 15 time 50.13 KiB 1090764800
+replayed a 10 (3, 3, 2) 0 (6261490553951, 11180806768802)
+stage states 11 a 6772368 214612 time 54.954 KiB 1090764800
+stage arcs 11 a 21008259 time 56.448 KiB 1090764800
+stage checked a 11 False 16 time 64.205 KiB 1090764800
+replayed a 11 (3, 2, 2) 0 (4508958748646, 8168730804966)
+PASS identical wide fields, openings, terminals, rational continuation
+       64.32 real        60.99 user         1.76 sys
+          1090764800  maximum resident set size
+          1294321248  peak memory footprint
+exit 0
+recorded computation

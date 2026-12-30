@@ -1,0 +1,16 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/joint_check.py joint --log ./methods/highrank/d20/joint-g20.log --merge ./small/higher/atoms/g38.json --save direct42 
+inputs 8984e2260d192267383fd492ffcc71494dd8db6ee926f1c76cef147e60899371 e270fd3f8a2c059f8aed85e9d46d818d4d3cf0f4e5b893094a62043c53412b89 bb9f7ba31b44e9fd9241cae77f95008b7f593880c8ebb69fb67d9499e67b3970
+unsigned 51 0.03418986220851586 0.03346132568967879
+unsigned 59 0.04497100005238996 0.03517713471822032
+unsigned 73 0.04428165668141197 0.03528746571112813
+unsigned 304 0.040386699959541826 0.03542780491367385
+new direct-only total 0.1638292189018596 0.1393537310327011
+other direct prices are conditional on their own checks e7cadc6a26a4d2f0e0bdde276c6c2e2d5fbbe23c2e769e9cfcd80c6e295d7f87
+saved ./methods/highrank/d20/direct42.json 42 b8946c08ebb30889dcba33c56b958b091f095a32b2f2115b8606587dd81de5f6
+PASS signed terms, base and tail geometry, coefficients, radii, rejected five corruptions
+        0.05 real         0.03 user         0.01 sys
+            25296896  maximum resident set size
+             1524024  peak memory footprint
+exit 0
+recorded computation

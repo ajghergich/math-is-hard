@@ -1,0 +1,12 @@
+recorded computation
+worker python3.9 -Bu ./g20/corrections.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json --tilt 1.009 --out ./g20/mark1.json 
+file ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc
+./g20/corrections.py:127: OptimizeWarning: Unrecognized options detected: {'threads': 1, 'parallel': False}. These will be passed to HiGHS verbatim.
+  opt=linprog(objective,A_ub=mat,b_ub=np.array(rhs,dtype=float),bounds=(0,None),
+marked inequalities 34224 variables 550 rates 83 support 201 mark cap 46.307533 control rejected
+marked inequalities 34224 variables 550 rates 83 support 201 mark cap 46.307533 control rejected
+        1.98 real         1.32 user         0.17 sys
+           147030016  maximum resident set size
+           127451760  peak memory footprint
+exit 0
+recorded computation

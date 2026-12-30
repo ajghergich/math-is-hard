@@ -1,0 +1,19 @@
+{
+  "bowtie10.json": "2cc7a6b5856e508dd6b367202738972efcea2530a1f880d808e88446f2cd361e",
+  "bowtie12.json": "85888eb8c291b19e1f2f208e814432e7a695d8177714b17c4a11cd38e0632d7a",
+  "bowtieLong.json": "3794edd982bc67a150960c328aa9a4ecfebb906660b8c319033b6f60256bccf6",
+  "bowtieShort4.json": "0a9d33be5e0a15513375366960a7bdd8efeb2a4394a961a7e083d3eddd61416a",
+  "bowtieShort6.json": "91c87df0a8dce58de8334eab808cdbbc0fa2dad4adb7d0e4cdb4fe5784632d1a",
+  "bowtieShort8.json": "52e5ab5b7dacb56cad189484c317740233aef0fc0db94e26847866dbf0b91cba",
+  "compact4.json": "f8f2ea2c14b1131d7296ea86d1d3ce8a3a0e3cb16070175db3366a171579a793",
+  "conservative.json": "bb26f2570e1ccd4e0014f429196554544d87c58e3c3b836830f8f59bb162319d",
+  "dumbbell.json": "a23c9269adbb4761b928ab8662bcd56cd1d78e32000428767cc3957e213ae8c0",
+  "junction012.log": "76a16f3fccdbcce5899e2e3e7b662943376f45f6cacff0251d77bfccce4eb537",
+  "junction013.log": "937dfed72968d518bd192836146781d0bf185b628970bd1441c914c9b002fe42",
+  "junction023.log": "25ae2edce6d08da09bec52681703aa3acfcece0f8bcaa193bacacaecee056c1e",
+  "junction123.log": "a1cdf556426d56b521baaac6e9ccaaeae2f41aa1086a82764aeaa44bb8210c8c",
+  "theta4.json": "8204eeb800d1158f0ac21e64b618ff1a8ee1f589f4b2ddc5a57d3b85869e7cdd",
+  "theta6.json": "42829ddf9cc8eb4e3fc88f777beb2d7ecd5d3a49aed661b60e553bc5ead05c04",
+  "theta8.json": "e193d942044f0ae3cf32218717c0ea6df470469b10eecfead279094c8da80c91",
+  "thetaGeneric.json": "dba8b539df2bd6081b644de6fd706c3b40ed9894c63e62063ade21f34395cd66"
+}

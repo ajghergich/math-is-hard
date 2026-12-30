@@ -1,0 +1,13 @@
+recorded computation
+worker python3.14 -Bu ./review2/drift.py 
+one 22 changed 1 new higher 0 max abs 1.1102230246251565e-16 max relative 1.6308127143776908e-16 units 2^-60 128
+horizontal 98 changed 12 new higher 4 max abs 1.3877787807814457e-17 max relative 6.390186274868775e-16 units 2^-60 16
+vertical 98 changed 17 new higher 9 max abs 2.0816681711721685e-17 max relative 1.1816187695608594e-15 units 2^-60 24
+all 218 changed 30 new higher 13 max abs 1.1102230246251565e-16 max relative 1.1816187695608594e-15 units 2^-60 128
+tables cb8bdd2a8790eab292333ad8438110ad1a6a9ac943d49173158e16ebf3d431b7 1d765492568a8f3a1fe38228a9400b5895c88b05b04175b20555c7c883d2460c
+PASS relative agreement, unused entries, labels, integer prices and metadata. Different tables. Use original G20.
+        0.17 real         0.06 user         0.03 sys
+            33226752  maximum resident set size
+            21856760  peak memory footprint
+exit 0
+recorded computation

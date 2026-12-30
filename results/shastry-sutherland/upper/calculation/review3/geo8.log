@@ -1,0 +1,9 @@
+recorded computation
+worker python3.14 -Bu ./review2/proofgeom.py 8 
+Checked ordered theta geometry, hashes and continuation counts 6 82 308 and rejected duplicate
+Checked ordered theta geometry, hashes and continuation counts 8 480 76 and rejected duplicate
+        0.05 real         0.04 user         0.00 sys
+            25903104  maximum resident set size
+            16810344  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,17 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/patch_rows.py g20 --measured controls.jsonl light.jsonl top.jsonl --partial or.jsonl --caps caps44.npz --out patched.jsonl 
+measurement ./methods/highrank/d20/runs/d20/g20/or.jsonl fb306cb02283e664c4d14584581f1690b0f08ddbae78cb7a8fea16c4e60d7be0
+input ./methods/highrank/d20/runs/d20/g20/controls.jsonl ec26bf7b1301993f3afbec3644dd9f55da0ae1db9da873889d32c53d0c03e19c
+input ./methods/highrank/d20/runs/d20/g20/light.jsonl 2a614e057a6f188dc7f51147c987da392b6f8b47bf4084866305221996d4ff63
+input ./methods/highrank/d20/runs/d20/g20/top.jsonl 4749530514f029a3a3a6d652150642936deeedfbeb4e30d2ac8b296856adc844
+input ./methods/highrank/d20/runs/d20/g20/low.jsonl 8d84258e9ff19d2790c71e159f787525ad1b458168acf1679ea7c1849720fa53
+input ./methods/highrank/d20/runs/d20/g20/high.jsonl bf25bef97ae147f979620df15031d0d5bda82ef0c8c53ee4a60c00aa98c613bd
+direct 423 compositional 66
+ordinary and response overlays [2, 4, 8, 10, 14, 16, 25, 27, 71, 72, 73, 78, 89, 91, 96, 146, 147, 152, 153, 163, 164, 168, 169, 189, 190, 195, 196, 207, 208, 213, 214, 220, 222, 235, 237, 240, 255, 304, 305, 308, 309, 310, 312, 313, 330, 332, 334, 335, 339, 340, 342, 345, 347, 360, 362, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487]
+full measurements supersede partial [238, 253, 307, 315, 317, 337, 338, 343, 474, 475, 476]
+wrote ./methods/highrank/d20/runs/d20/g20/patched.jsonl a41a4c96db1ffc9f56447fc24baf9f7f78d4c457c72f244c403bb508b3986009
+        0.20 real         0.13 user         0.02 sys
+            34521088  maximum resident set size
+             1491256  peak memory footprint
+exit 0
+recorded computation

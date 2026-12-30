@@ -1,0 +1,13 @@
+recorded computation
+worker python3.9 -Bu ./lead/exact_state.py ./dressing/g20b.npy --js 01110210 --g 3389/5000 --out ./lead/exact-g20.json 
+state 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 source e557128a2d258e5954b8eb6843a72dd862df1aa20f910a7ee04f8cc019212fbc seconds 2.831560916
+exact gram 0 lower relative 5.9604628284780514e-08
+exact gram 1 lower relative 5.960463947329819e-08
+exact gram 2 lower relative 5.9604641602155753e-08
+exact gram 3 lower relative 5.960464241159367e-08
+tree only 01110210 g 3389/5000 cross 0.678825538201984 D 0.007543277096078776 S -0.563536955473607 cell excess 0.0023117147042717285 seconds 4.776240791
+        4.91 real         3.16 user         0.09 sys
+           117342208  maximum resident set size
+           130974248  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,86 @@
+Geometry OK: eight square bonds covered once per cell; each dimer occurs in 36 images
+Exact geometry, spin and overlap checks passed. Square 6523/10000, dimer 1, h 3/20, triplet price 238/32853
+Checked ordered transfer orbits on both placements.
+Local extra on (1, 1, 1) = 7/500000
+local block (1, 1, 1), size 6194, rank 712, reserve 1.42e-05
+Local extra on (1, 1, -1) = 7/500000
+local block (1, 1, -1), size 6066, rank 680, reserve 1.42e-05
+Local extra on (1, -1, 1) = 7/500000
+local block (1, -1, 1), size 5996, rank 679, reserve 1.42e-05
+Local extra on (1, -1, -1) = 7/500000
+local block (1, -1, -1), size 6124, rank 720, reserve 1.42e-05
+Local extra on (-1, 1, 1) = 7/500000
+local block (-1, 1, 1), size 6031, rank 681, reserve 1.42e-05
+Local extra on (-1, 1, -1) = 7/500000
+local block (-1, 1, -1), size 6159, rank 711, reserve 1.42e-05
+Local extra on (-1, -1, 1) = 7/500000
+local block (-1, -1, 1), size 6089, rank 710, reserve 1.42e-05
+Local extra on (-1, -1, -1) = 7/500000
+local block (-1, -1, -1), size 5961, rank 671, reserve 1.45e-05
+Triplet price 238/32853, effective shift 0.149999548359, local projection radius 5.82e-07
+Exact character transfer passed. Frame errors [7.884268272059735e-07, 7.848370809364377e-07]
+Exact units 1e-12, sum of squared whitening bounds at most 7078342175255
+Reflection whitening passed, 295771 columns on each side. Maximum reciprocal 3.50250045. Approximate whitening norm product bound 3.53905114.
+Reflected Schur test at spin and parity (2, 1), (39739, 39727) columns, packed in 25 slabs
+Mixed Gram (2, 1) cast allowance at most 10032358 units of 1e-12.
+Exact units 1e-12 at (2, 1), radius at most 10243977, reserve at least 29786488
+Reflected Schur test at spin and parity (2, -1), (39704, 39716) columns, packed in 27 slabs
+Mixed Gram (2, -1) cast allowance at most 10930840 units of 1e-12.
+Exact units 1e-12 at (2, -1), radius at most 10243966, reserve at least 29764908
+Reflected Schur test at spin and parity (1, 1), (35177, 35165) columns, packed in 22 slabs
+Mixed Gram (1, 1) cast allowance at most 9264877 units of 1e-12.
+Exact units 1e-12 at (1, 1), radius at most 10244400, reserve at least 29773188
+Reflected Schur test at spin and parity (1, -1), (35152, 35164) columns, packed in 23 slabs
+Mixed Gram (1, -1) cast allowance at most 9781844 units of 1e-12.
+Exact units 1e-12 at (1, -1), radius at most 10244407, reserve at least 29745440
+Reflected Schur test at spin and parity (3, 1), (30749, 30732) columns, packed in 17 slabs
+Mixed Gram (3, 1) cast allowance at most 5014822 units of 1e-12.
+Exact units 1e-12 at (3, 1), radius at most 10240237, reserve at least 29973458
+Reflected Schur test at spin and parity (3, -1), (30712, 30729) columns, packed in 19 slabs
+Mixed Gram (3, -1) cast allowance at most 5911409 units of 1e-12.
+Exact units 1e-12 at (3, -1), radius at most 10240233, reserve at least 29953500
+Reflected Schur test at spin and parity (4, 1), (17577, 17571) columns, packed in 10 slabs
+Mixed Gram (4, 1) cast allowance at most 1620093 units of 1e-12.
+Exact units 1e-12 at (4, 1), radius at most 10236118, reserve at least 30210316
+Reflected Schur test at spin and parity (4, -1), (17557, 17563) columns, packed in 10 slabs
+Mixed Gram (4, -1) cast allowance at most 1737164 units of 1e-12.
+Exact units 1e-12 at (4, -1), radius at most 10236107, reserve at least 30197054
+Reflected Schur test at spin and parity (0, 1), (14220, 14215) columns, packed in 9 slabs
+Mixed Gram (0, 1) cast allowance at most 2426998 units of 1e-12.
+Exact units 1e-12 at (0, 1), radius at most 10240420, reserve at least 30056056
+Reflected Schur test at spin and parity (0, -1), (14203, 14208) columns, packed in 10 slabs
+Mixed Gram (0, -1) cast allowance at most 2708043 units of 1e-12.
+Exact units 1e-12 at (0, -1), radius at most 10240403, reserve at least 30033516
+Reflected Schur test at spin and parity (5, 1), (7527, 7517) columns, packed in 4 slabs
+Mixed Gram (5, 1) cast allowance at most 314157 units of 1e-12.
+Exact units 1e-12 at (5, 1), radius at most 10233828, reserve at least 30398011
+Reflected Schur test at spin and parity (5, -1), (7511, 7521) columns, packed in 4 slabs
+Mixed Gram (5, -1) cast allowance at most 342724 units of 1e-12.
+Exact units 1e-12 at (5, -1), radius at most 10233823, reserve at least 30389180
+Reflected Schur test at spin and parity (6, 1), (2372, 2371) columns, packed in 1 slabs
+Mixed Gram (6, 1) cast allowance at most 24949 units of 1e-12.
+Exact units 1e-12 at (6, 1), radius at most 10233123, reserve at least 30484972
+Reflected Schur test at spin and parity (6, -1), (2366, 2367) columns, packed in 1 slabs
+Mixed Gram (6, -1) cast allowance at most 26992 units of 1e-12.
+Exact units 1e-12 at (6, -1), radius at most 10233124, reserve at least 30484740
+Reflected Schur test at spin and parity (7, -1), (523, 527) columns, packed in 1 slabs
+Mixed Gram (7, -1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (7, -1), radius at most 10233003, reserve at least 30517364
+Reflected Schur test at spin and parity (7, 1), (525, 521) columns, packed in 1 slabs
+Mixed Gram (7, 1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (7, 1), radius at most 10233003, reserve at least 30517363
+Reflected Schur test at spin and parity (8, 1), (74, 74) columns, packed in 1 slabs
+Mixed Gram (8, 1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (8, 1), radius at most 10232993, reserve at least 30517555
+Reflected Schur test at spin and parity (8, -1), (73, 73) columns, packed in 1 slabs
+Mixed Gram (8, -1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (8, -1), radius at most 10232993, reserve at least 30517555
+Reflected Schur test at spin and parity (9, -1), (5, 6) columns, packed in 1 slabs
+Mixed Gram (9, -1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (9, -1), radius at most 10232992, reserve at least 30517576
+Reflected Schur test at spin and parity (9, 1), (5, 4) columns, packed in 1 slabs
+Mixed Gram (9, 1) cast allowance at most 0 units of 1e-12.
+Exact units 1e-12 at (9, 1), radius at most 10232992, reserve at least 30517576
+Exact units 1e-12, cross norm at most 999985127017, effective shift at least 149999548358, local reserve at least 14227583
+Normalized cross norm < 1. Approximate upper estimate 0.999985127016558. Certified lower endpoint 32853/50000 (0.657060000000).
+{"interval": ["32853/50000", "1"]}

@@ -1,0 +1,15 @@
+recorded computation
+worker python3.14 -Bu ./small/higher/atoms/readfast.py g20 ./small/higher/atoms/g16.log --check 
+square a49ddc504af21f9a1eca5085700447bf33882348f13497ae90af4e39a2a7aab6
+PASS changed inputs, geometry, order, count, content, mask, square, guarded proposals when used and understated price
+g16.log 2d3eee107bf5374b9ad047f407cbf4e98043d73cdfdfcf4dff39c9a48c3ef930 count 1 ranks [16, 10, 4, 2, 1]
+input 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 b 500/499 up 3/250
+direct µ 39 2.106747873 8.239075581
+sign-free paid 1 of 513 direct counts 1 1 1
+positive, negative rooted and marked per cell, millionths 2.106747873 2.106747873 8.239075581
+masks positive, negative, marked 0x8000000000 0x8000000000 0x8000000000
+        0.43 real         0.34 user         0.02 sys
+            37928960  maximum resident set size
+            28639616  peak memory footprint
+exit 0
+recorded computation

@@ -1,0 +1,25 @@
+{
+  "g": "3389/5000",
+  "b": "500/499",
+  "axis": 0,
+  "targets": [
+    "eight"
+  ],
+  "state": "25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780",
+  "data_sha": "1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc",
+  "special_sha": "7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29",
+  "items": [
+    [
+      "width8-8-end9-stop24",
+      18,
+      "3813/100000",
+      "5393/50000"
+    ],
+    [
+      "width8-8-end12-stop0",
+      24,
+      "42967/100000",
+      "489/250"
+    ]
+  ]
+}

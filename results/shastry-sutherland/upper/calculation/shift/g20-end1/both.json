@@ -1,0 +1,188 @@
+{
+  "g": "3389/5000",
+  "b": "500/499",
+  "K": 12,
+  "data_sha": "1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc",
+  "special_sha": "7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29",
+  "items": [
+    [
+      "width6-18",
+      18,
+      "586371/5000000",
+      "14869/50000"
+    ],
+    [
+      "width6-19",
+      19,
+      "1727123/10000000",
+      "4953157/10000000"
+    ],
+    [
+      "width6-20",
+      20,
+      "1215633/5000000",
+      "311581/400000"
+    ],
+    [
+      "width6-21",
+      21,
+      "845359/2500000",
+      "11980229/10000000"
+    ],
+    [
+      "width6-22",
+      22,
+      "1916367/5000000",
+      "1482951/1000000"
+    ],
+    [
+      "width6-23",
+      23,
+      "76589/200000",
+      "1568269/1000000"
+    ],
+    [
+      "width6-24",
+      24,
+      "3606501/10000000",
+      "15254171/10000000"
+    ],
+    [
+      "width6-tail",
+      25,
+      "6895127/2500000",
+      "65716063/5000000"
+    ],
+    [
+      "width5-18",
+      18,
+      "34478591/10000000",
+      "143558261/10000000"
+    ],
+    [
+      "width5-19",
+      19,
+      "24300939/10000000",
+      "1613409/156250"
+    ],
+    [
+      "width5-20",
+      20,
+      "2101381/1250000",
+      "71608331/10000000"
+    ],
+    [
+      "width5-21",
+      21,
+      "1479113/1250000",
+      "51765877/10000000"
+    ],
+    [
+      "width5-22",
+      22,
+      "7842703/10000000",
+      "34931511/10000000"
+    ],
+    [
+      "width5-23",
+      23,
+      "4989901/10000000",
+      "22533487/10000000"
+    ],
+    [
+      "width5-24",
+      24,
+      "420197/1250000",
+      "15177757/10000000"
+    ],
+    [
+      "width5-tail",
+      25,
+      "12381729/10000000",
+      "57806583/10000000"
+    ],
+    [
+      "width13-15-end8-stop0",
+      28,
+      "107819/100000",
+      "693621/100000"
+    ],
+    [
+      "width11-12-end9-stop0",
+      24,
+      "183567/100000",
+      "562513/50000"
+    ],
+    [
+      "width10-10-end9-stop0",
+      22,
+      "45511/25000",
+      "1093267/100000"
+    ],
+    [
+      "width9-9-end9-stop22",
+      20,
+      "3/10000",
+      "7/12500"
+    ],
+    [
+      "width8-8-end9-stop22",
+      18,
+      "1601/100000",
+      "923/25000"
+    ],
+    [
+      "width7-7-end9-stop22",
+      18,
+      "329/800",
+      "146/125"
+    ],
+    [
+      "width9-9-end11-stop0",
+      22,
+      "26387/20000",
+      "177153/25000"
+    ],
+    [
+      "width8-8-end11-stop0",
+      22,
+      "33421/12500",
+      "675321/50000"
+    ],
+    [
+      "width7-7-end11-stop0",
+      22,
+      "525271/100000",
+      "614141/25000"
+    ]
+  ],
+  "input_hashes": {
+    "methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json": "1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc",
+    "methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json": "7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29",
+    "ordinary/d20/g20/coeff.npz": "06a81b0bf00f26bc08617c280fea88727a398ece8f18bc4642335af7c8baa3e6",
+    "allow/first-g20/allowance.json": "06e2e61f0366efdc73bacfa749bc1892dc3915b9ebc220645450a21077ca902c",
+    "shift/endprice.py": "fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9",
+    "shift/turns2.py": "841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c",
+    "shift/endmerge.py": "dcd9a1b045de132328d39150fefe02d528936bddb501ff3480b3991589fa1efc",
+    "aggregate/half.py": "c1246d794b6b13d87a47fc0d86a3044ae60cbe2cf5c47bd24d489dafbdf77ccd",
+    "g20/shortside.py": "42a1c90a06fbdebbc887c47b1575bb8d5c2aed49f9d8db4c9fbfcfde955c525b",
+    "g20/census.py": "9b7777709968e6bfad3a7a58ea092f9859a6a1630d9008617f78d17b515f923b",
+    "g20/wide.py": "e19a218ef202176159b4cafcac19f069035765c3cbe8e92f49481ae43b3cfe73",
+    "shift/g20-end1-0.json": "fa24aa9354ba6d9f1ea86fc4af2ca59f28a1ebae208b258e97f71d96a64bc3b5",
+    "shift/g20-end1-0.log": "6d84526525cab7d7630117c862a2533cde1afdf77b462990732f15e2bbb528a5",
+    "shift/g20-end1-1.json": "3187ca02e3f61fa42d7f63c434a2bd3b94b0e0f2d9d4f2efd9e313b51fa01e6d",
+    "shift/g20-end1-1.log": "bfe26e2042eac74ea92fe6626e493176b1ccbc402723af20a7b33731662d4338"
+  },
+  "sources": {
+    "half": "3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03",
+    "end": "b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc",
+    "generated": "ef3d3e06c37a00efe8b1e42463dea9fa8761f6cd12becfd618afe856dd1d3a21"
+  },
+  "verification": {
+    "shift/g20-end1/logged-sum.json": "714a7c7fba748c31372194b637f06eb74f99347bde1d1f2ff72ffdd20b261de5",
+    "shift/g20-end1-0.json": "fa24aa9354ba6d9f1ea86fc4af2ca59f28a1ebae208b258e97f71d96a64bc3b5",
+    "shift/g20-end1-1.json": "3187ca02e3f61fa42d7f63c434a2bd3b94b0e0f2d9d4f2efd9e313b51fa01e6d",
+    "shift/g20-end1-0.log": "6d84526525cab7d7630117c862a2533cde1afdf77b462990732f15e2bbb528a5",
+    "shift/g20-end1-1.log": "bfe26e2042eac74ea92fe6626e493176b1ccbc402723af20a7b33731662d4338"
+  }
+}

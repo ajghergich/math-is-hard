@@ -1,0 +1,28 @@
+recorded computation
+worker python3.14 -Bu ./methods/highrank/d20/check_patch.py g20 --folder patched --measured controls.jsonl light.jsonl top.jsonl --partial or.jsonl 
+audit plain 7585c24ccf3f38ab7cde55619e40f03e180dfbf3343a8b1d125c0fefdee81e67
+audit file controls.jsonl ec26bf7b1301993f3afbec3644dd9f55da0ae1db9da873889d32c53d0c03e19c
+audit file light.jsonl 2a614e057a6f188dc7f51147c987da392b6f8b47bf4084866305221996d4ff63
+audit file top.jsonl 4749530514f029a3a3a6d652150642936deeedfbeb4e30d2ac8b296856adc844
+audit file or.jsonl fb306cb02283e664c4d14584581f1690b0f08ddbae78cb7a8fea16c4e60d7be0
+PASS schedules on both sweeps, including two corruption checks 66
+rejected corrupted response 196 (0, 0)
+audit modified 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc
+audit file controls.jsonl ec26bf7b1301993f3afbec3644dd9f55da0ae1db9da873889d32c53d0c03e19c
+audit file light.jsonl 2a614e057a6f188dc7f51147c987da392b6f8b47bf4084866305221996d4ff63
+audit file top.jsonl 4749530514f029a3a3a6d652150642936deeedfbeb4e30d2ac8b296856adc844
+audit file or.jsonl fb306cb02283e664c4d14584581f1690b0f08ddbae78cb7a8fea16c4e60d7be0
+PASS schedules on both sweeps, including two corruption checks 66
+rejected corrupted response 196 (0, 0)
+audit minimum 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc
+audit file controls.jsonl ec26bf7b1301993f3afbec3644dd9f55da0ae1db9da873889d32c53d0c03e19c
+audit file light.jsonl 2a614e057a6f188dc7f51147c987da392b6f8b47bf4084866305221996d4ff63
+audit file top.jsonl 4749530514f029a3a3a6d652150642936deeedfbeb4e30d2ac8b296856adc844
+audit file or.jsonl fb306cb02283e664c4d14584581f1690b0f08ddbae78cb7a8fea16c4e60d7be0
+PASS schedules on both sweeps, including two corruption checks 66
+rejected corrupted response 196 (0, 0)
+        0.29 real         0.25 user         0.02 sys
+            31817728  maximum resident set size
+             1491256  peak memory footprint
+exit 0
+recorded computation

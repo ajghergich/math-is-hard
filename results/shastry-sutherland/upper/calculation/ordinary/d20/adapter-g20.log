@@ -1,0 +1,11 @@
+recorded computation
+worker python3.14 -Bu ./ordinary/d20/adapter.py g20 
+time 2.441 rss 144162816 checked state 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 coupling 3389/5000 tau 5.960464555214439e-08 repair distance squared 6.992555248300822e-17
+time 11.347 rss 172818432 exact center errors in 1e-18 units [2517, 2452, 6430, 6551] operator limit 250 /100
+time 11.354 rss 172818432 checked gauge 06a81b0bf00f26bc08617c280fea88727a398ece8f18bc4642335af7c8baa3e6 21c0c4b590bd4071a1f1d9265d6db02775d05e9c7cf559ec1a55c910ee682e4b
+PASS portable marked adapter e557128a2d258e5954b8eb6843a72dd862df1aa20f910a7ee04f8cc019212fbc 25834bfce345d71c7a6c66c3a3c1cc96cf4e5531ac3529728ae43051ef89e780 3389/5000 16777215/16777216 (0, 1, 1, 1, 0, 2, 1, 0)
+       11.51 real         9.83 user         0.24 sys
+           172818432  maximum resident set size
+           197935704  peak memory footprint
+exit 0
+recorded computation

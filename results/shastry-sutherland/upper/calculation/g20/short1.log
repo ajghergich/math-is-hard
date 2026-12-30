@@ -1,0 +1,145 @@
+recorded computation
+worker python3.14 -Bu ./g20/shortside.py ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json ./methods/highrank/d20/runs/d20/g20/patched/minimum-meta.json --save ./g20/short1.json 
+table ./methods/highrank/d20/runs/d20/g20/patched/minimum-fit.json 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 elapsed 0.059 peak 45481984
+replaced constants 0.11699047212827067 0.11977200531827394 0.20613814200178202 dyadic log -25358 source beb9c068d68910589932a6099a2d120c89f83c879ca27ed1878e835311848d8b elapsed 0.113 peak 46628864
+word 6 1 5 1 elapsed 0.632 peak 63438848
+split 1 1 0 elapsed 0.633 peak 63504384
+word 6 2 13 3 elapsed 0.634 peak 63668224
+split 2 3 0 elapsed 0.634 peak 63668224
+word 6 3 51 10 elapsed 0.635 peak 63766528
+split 3 9 1 elapsed 0.635 peak 63766528
+word 6 4 160 37 elapsed 0.639 peak 64618496
+split 4 32 5 elapsed 0.639 peak 64618496
+word 6 5 550 141 elapsed 0.641 peak 65044480
+split 5 116 25 elapsed 0.641 peak 65060864
+word 6 6 1758 512 elapsed 0.643 peak 66240512
+split 6 404 108 elapsed 0.643 peak 66240512
+grouped 6 6 1441 elapsed 0.648 peak 68943872
+word 6 7 5986 1882 elapsed 0.649 peak 68976640
+split 7 1534 348 elapsed 0.649 peak 68976640
+grouped 6 7 3802 elapsed 0.663 peak 76038144
+word 6 8 19034 6684 elapsed 0.669 peak 77971456
+split 8 5219 1465 elapsed 0.67 peak 79233024
+grouped 6 8 9306 elapsed 0.72 peak 111607808
+word 6 9 63132 23574 elapsed 0.729 peak 118472704
+split 9 18758 4816 elapsed 0.733 peak 120782848
+grouped 6 9 19966 elapsed 0.946 peak 179388416
+word 6 10 202838 81578 elapsed 0.981 peak 206979072
+split 10 64500 17078 elapsed 0.997 peak 208486400
+grouped 6 10 40769 elapsed 2.007 peak 286736384
+word 6 11 663173 281443 elapsed 2.244 peak 469598208
+split 11 222782 58661 elapsed 2.396 peak 514998272
+grouped 6 11 73067 elapsed 6.402 peak 611926016
+word 6 12 2135677 960864 elapsed 7.274 peak 1086521344
+split 12 758407 202457 elapsed 7.593 peak 1086521344
+grouped 6 12 127076 elapsed 24.94 peak 1086521344
+finite 6 18 [0.15313647 0.3948027 ] elapsed 27.508 peak 1086521344
+finite 6 19 [0.24104177 0.70372538] elapsed 27.606 peak 1086521344
+finite 6 20 [0.3660771  1.19027379] elapsed 27.769 peak 1086521344
+finite 6 21 [0.55056846 1.97371624] elapsed 27.947 peak 1086521344
+finite 6 22 [0.66890495 2.60202703] elapsed 28.169 peak 1086521344
+finite 6 23 [0.70857968 2.90069772] elapsed 28.445 peak 1086521344
+finite 6 24 [0.71286164 2.9921515 ] elapsed 28.772 peak 1086521344
+charge width6-18 n >= 18 root, mark in millionths 0.1531367 0.3948031 elapsed 31.376 peak 1086521344
+charge width6-19 n >= 19 root, mark in millionths 0.2410421 0.7037261 elapsed 31.376 peak 1086521344
+charge width6-20 n >= 20 root, mark in millionths 0.3660775 1.190275 elapsed 31.376 peak 1086521344
+charge width6-21 n >= 21 root, mark in millionths 0.5505691 1.9737183 elapsed 31.376 peak 1086521344
+charge width6-22 n >= 22 root, mark in millionths 0.6689057 2.6020297 elapsed 31.376 peak 1086521344
+charge width6-23 n >= 23 root, mark in millionths 0.7085804 2.9007007 elapsed 31.376 peak 1086521344
+charge width6-24 n >= 24 root, mark in millionths 0.7128624 2.9921545 elapsed 31.377 peak 1086521344
+charge width6-tail n >= 25 root, mark in millionths 5.7034743 26.9277305 elapsed 31.377 peak 1086521344
+word 5 1 4 1 elapsed 32.73 peak 1086521344
+split 1 0 0 elapsed 32.73 peak 1086521344
+word 5 2 10 3 elapsed 32.73 peak 1086521344
+split 2 0 0 elapsed 32.73 peak 1086521344
+word 5 3 35 10 elapsed 32.731 peak 1086521344
+split 3 0 0 elapsed 32.731 peak 1086521344
+word 5 4 102 37 elapsed 32.731 peak 1086521344
+split 4 0 0 elapsed 32.731 peak 1086521344
+word 5 5 327 125 elapsed 32.732 peak 1086521344
+split 5 0 0 elapsed 32.732 peak 1086521344
+word 5 6 1009 445 elapsed 32.732 peak 1086521344
+split 6 0 0 elapsed 32.732 peak 1086521344
+grouped 5 6 831 elapsed 32.733 peak 1086521344
+word 5 7 3156 1465 elapsed 32.733 peak 1086521344
+split 7 0 0 elapsed 32.734 peak 1086521344
+grouped 5 7 1993 elapsed 32.735 peak 1086521344
+word 5 8 9611 4865 elapsed 32.737 peak 1086521344
+split 8 0 0 elapsed 32.738 peak 1086521344
+grouped 5 8 4589 elapsed 32.742 peak 1086521344
+word 5 9 30017 15745 elapsed 32.746 peak 1086521344
+split 9 0 0 elapsed 32.751 peak 1086521344
+grouped 5 9 8841 elapsed 32.764 peak 1086521344
+word 5 10 91994 51536 elapsed 32.777 peak 1086521344
+split 10 0 0 elapsed 32.794 peak 1086521344
+grouped 5 10 16899 elapsed 32.848 peak 1086521344
+word 5 11 284852 166045 elapsed 32.906 peak 1086521344
+split 11 0 0 elapsed 32.968 peak 1086521344
+grouped 5 11 27954 elapsed 33.078 peak 1086521344
+word 5 12 874124 532635 elapsed 33.284 peak 1086521344
+split 12 0 0 elapsed 33.579 peak 1323499520
+grouped 5 12 45555 elapsed 34.07 peak 1326792704
+finite 5 18 [ 5.09425724 21.79557032] elapsed 34.278 peak 1326792704
+finite 5 19 [ 3.71919866 16.15398495] elapsed 34.316 peak 1326792704
+finite 5 20 [ 2.70556762 11.69306828] elapsed 34.415 peak 1326792704
+finite 5 21 [2.00713536 8.87953047] elapsed 34.519 peak 1326792704
+finite 5 22 [1.41370457 6.31591319] elapsed 34.771 peak 1326792704
+finite 5 23 [0.95028825 4.30131704] elapsed 34.897 peak 1326792704
+finite 5 24 [0.69415717 3.12886728] elapsed 34.989 peak 1326792704
+charge width5-18 n >= 18 root, mark in millionths 5.0942624 21.7955922 elapsed 35.161 peak 1326792704
+charge width5-19 n >= 19 root, mark in millionths 3.7192024 16.1540012 elapsed 35.162 peak 1326792704
+charge width5-20 n >= 20 root, mark in millionths 2.7055704 11.69308 elapsed 35.162 peak 1326792704
+charge width5-21 n >= 21 root, mark in millionths 2.0071374 8.8795394 elapsed 35.163 peak 1326792704
+charge width5-22 n >= 22 root, mark in millionths 1.413706 6.3159196 elapsed 35.165 peak 1326792704
+charge width5-23 n >= 23 root, mark in millionths 0.9502893 4.3013214 elapsed 35.166 peak 1326792704
+charge width5-24 n >= 24 root, mark in millionths 0.6941579 3.1288705 elapsed 35.167 peak 1326792704
+charge width5-tail n >= 25 root, mark in millionths 2.5724714 12.061401 elapsed 35.169 peak 1326792704
+gap states 15 131072 15243083 elapsed 37.035 peak 1326792704
+gap passes 15 16 elapsed 55.992 peak 1649115136
+gap bill 15 8 13 0 [ 2.68554726 17.30785996] elapsed 73.915 peak 1649115136
+charge width13-15-end8-stop0 n >= 28 root, mark in millionths 2.68558 17.30804 elapsed 74.335 peak 1649115136
+gap states 12 16384 1467417 elapsed 75.41 peak 1649115136
+gap passes 12 15 elapsed 76.405 peak 1649115136
+gap bill 12 9 11 0 [ 4.16019129 25.51895525] elapsed 81.916 peak 1649115136
+charge width11-12-end9-stop0 n >= 24 root, mark in millionths 4.16024 25.51922 elapsed 81.917 peak 1649115136
+gap states 10 4096 293496 elapsed 82.536 peak 1649115136
+gap passes 10 14 elapsed 82.807 peak 1649115136
+gap bill 10 9 10 0 [ 3.79680428 22.81504034] elapsed 83.011 peak 1649115136
+charge width10-10-end9-stop0 n >= 22 root, mark in millionths 3.79685 22.81527 elapsed 83.013 peak 1649115136
+gap states 9 2048 128295 elapsed 83.577 peak 1649115136
+finite gap 9 9 9 22 [[0.00000000e+00 0.00000000e+00]
+ [1.76824362e-05 2.39075583e-05]
+ [1.26974534e-04 2.07002752e-04]
+ [4.98438866e-04 9.82851669e-04]] elapsed 83.754 peak 1649115136
+charge width9-9-end9-stop22 n >= 20 root, mark in millionths 0.00065 0.00122 elapsed 83.754 peak 1649115136
+gap states 8 1024 54862 elapsed 84.358 peak 1649115136
+finite gap 8 9 8 22 [[0.0004559  0.0007046 ]
+ [0.00243645 0.00437913]
+ [0.00867453 0.01826215]
+ [0.01926906 0.04805621]] elapsed 84.444 peak 1649115136
+charge width8-8-end9-stop22 n >= 18 root, mark in millionths 0.03084 0.07141 elapsed 84.444 peak 1649115136
+gap states 7 512 22750 elapsed 84.869 peak 1649115136
+finite gap 7 9 7 22 [[0.03163787 0.06651321]
+ [0.09431973 0.22587006]
+ [0.22964147 0.60930977]
+ [0.3670245  1.13744231]] elapsed 84.907 peak 1649115136
+charge width7-7-end9-stop22 n >= 18 root, mark in millionths 0.72264 2.03916 elapsed 84.908 peak 1649115136
+gap states 9 2048 128295 elapsed 92.762 peak 1649115136
+gap passes 9 14 elapsed 92.866 peak 1649115136
+gap bill 9 11 9 0 [ 2.97294121 15.9494463 ] elapsed 92.969 peak 1649115136
+charge width9-9-end11-stop0 n >= 22 root, mark in millionths 2.97298 15.94961 elapsed 92.97 peak 1649115136
+gap states 8 1024 54862 elapsed 94.377 peak 1649115136
+gap passes 8 13 elapsed 94.425 peak 1649115136
+gap bill 8 11 8 0 [ 5.68025944 28.63439933] elapsed 94.477 peak 1649115136
+charge width8-8-end11-stop0 n >= 22 root, mark in millionths 5.68032 28.63469 elapsed 94.478 peak 1649115136
+gap states 7 512 22750 elapsed 95.366 peak 1649115136
+gap passes 7 12 elapsed 95.384 peak 1649115136
+gap bill 7 11 7 0 [10.54441962 49.11786326] elapsed 95.402 peak 1649115136
+charge width7-7-end11-stop0 n >= 22 root, mark in millionths 10.54453 49.11836 elapsed 95.402 peak 1649115136
+total by spans ['5', '6', '7', '8', '9', '10', '12', '15'] [58.8560754, 285.4718432] elapsed 95.404 peak 1649115136
+saved ./g20/short1.json 72f16f04f202ccf1aece11a527dba0f410842d738a95ea5d403e2bf1036d0e56 elapsed 95.407 peak 1649115136
+       95.61 real        64.23 user         3.67 sys
+          1649115136  maximum resident set size
+          2075347128  peak memory footprint
+exit 0
+recorded computation

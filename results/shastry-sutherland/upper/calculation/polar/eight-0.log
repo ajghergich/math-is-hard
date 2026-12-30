@@ -1,0 +1,27 @@
+recorded computation
+worker python3.14 -Bu ./polar/gaps.py 0 eight --save ./polar/eight-0.json 
+PASS toy switches, horizontal crossing, spanning group and prescribed terminal
+PASS source cancellation, both exits, shared pair link, clipping and empty word links
+source change 3bbc59a6407c782995540bf16efd39fd96def70e236ca35b4a2866c1a54dfa03 0 False
+end price g20 b543ed25a18158a146bb42957b3536d0ddf4e8d5e510380542e1ad912ef560cc 0 fb230fb6499c29f75f3c4614b08d6b4c7eff6d9e57a380915a3b1fa229c10dc9 841d24b5f05cdc78fd781a8afb0f18b500eeb275d7c5978efa80b60b0e795e0c
+polar inputs 0 1c9baa709c639fdbc375146e5ef2cf637de1128c4547454b177b62c97fa3e5cc 7753038a29f149fe62777db912b258b8680bf166528f44bded28dfd216371a29 edf962183ce7150cff7d5f7d5f897baf0d92de78dab4cd17e2cb9374823f4418
+gap code eb39bf3c415b4b0528b8d4f6aba33bd52b243c17601fde5b891631b6039b913f b6326064ab80f7ab018e594ee65b72aebbc9075b82f145f4c921ffdd6d9dd97a fe4dfd86790389089a6b1f1c0de617b525db17dc5b140cdc784141e509df0d08 0 False
+replaced constants 0.11699047212827067 0.11977200531827394 0.20613814200178202 dyadic log -25358 source 5282aed466757ac4964b9580bd8c7d2415a9bbfb65ebefaaae176f58781f910e elapsed 0.055 peak 47595520
+gap states 8 1024 54862 elapsed 1.571 peak 296845312
+finite gap 8 9 8 24 [[0.00011175 0.00017045]
+ [0.00058977 0.0010538 ]
+ [0.00221286 0.00461248]
+ [0.00500027 0.0122664 ]
+ [0.01074604 0.02980709]
+ [0.0194645  0.05993874]] elapsed 1.716 peak 296861696
+record width8-8-end9-stop24 18 3813/100000 5393/50000 0.03813 0.10786
+gap states 8 1024 54862 elapsed 57.444 peak 1910489088
+gap passes 8 12 elapsed 57.487 peak 1910489088
+gap bill 8 12 8 0 [0.42966271 1.95597612] elapsed 57.529 peak 1910489088
+record width8-8-end12-stop0 24 42967/100000 489/250 0.42967 1.956
+saved 0b44057e58a0cabf1d5e9e3c0deff5a9d118c3ca089ca64e1e4c2ee0399d025c
+       57.79 real        55.32 user         1.39 sys
+          1910489088  maximum resident set size
+          2216446088  peak memory footprint
+exit 0
+recorded computation

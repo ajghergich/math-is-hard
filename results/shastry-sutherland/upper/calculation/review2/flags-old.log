@@ -1,0 +1,15 @@
+recorded computation
+worker python3.9 -Bu ./review2/flags.py 
+3.9.6 numpy 2.0.2 BLAS accelerate
+49 49 49 all five exact products pass {'divide by zero encountered in matmul': 3, 'overflow encountered in matmul': 3, 'invalid value encountered in matmul': 3}
+116 116 116 all five exact products pass {'divide by zero encountered in matmul': 6, 'overflow encountered in matmul': 6, 'invalid value encountered in matmul': 6}
+400 116 244 all five exact products pass {'divide by zero encountered in matmul': 9, 'overflow encountered in matmul': 9, 'invalid value encountered in matmul': 9}
+512 49 128 all five exact products pass {'divide by zero encountered in matmul': 12, 'overflow encountered in matmul': 12, 'invalid value encountered in matmul': 12}
+2048 40 64 all five exact products pass {'divide by zero encountered in matmul': 15, 'overflow encountered in matmul': 15, 'invalid value encountered in matmul': 15}
+2300 116 12 all five exact products pass {'divide by zero encountered in matmul': 18, 'overflow encountered in matmul': 18, 'invalid value encountered in matmul': 18}
+verified 30 results, rejected 30 altered results 606c87d0983c38d0903f0cb8237384b4a3e52002ece1f0fe9e9d25d21079df40
+        0.14 real         0.11 user         0.02 sys
+            44728320  maximum resident set size
+            35684880  peak memory footprint
+exit 0
+recorded computation
