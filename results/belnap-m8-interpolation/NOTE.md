@@ -3,9 +3,9 @@
 **AJ Ghergich** — December 24, 2026, 1:51 AM Central
 
 *Published to GitHub on December 24, 2026 to put the result on record with a date.
-Not submitted to any journal. Wesley Fussner and Andrew Tedder were emailed on the same
-day and had not replied when this version was finished. A separate AI model checked the
-argument independently and found no gap; see Section 9.*
+Section 9 was updated on December 31, 2026; the mathematics is unchanged. Not submitted to
+any journal. A separate AI model checked the argument independently and found no gap; see
+Section 9.*
 
 ---
 
@@ -645,12 +645,12 @@ December 2026; Zenodo; GitHub; and this project's own records. The independent r
 added an OpenAlex lookup, which shows a single citation of the paper, and that one is
 about Craig interpolation in a different logic. Not searched: Semantic Scholar, which was
 rate-limited throughout, and the arXiv listings between the November 2025 preprint and
-the September 2026 publication. The authors were emailed on December 24, 2026, asking
-whether the answer is already known and whether the matrix used here is the one they
-meant; they had not replied when this version was finished, and a follow-up is planned if
-there is no reply. That is the one check that could settle the question, and it is
-outstanding rather than unattempted. **We found no prior record of an answer**, which is
-not the same as establishing that there is none.
+the September 2026 publication. **We found no prior record of an answer**, which is not the
+same as establishing that there is none.[^reply]
+
+[^reply]: We wrote to Fussner and Tedder, who replied on December 30, 2026 that the result
+    was expected and not too hard to establish. They did not mention an earlier published
+    answer. Our emails did not include the proof.
 
 **Two limits on the claim.** The theorem is about the language without constants. With t
 and f allowed, this note says nothing either way, as Section 7 explains. And the theorem

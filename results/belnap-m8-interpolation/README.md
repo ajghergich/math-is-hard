@@ -86,7 +86,9 @@ Deposited at Hexagon on December 24, 2026 and published the same day as
 That is the citable record. Hexagon compiled its own PDF from the LaTeX source and got the
 same 15 pages, and its catalogue page carries the disclosure labels *primarily
 AI-generated text* and *human understanding: no parts*. The deposit has not been submitted
-to any journal, and publication at Hexagon is an archive deposit, not peer review.
+to any journal, and publication at Hexagon is an archive deposit, not peer review. The
+note and PDF here had Section 9 updated on December 31, 2026. The Hexagon version predates
+that change. The mathematics is the same.
 
 ## Who did this, and what that means
 
@@ -101,7 +103,8 @@ minute and see for themselves. That is the point of publishing the code alongsid
 claim.
 
 We found no prior record of an answer to this question. That is not the same as
-establishing there is none: the citation search was incomplete. Wesley Fussner and Andrew
-Tedder were emailed on December 24, 2026 to ask whether the answer is already known and
-whether the matrix used is the one they meant. They had not replied when this version was
-published.
+establishing there is none: the citation search was incomplete.[^reply]
+
+[^reply]: We wrote to Fussner and Tedder, who replied on December 30, 2026 that the result
+    was expected and not too hard to establish. They did not mention an earlier published
+    answer. Our emails did not include the proof.
